@@ -1,0 +1,477 @@
+﻿keyword,count,mesh_matched,mesh_canonical_name,mesh_ui,mesh_tree_branches,is_qualifier_only
+Vertigo,52,True,Vertigo,D014717,C(질환(Diseases)),False
+Dizziness,37,True,Vertigo,D014717,C(질환(Diseases)),False
+Benign paroxysmal positional vertigo,36,True,Benign Paroxysmal Positional Vertigo,D065635,C(질환(Diseases)),False
+Meniere disease,19,True,Meniere Disease,D008575,C(질환(Diseases)),False
+Vestibulo-ocular reflex,18,True,"Reflex, Vestibulo-Ocular",D012027,G(생물학적 현상(Phenomena and Processes)),False
+Nystagmus,16,True,"Nystagmus, Pathologic",D009759,C(질환(Diseases)),False
+Vestibular diseases,16,True,Vestibular Diseases,D015837,C(질환(Diseases)),False
+Semicircular canals,13,True,Semicircular Canals,D012665,A(해부학(Anatomy)),False
+Vestibular function tests,13,True,Vestibular Function Tests,D014724,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Cerebellum,10,True,Cerebellum,D002531,A(해부학(Anatomy)),False
+Sensorineural hearing loss,10,True,"Hearing Loss, Sensorineural",D006319,C(질환(Diseases)),False
+Sudden hearing loss,10,True,"Hearing Loss, Sudden",D003639,C(질환(Diseases)),False
+Vestibular neuritis,10,True,Vestibular Neuronitis,D020338,C(질환(Diseases)),False
+Head impulse test,9,True,Head Impulse Test,D064087,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Endolymphatic hydrops,8,True,Endolymphatic Hydrops,D018159,C(질환(Diseases)),False
+Video head impulse test,8,False,,,,False
+Bilateral vestibulopathy,7,True,Bilateral Vestibulopathy,D000071699,C(질환(Diseases)),False
+Headache,7,True,Headache,D006261,C(질환(Diseases));F(정신의학·심리학(Psychiatry and Psychology));G(생물학적 현상(Phenomena and Processes)),False
+Hearing loss,7,True,Hearing Loss,D034381,C(질환(Diseases)),False
+Magnetic resonance imaging,7,True,Magnetic Resonance Imaging,D008279,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Vestibular system,7,True,Vestibular System,D000091282,A(해부학(Anatomy)),False
+Caloric tests,5,True,Caloric Tests,D002150,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Prognosis,5,True,Prognosis,D011379,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Sudden sensorineural hearing loss,5,False,,,,False
+Vestibular evoked myogenic potentials,5,True,Vestibular Evoked Myogenic Potentials,D058585,G(생물학적 현상(Phenomena and Processes)),False
+Vestibular neuronitis,5,True,Vestibular Neuronitis,D020338,C(질환(Diseases)),False
+Aged,4,True,Aged,D000368,M(인구집단(Named Groups)),False
+Ataxia,4,True,Ataxia,D001259,C(질환(Diseases)),False
+Brainstem,4,True,Brain Stem,D001933,A(해부학(Anatomy)),False
+Case reports,4,True,Case Reports,D002363,V(출판유형 등(Publication Characteristics)),False
+Horizontal canal,4,False,,,,False
+Inner ear,4,True,"Ear, Inner",D007758,A(해부학(Anatomy)),False
+Migraine disorders,4,True,Migraine Disorders,D008881,C(질환(Diseases)),False
+Orthostatic hypotension,4,True,"Hypotension, Orthostatic",D007024,C(질환(Diseases)),False
+Ramsay Hunt syndrome,4,True,Herpes Zoster Oticus,D016697,C(질환(Diseases)),False
+Steroids,4,True,Steroids,D013256,D(화학물질·약물(Chemicals and Drugs)),False
+Vestibular,4,False,,,,False
+Vestibule,4,True,"Vestibule, Labyrinth",D014722,A(해부학(Anatomy)),False
+Vestibulocochlear nerve,4,True,Vestibulocochlear Nerve,D000159,A(해부학(Anatomy)),False
+Vestibulopathy,4,True,Vestibular Diseases,D015837,C(질환(Diseases)),False
+Virtual reality,4,True,Virtual Reality,D000076142,L(정보과학(Information Science)),False
+Carbamazepine,3,True,Carbamazepine,D002220,D(화학물질·약물(Chemicals and Drugs)),False
+Cerebellar ataxia,3,True,Cerebellar Ataxia,D002524,C(질환(Diseases)),False
+Diagnosis,3,True,diagnosis,Q000175,Y(?),True
+Diuretics,3,True,Diuretics,D004232,D(화학물질·약물(Chemicals and Drugs)),False
+Downbeat nystagmus,3,False,,,,False
+Eye movements,3,True,Eye Movements,D005133,G(생물학적 현상(Phenomena and Processes)),False
+Mobile applications,3,True,Mobile Applications,D063731,L(정보과학(Information Science)),False
+Ophthalmoplegia,3,True,Ophthalmoplegia,D009886,C(질환(Diseases)),False
+Orthostatic intolerance,3,True,Orthostatic Intolerance,D054971,C(질환(Diseases)),False
+Positional nystagmus,3,True,"Nystagmus, Physiologic",D009760,G(생물학적 현상(Phenomena and Processes)),False
+Positional vertigo,3,True,Vertigo,D014717,C(질환(Diseases)),False
+Postural balance,3,True,Postural Balance,D004856,F(정신의학·심리학(Psychiatry and Psychology));G(생물학적 현상(Phenomena and Processes)),False
+Postural orthostatic tachycardia syndrome,3,True,Postural Orthostatic Tachycardia Syndrome,D054972,C(질환(Diseases)),False
+Prevalence,3,True,epidemiology,Q000453,Y(?),True
+Smooth pursuit,3,True,"Pursuit, Smooth",D011698,G(생물학적 현상(Phenomena and Processes)),False
+Tinnitus,3,True,Tinnitus,D014012,C(질환(Diseases)),False
+Treatment,3,True,therapy,Q000628,Y(?),True
+Vestibular migraine,3,True,Vestibular Migraine,D000099099,C(질환(Diseases)),False
+Vestibular paroxysmia,3,False,,,,False
+Accidental falls,2,True,Accidental Falls,D000058,N(보건의료(Health Care)),False
+Acoustic neuroma,2,True,"Neuroma, Acoustic",D009464,C(질환(Diseases)),False
+Acute vestibular syndrome,2,False,,,,False
+Animal model,2,True,"Models, Animal",D023421,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Anxiety,2,True,Anxiety,D001007,F(정신의학·심리학(Psychiatry and Psychology)),False
+Arnold-Chiari malformation,2,True,Arnold-Chiari Malformation,D001139,C(질환(Diseases)),False
+Auditory threshold,2,True,Auditory Threshold,D001309,F(정신의학·심리학(Psychiatry and Psychology));G(생물학적 현상(Phenomena and Processes)),False
+Autonomic nervous system,2,True,Autonomic Nervous System,D001341,A(해부학(Anatomy)),False
+Big data,2,True,Big Data,D000077558,L(정보과학(Information Science)),False
+Brain concussion,2,True,Brain Concussion,D001924,C(질환(Diseases)),False
+Brain stem infarctions,2,True,Brain Stem Infarctions,D020526,C(질환(Diseases)),False
+Cardiovascular diseases,2,True,Cardiovascular Diseases,D002318,C(질환(Diseases)),False
+Central vertigo,2,False,,,,False
+Cerebral infarction,2,True,Cerebral Infarction,D002544,C(질환(Diseases)),False
+Cogan syndrome,2,True,Cogan Syndrome,D055952,C(질환(Diseases)),False
+Dementia,2,True,Dementia,D003704,C(질환(Diseases));F(정신의학·심리학(Psychiatry and Psychology)),False
+Depression,2,True,Depressive Disorder,D003866,F(정신의학·심리학(Psychiatry and Psychology)),False
+Direction-changing nystagmus,2,False,,,,False
+Dissection,2,True,Dissection,D004210,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Dizziness handicap inventory,2,False,,,,False
+Encephalitis,2,True,Encephalitis,D004660,C(질환(Diseases)),False
+Epidemiology,2,True,epidemiology,Q000453,Y(?),True
+Gait,2,True,Gait,D005684,E(분석·진단·치료 기법(Techniques and Equipment));G(생물학적 현상(Phenomena and Processes)),False
+Gravity,2,True,Gravitation,D006112,G(생물학적 현상(Phenomena and Processes)),False
+Head trauma,2,True,Craniocerebral Trauma,D006259,C(질환(Diseases)),False
+Health insurance,2,True,"Insurance, Health",D007348,N(보건의료(Health Care)),False
+Hemi-seesaw nystagmus,2,False,,,,False
+Herpes zoster oticus,2,True,Herpes Zoster Oticus,D016697,C(질환(Diseases)),False
+Hypertension,2,True,Hypertension,D006973,C(질환(Diseases)),False
+Ischemia,2,True,Ischemia,D007511,C(질환(Diseases)),False
+Ischemic stroke,2,True,Ischemic Stroke,D000083242,C(질환(Diseases)),False
+Labyrinthitis,2,True,Labyrinthitis,D007762,C(질환(Diseases)),False
+Light cupula,2,False,,,,False
+Medication,2,True,Pharmaceutical Preparations,D004364,D(화학물질·약물(Chemicals and Drugs)),False
+Meningitis,2,True,Meningitis,D008581,C(질환(Diseases)),False
+Miller Fisher syndrome,2,True,Miller Fisher Syndrome,D019846,C(질환(Diseases)),False
+"Nystagmus, Pathologic",2,True,"Nystagmus, Pathologic",D009759,C(질환(Diseases)),False
+Orthostatic,2,True,Standing Position,D000078783,G(생물학적 현상(Phenomena and Processes)),False
+Orthostatic dizziness,2,False,,,,False
+Osteoporosis,2,True,"Osteoporosis, Postmenopausal",D015663,C(질환(Diseases)),False
+Otolith,2,True,Otolithic Membrane,D010037,A(해부학(Anatomy)),False
+Persistent postural-perceptual dizziness,2,True,Persistent Postural-Perceptual Dizziness,D000099102,C(질환(Diseases)),False
+Pons,2,True,Pons,D011149,A(해부학(Anatomy)),False
+Posterior semicircular canal,2,False,,,,False
+Pure-tone audiometry,2,True,"Audiometry, Pure-Tone",D001301,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Recurrence,2,True,Recurrence,D012008,C(질환(Diseases)),False
+Rehabilitation,2,True,rehabilitation,Q000534,Y(?),True
+Rotatory chair test,2,False,,,,False
+Saccades,2,True,Saccades,D012438,G(생물학적 현상(Phenomena and Processes)),False
+Semicircular canal dehiscence,2,True,Semicircular Canal Dehiscence,D000084322,C(질환(Diseases)),False
+Spontaneous nystagmus,2,False,,,,False
+Superficial siderosis,2,False,,,,False
+Telemedicine,2,True,Telemedicine,D017216,H(학문분야(Disciplines and Occupations));L(정보과학(Information Science));N(보건의료(Health Care)),False
+Transcranial Doppler,2,True,"Ultrasonography, Doppler, Transcranial",D017585,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Traumatic brain injury,2,True,"Brain Injuries, Traumatic",D000070642,C(질환(Diseases)),False
+Vertebrobasilar insufficiency,2,True,Vertebrobasilar Insufficiency,D014715,C(질환(Diseases)),False
+Vestibular compensation,2,False,,,,False
+Vestibular nuclei,2,True,Vestibular Nuclei,D014726,A(해부학(Anatomy)),False
+Vestibular rehabilitation,2,False,,,,False
+Vestibular schwannoma,2,True,"Neuroma, Acoustic",D009464,C(질환(Diseases)),False
+Wernicke encephalopathy,2,True,Wernicke Encephalopathy,D014899,C(질환(Diseases));F(정신의학·심리학(Psychiatry and Psychology)),False
+AFG3L2 gene,1,False,,,,False
+Abducens nerve,1,True,Abducens Nerve,D000010,A(해부학(Anatomy)),False
+Abducens nerve palsy,1,True,Abducens Nerve Diseases,D020434,C(질환(Diseases)),False
+Acute arterial hypotension,1,False,,,,False
+Acute peripheral vestibulopathy,1,True,Vestibular Neuronitis,D020338,C(질환(Diseases)),False
+Acute unilateral vestibulopathy,1,False,,,,False
+Acute vestibular neuritis,1,True,Vestibular Neuronitis,D020338,C(질환(Diseases)),False
+Adrenergic function test,1,False,,,,False
+Age,1,False,,,,False
+Alfa-glucosidase inhibitor,1,False,,,,False
+Aminoglycosides,1,True,Aminoglycosides,D000617,D(화학물질·약물(Chemicals and Drugs)),False
+Anterior semicircular canal,1,False,,,,False
+Anti-GQ1b antibody syndrome,1,False,,,,False
+Antihypertensive agents,1,True,Antihypertensive Agents,D000959,D(화학물질·약물(Chemicals and Drugs)),False
+Apogeotropic direction changing positional nystagm,1,False,,,,False
+Aquaporins,1,True,Aquaporins,D020346,D(화학물질·약물(Chemicals and Drugs)),False
+Area postrema,1,True,Area Postrema,D031608,A(해부학(Anatomy)),False
+Arterial dissection,1,True,"Dissection, Blood Vessel",D000094665,C(질환(Diseases)),False
+Artificial intelligence,1,True,Artificial Intelligence,D001185,G(생물학적 현상(Phenomena and Processes));L(정보과학(Information Science)),False
+Athletes,1,True,Athletes,D056352,M(인구집단(Named Groups)),False
+Audiovestibular,1,False,,,,False
+Auditory brainstem response,1,True,"Evoked Potentials, Auditory, Brain Stem",D016057,G(생물학적 현상(Phenomena and Processes)),False
+Autoimmune,1,False,,,,False
+Autoimmune inner ear disease,1,True,Autoimmune Inner Ear Disease,D000099105,C(질환(Diseases)),False
+Autoimmune thyroiditis,1,True,Hashimoto Disease,D050031,C(질환(Diseases)),False
+Autonomic dysfunction,1,True,Autonomic Nervous System Diseases,D001342,C(질환(Diseases)),False
+Balance disorder,1,False,,,,False
+Baroreflex,1,True,Baroreflex,D017704,G(생물학적 현상(Phenomena and Processes)),False
+Basilar artery,1,True,Basilar Artery,D001488,A(해부학(Anatomy)),False
+Behavior,1,True,Behavior,D001519,F(정신의학·심리학(Psychiatry and Psychology)),False
+Bilateral coordination,1,False,,,,False
+Biomarkers,1,True,Biomarkers,D015415,D(화학물질·약물(Chemicals and Drugs)),False
+Biomechanical phenomena,1,True,Biomechanical Phenomena,D001696,G(생물학적 현상(Phenomena and Processes)),False
+Block design,1,False,,,,False
+Blood platelet,1,True,Blood Platelets,D001792,A(해부학(Anatomy)),False
+Body composition,1,True,Body Composition,D001823,G(생물학적 현상(Phenomena and Processes)),False
+Bone conduction,1,True,Bone Conduction,D001844,F(정신의학·심리학(Psychiatry and Psychology));G(생물학적 현상(Phenomena and Processes)),False
+Brain ischemia,1,True,Brain Ischemia,D002545,C(질환(Diseases)),False
+Brain magnetic resonance image,1,False,,,,False
+Brain neoplasms,1,True,Brain Neoplasms,D001932,C(질환(Diseases)),False
+Brainstem vertigo,1,True,Vertigo,D014717,C(질환(Diseases)),False
+COVID-19,1,True,COVID-19,D000086382,C(질환(Diseases)),False
+COVID-19 vaccines,1,True,COVID-19 Vaccines,D000086663,D(화학물질·약물(Chemicals and Drugs)),False
+Calcitonin gene-related peptide,1,True,Calcitonin Gene-Related Peptide,D015740,D(화학물질·약물(Chemicals and Drugs)),False
+Caloric paresis,1,False,,,,False
+Cardiac arrhythmia,1,True,"Arrhythmias, Cardiac",D001145,C(질환(Diseases)),False
+Center of pressure,1,False,,,,False
+Central nervous system venous angioma,1,True,Central Nervous System Venous Angioma,D020787,C(질환(Diseases)),False
+Central origin vertigo,1,True,Vertigo,D014717,C(질환(Diseases)),False
+Central positional nystagmus,1,False,,,,False
+Central vestibulopathy,1,False,,,,False
+Cerebellar diseases,1,True,Cerebellar Diseases,D002526,C(질환(Diseases)),False
+Cerebellar dysfunction,1,True,Cerebellar Diseases,D002526,C(질환(Diseases)),False
+Cerebellar vermis,1,True,Cerebellar Vermis,D065814,A(해부학(Anatomy)),False
+Cervical vertigo,1,True,Cervical Dizziness,D000099106,C(질환(Diseases)),False
+Cervical vestibular evoked myogenic potentials,1,True,Vestibular Evoked Myogenic Potentials,D058585,G(생물학적 현상(Phenomena and Processes)),False
+Cholesteatoma,1,True,Cholesteatoma,D002781,C(질환(Diseases)),False
+Cholinesterase inhibitor,1,True,Cholinesterase Inhibitors,D002800,D(화학물질·약물(Chemicals and Drugs)),False
+Chronic otitis media,1,False,,,,False
+Chronic subjective dizziness,1,True,Persistent Postural-Perceptual Dizziness,D000099102,C(질환(Diseases)),False
+Chronic unilateral vestibulopathy,1,False,,,,False
+Clarithromycin,1,True,Clarithromycin,D017291,D(화학물질·약물(Chemicals and Drugs)),False
+Cognition,1,True,Cognition,D003071,F(정신의학·심리학(Psychiatry and Psychology)),False
+Compensation,1,True,Compensation and Redress,D035881,"I(인문사회(Anthropology, Education, Sociology));N(보건의료(Health Care))",False
+Compensation and redress,1,True,Compensation and Redress,D035881,"I(인문사회(Anthropology, Education, Sociology));N(보건의료(Health Care))",False
+Computer simulation,1,True,Computer Simulation,D003198,L(정보과학(Information Science)),False
+Criteria,1,True,standards,Q000592,Y(?),True
+Cupula dynamics,1,False,,,,False
+Customized vestibular exercise,1,False,,,,False
+Customized vestibular rehabilitation,1,False,,,,False
+Customized vestibular rehabilitation exercise,1,False,,,,False
+Deafness,1,True,Deafness,D003638,C(질환(Diseases)),False
+Demyelinating diseases,1,True,Demyelinating Diseases,D003711,C(질환(Diseases)),False
+Diagnostic accuracy,1,False,,,,False
+Diagnostic criteria,1,False,,,,False
+Differential diagnosis,1,True,"Diagnosis, Differential",D003937,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Diffuse axonal injury,1,True,Diffuse Axonal Injury,D020833,C(질환(Diseases)),False
+Dimenhydrinate,1,True,Dimenhydrinate,D004111,D(화학물질·약물(Chemicals and Drugs)),False
+Diplopia,1,True,Diplopia,D004172,C(질환(Diseases)),False
+Direction changing head-shaking nystagmus,1,False,,,,False
+Disability evaluation,1,True,Disability Evaluation,D004185,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Disease management,1,True,therapy,Q000628,Y(?),True
+Disease prevention,1,False,,,,False
+Dissociated vertical-torsional nystagmus,1,False,,,,False
+Drug interactions,1,True,Drug Interactions,D004347,G(생물학적 현상(Phenomena and Processes)),False
+Dural arteriovenous fistula,1,True,Central Nervous System Vascular Malformations,D020785,C(질환(Diseases)),False
+Ear surgery,1,True,Otologic Surgical Procedures,D013506,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Electrophysiology,1,True,Electrophysiology,D004594,H(학문분야(Disciplines and Occupations)),False
+Endolymphatic hydrops imaging,1,False,,,,False
+Endolymphatic sac,1,True,Endolymphatic Sac,D004712,A(해부학(Anatomy)),False
+Epidural anesthesia,1,True,"Anesthesia, Epidural",D000767,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Epileptic vertigo,1,True,Seizures,D012640,C(질환(Diseases)),False
+Evidence-Based Medicine,1,True,Evidence-Based Medicine,D019317,H(학문분야(Disciplines and Occupations));N(보건의료(Health Care)),False
+Eye abnormalities,1,True,Eye Abnormalities,D005124,C(질환(Diseases)),False
+Eye manifestation,1,True,Eye Manifestations,D005132,C(질환(Diseases)),False
+Eye movement measurement,1,True,Eye Movement Measurements,D053483,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Eye-tracking,1,True,Eye-Tracking Technology,D000084542,E(분석·진단·치료 기법(Techniques and Equipment));J(기술·산업(Technology and Food and Beverages)),False
+Eye-tracking technology,1,True,Eye-Tracking Technology,D000084542,E(분석·진단·치료 기법(Techniques and Equipment));J(기술·산업(Technology and Food and Beverages)),False
+EyeSeeCam,1,False,,,,False
+Facial paralysis,1,True,Facial Paralysis,D005158,C(질환(Diseases)),False
+Factors,1,False,,,,False
+Falls,1,True,Accidental Falls,D000058,N(보건의료(Health Care)),False
+Fatigibility,1,False,,,,False
+Fatigue,1,True,Fatigue,D005221,C(질환(Diseases)),False
+Fistula,1,True,Fistula,D005402,C(질환(Diseases)),False
+Floccular infarction,1,False,,,,False
+Fluctuating hearing loss,1,False,,,,False
+Follow-up studies,1,True,Follow-Up Studies,D005500,E(분석·진단·치료 기법(Techniques and Equipment));N(보건의료(Health Care)),False
+Foramen magnum stenosis,1,False,,,,False
+Frenzel goggles,1,False,,,,False
+Friedreich ataxia,1,True,Friedreich Ataxia,D005621,C(질환(Diseases)),False
+Frontal lobe,1,True,Frontal Lobe,D005625,A(해부학(Anatomy)),False
+Gait ataxia,1,True,Gait Ataxia,D020234,C(질환(Diseases)),False
+Galvanic vestibular stimulation,1,False,,,,False
+Gaze palsy,1,False,,,,False
+Gaze stabilization,1,False,,,,False
+Gene expression profiling,1,True,Microarray Analysis,D046228,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Genes,1,True,Genes,D005796,G(생물학적 현상(Phenomena and Processes)),False
+Genetic studies,1,False,,,,False
+Genetics,1,True,genetics,Q000235,Y(?),True
+Gentamicin,1,True,Gentamicins,D005839,D(화학물질·약물(Chemicals and Drugs)),False
+Ginseng,1,True,Panax,D005894,B(생물(Organisms)),False
+Glufosinate,1,False,,,,False
+Golf,1,True,Golf,D006055,"I(인문사회(Anthropology, Education, Sociology))",False
+Hashimoto’s encephalitis,1,False,,,,False
+Head,1,True,Head,D006257,A(해부학(Anatomy)),False
+Head-mounted display,1,True,Smart Glasses,D000080310,E(분석·진단·치료 기법(Techniques and Equipment));L(정보과학(Information Science)),False
+Head-shaking nystagmus,1,False,,,,False
+Hearing fluctuation,1,False,,,,False
+Hearing recovery,1,False,,,,False
+Hemifacial spasm,1,True,Hemifacial Spasm,D019569,C(질환(Diseases)),False
+Hemiparesis,1,True,Paresis,D010291,C(질환(Diseases)),False
+Hemispheric dominance,1,False,,,,False
+Hemodynamics,1,True,Hemodynamics,D006439,G(생물학적 현상(Phenomena and Processes)),False
+Hemorrhage,1,True,Hemorrhage,D006470,C(질환(Diseases)),False
+Hemosiderin,1,True,Hemosiderin,D006485,D(화학물질·약물(Chemicals and Drugs)),False
+Histopathology,1,True,pathology,Q000473,Y(?),True
+Horner syndrome,1,True,Horner Syndrome,D006732,C(질환(Diseases)),False
+Hypergravity,1,True,Hypergravity,D018471,G(생물학적 현상(Phenomena and Processes)),False
+Hypotension,1,True,Hypotension,D007022,C(질환(Diseases)),False
+Hypoxic brain damage,1,True,"Hypoxia, Brain",D002534,C(질환(Diseases)),False
+Iatrogenic disease,1,True,Iatrogenic Disease,D007049,C(질환(Diseases)),False
+Ictal phase,1,False,,,,False
+Idiopathic intracranial hypertension,1,True,Pseudotumor Cerebri,D011559,C(질환(Diseases)),False
+IgA vasculitis,1,True,IgA Vasculitis,D011695,C(질환(Diseases)),False
+Imbalance,1,False,,,,False
+Immunotherapy,1,True,Immunotherapy,D007167,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Incidence,1,True,epidemiology,Q000453,Y(?),True
+Inertial senor,1,False,,,,False
+Inferior olivary nucleus,1,True,Inferior Olivary Complex,D000095746,A(해부학(Anatomy)),False
+Inferior vestibular neuritis,1,False,,,,False
+Injury,1,True,Wounds and Injuries,D014947,C(질환(Diseases)),False
+Inner ear disease,1,True,Labyrinth Diseases,D007759,C(질환(Diseases)),False
+Intermediolateral nucleus,1,True,Spinal Cord Lateral Horn,D066152,A(해부학(Anatomy)),False
+Internuclear ophthalmoplegia,1,True,Ocular Motility Disorders,D015835,C(질환(Diseases)),False
+Intracanalicular mass,1,False,,,,False
+Intracranial hypotension,1,True,Intracranial Hypotension,D019585,C(질환(Diseases)),False
+Intravenous gadolinium,1,False,,,,False
+Ion channel,1,True,Ion Channels,D007473,D(화학물질·약물(Chemicals and Drugs)),False
+Isolated infarcts of the pons,1,False,,,,False
+Item response theory,1,False,,,,False
+Korea,1,True,Korea,D007723,Z(지리(Geographic Locations)),False
+Korea National Health and Nutrition Examination Surveys,1,False,,,,False
+Laboratories,1,True,Laboratories,D007753,J(기술·산업(Technology and Food and Beverages));N(보건의료(Health Care)),False
+Labyrinth,1,True,"Ear, Inner",D007758,A(해부학(Anatomy)),False
+Labyrinth diseases,1,True,Labyrinth Diseases,D007759,C(질환(Diseases)),False
+Lasers,1,True,Lasers,D007834,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Leukemia,1,True,Leukemia,D007938,C(질환(Diseases)),False
+Listeria monocytogenes,1,True,Listeria monocytogenes,D008089,B(생물(Organisms)),False
+Locus of control,1,True,Internal-External Control,D007389,F(정신의학·심리학(Psychiatry and Psychology)),False
+Medial vestibular nucleus,1,True,Vestibular Nuclei,D014726,A(해부학(Anatomy)),False
+Meningioma,1,True,Meningioma,D008579,C(질환(Diseases)),False
+Meningoencephalitis,1,True,Meningoencephalitis,D008590,C(질환(Diseases)),False
+Mesencephalon,1,True,Mesencephalon,D008636,A(해부학(Anatomy)),False
+Mesodiencephalic infarction,1,False,,,,False
+Meteorology,1,True,Meteorology,D055904,H(학문분야(Disciplines and Occupations)),False
+Metronidazole,1,True,Metronidazole,D008795,D(화학물질·약물(Chemicals and Drugs)),False
+Mice,1,True,Mice,D051379,B(생물(Organisms)),False
+Midbrain,1,True,Mesencephalon,D008636,A(해부학(Anatomy)),False
+Middle ear pressure therapy,1,False,,,,False
+Migraine,1,True,Migraine Disorders,D008881,C(질환(Diseases)),False
+Minerals,1,True,Minerals,D008903,D(화학물질·약물(Chemicals and Drugs)),False
+Mouse,1,True,Mice,D051379,B(생물(Organisms)),False
+Mucosa-associated lymphoid tissue lymphoma,1,True,"Lymphoma, B-Cell, Marginal Zone",D018442,C(질환(Diseases)),False
+Multicenter study,1,True,Multicenter Study,D016448,V(출판유형 등(Publication Characteristics)),False
+Multimodal integration,1,False,,,,False
+Multiple sclerosis,1,True,Multiple Sclerosis,D009103,C(질환(Diseases)),False
+Myasthenia gravis,1,True,Myasthenia Gravis,D009157,C(질환(Diseases)),False
+Møller’s criteria,1,False,,,,False
+Nerve compression syndrome,1,True,Nerve Compression Syndromes,D009408,C(질환(Diseases)),False
+Neurodegenerative disorders,1,True,Neurodegenerative Diseases,D019636,C(질환(Diseases)),False
+Neuroimaging,1,True,Neuroimaging,D059906,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Neuromyelitis optica,1,True,Neuromyelitis Optica,D009471,C(질환(Diseases)),False
+Neuromyelitis optica spectrum disorder,1,True,Neuromyelitis Optica,D009471,C(질환(Diseases)),False
+Neuronal firing,1,False,,,,False
+Neuroscience,1,True,Neurosciences,D009488,H(학문분야(Disciplines and Occupations)),False
+Neurotoxicity syndromes,1,True,Neurotoxicity Syndromes,D020258,C(질환(Diseases)),False
+Neurovascular compression,1,False,,,,False
+Neurovascular compression syndrome,1,False,,,,False
+Newborn,1,True,"Infant, Newborn",D007231,M(인구집단(Named Groups)),False
+Next generation sequencing,1,True,High-Throughput Nucleotide Sequencing,D059014,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Normative data,1,False,,,,False
+Nutritional status,1,True,Nutritional Status,D009752,"G(생물학적 현상(Phenomena and Processes));I(인문사회(Anthropology, Education, Sociology));N(보건의료(Health Care))",False
+Obesity,1,True,Obesity,D009765,C(질환(Diseases)),False
+Ocular flutter,1,False,,,,False
+Ocular motility disorder,1,True,Ocular Motility Disorders,D015835,C(질환(Diseases)),False
+Ocular torsion,1,False,,,,False
+Oculomotor abnormalities,1,False,,,,False
+Oculomotor nerve palsy,1,True,Oculomotor Nerve Diseases,D015840,C(질환(Diseases)),False
+Opsoclonus-myoclonus syndrome,1,True,Opsoclonus-Myoclonus Syndrome,D053578,C(질환(Diseases)),False
+Organophosphate poisoning,1,True,Organophosphate Poisoning,D062025,C(질환(Diseases)),False
+Orthostatic headache,1,True,Headache,D006261,C(질환(Diseases));F(정신의학·심리학(Psychiatry and Psychology));G(생물학적 현상(Phenomena and Processes)),False
+Ossification,1,True,Osteogenesis,D010012,G(생물학적 현상(Phenomena and Processes)),False
+Otolaryngology,1,True,Otolaryngology,D010036,H(학문분야(Disciplines and Occupations)),False
+Otolin-1,1,False,,,,False
+Otolith organs,1,False,,,,False
+Otolithic membrane,1,True,Otolithic Membrane,D010037,A(해부학(Anatomy)),False
+Otoliths,1,True,Otolithic Membrane,D010037,A(해부학(Anatomy)),False
+Ototoxicity,1,True,Ototoxicity,D000081015,C(질환(Diseases));G(생물학적 현상(Phenomena and Processes)),False
+Outcome and process assessment,1,True,"Outcome and Process Assessment, Health Care",D010043,N(보건의료(Health Care)),False
+Paraneoplastic cerebellar degeneration,1,True,Paraneoplastic Cerebellar Degeneration,D020362,C(질환(Diseases)),False
+Parasympathetic nerve,1,False,,,,False
+Parkinson disease,1,True,Parkinson Disease,D010300,C(질환(Diseases)),False
+Parkinsonian syndromes,1,True,Parkinsonian Disorders,D020734,C(질환(Diseases)),False
+Pediatrics,1,True,Pediatrics,D010372,H(학문분야(Disciplines and Occupations)),False
+Penetrating injury,1,True,"Wounds, Penetrating",D014950,C(질환(Diseases)),False
+Perception,1,True,Perception,D010465,F(정신의학·심리학(Psychiatry and Psychology)),False
+Perceptual disorders,1,True,Perceptual Disorders,D010468,C(질환(Diseases));F(정신의학·심리학(Psychiatry and Psychology)),False
+Perilymphatic fistula,1,True,Perilymphatic Fistula,D000099103,C(질환(Diseases)),False
+Periodic alternating nystagmus,1,True,"Nystagmus, Pathologic",D009759,C(질환(Diseases)),False
+Periodic fluctuation,1,False,,,,False
+Peripheral dizziness,1,False,,,,False
+Peripheral vertigo,1,True,Vertigo,D014717,C(질환(Diseases)),False
+Peripheral vestibular nerve disorder,1,False,,,,False
+Peripheral vestibulopathy,1,False,,,,False
+Physiological adaptation,1,True,"Adaptation, Physiological",D000222,G(생물학적 현상(Phenomena and Processes)),False
+Pneumocephalus,1,True,Pneumocephalus,D011007,C(질환(Diseases)),False
+Pneumolabyrinth,1,False,,,,False
+Polycythemia vera,1,True,Polycythemia Vera,D011087,C(질환(Diseases)),False
+Polypharmacy,1,True,Polypharmacy,D019338,E(분석·진단·치료 기법(Techniques and Equipment));N(보건의료(Health Care)),False
+Ponto-medullary junction,1,False,,,,False
+Position,1,False,,,,False
+Positional audiometry,1,False,,,,False
+Positron-emission tomography,1,True,Positron-Emission Tomography,D049268,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Postconcussional syndrome,1,True,Post-Concussion Syndrome,D038223,C(질환(Diseases)),False
+Posterior canal,1,False,,,,False
+Postoperative vertigo,1,False,,,,False
+Postprandial dizziness,1,False,,,,False
+Posttraumatic migraine,1,False,,,,False
+Posttraumatic vertigo,1,False,,,,False
+Posture,1,True,Posture,D011187,G(생물학적 현상(Phenomena and Processes)),False
+Premature birth,1,True,Premature Birth,D047928,C(질환(Diseases)),False
+Prevention,1,True,prevention  and  control,Q000517,Y(?),True
+Primary dysautonomias,1,True,Primary Dysautonomias,D054969,C(질환(Diseases)),False
+Principal component analysis,1,True,Principal Component Analysis,D025341,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Psychogenic dizziness,1,False,,,,False
+Pulse wave analysis,1,True,Pulse Wave Analysis,D063177,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Quality of life,1,True,Quality of Life,D011788,"I(인문사회(Anthropology, Education, Sociology));K(인문학(Humanities));N(보건의료(Health Care))",False
+RNA sequence analysis,1,True,"Sequence Analysis, RNA",D017423,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Radiation,1,True,Electromagnetic Radiation,D060733,G(생물학적 현상(Phenomena and Processes)),False
+Radiosurgeries,1,False,,,,False
+Rasch analysis,1,False,,,,False
+Raymond syndrome,1,False,,,,False
+Relapsing polychondritis,1,True,"Polychondritis, Relapsing",D011081,C(질환(Diseases)),False
+Risk,1,True,Risk,D012306,E(분석·진단·치료 기법(Techniques and Equipment));G(생물학적 현상(Phenomena and Processes));N(보건의료(Health Care)),False
+Risk factors,1,True,Risk Factors,D012307,E(분석·진단·치료 기법(Techniques and Equipment));N(보건의료(Health Care)),False
+Rotational vertebral artery compression,1,False,,,,False
+Routinely collected health data,1,True,Routinely Collected Health Data,D000085143,N(보건의료(Health Care)),False
+SARS-CoV-2,1,True,SARS-CoV-2,D000086402,B(생물(Organisms)),False
+Saccadic oscillation,1,False,,,,False
+Saccular hydrops,1,False,,,,False
+Sarcoidosis,1,True,Sarcoidosis,D012507,C(질환(Diseases)),False
+Sarcopenia,1,True,Sarcopenia,D055948,C(질환(Diseases)),False
+Satisfaction,1,True,Personal Satisfaction,D010549,F(정신의학·심리학(Psychiatry and Psychology)),False
+Scrub typhus,1,True,Scrub Typhus,D012612,C(질환(Diseases)),False
+Seasons,1,True,Seasons,D012621,G(생물학적 현상(Phenomena and Processes));N(보건의료(Health Care)),False
+Self-efficacy,1,True,Self Efficacy,D020377,F(정신의학·심리학(Psychiatry and Psychology)),False
+Single photon emission computed tomography,1,True,"Tomography, Emission-Computed, Single-Photon",D015899,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Skew deviation,1,True,Ocular Motility Disorders,D015835,C(질환(Diseases)),False
+Skull fractures,1,True,Skull Fractures,D012887,C(질환(Diseases)),False
+Sleep,1,True,Sleep,D012890,F(정신의학·심리학(Psychiatry and Psychology));G(생물학적 현상(Phenomena and Processes)),False
+Snake bites,1,True,Snake Bites,D012909,C(질환(Diseases)),False
+Solitary tract nucleus,1,True,Solitary Nucleus,D017552,A(해부학(Anatomy)),False
+Space flight,1,True,Space Flight,D013026,J(기술·산업(Technology and Food and Beverages)),False
+Space medicine,1,True,Aerospace Medicine,D000337,H(학문분야(Disciplines and Occupations)),False
+Spatial learning,1,True,Spatial Learning,D065853,F(정신의학·심리학(Psychiatry and Psychology)),False
+Spatial orientation,1,True,"Orientation, Spatial",D000072458,F(정신의학·심리학(Psychiatry and Psychology)),False
+Spike sorting,1,False,,,,False
+Spinocerebellar ataxia,1,True,Spinocerebellar Ataxias,D020754,C(질환(Diseases)),False
+Spinocerebellar ataxia type 28,1,False,,,,False
+Standardization,1,True,Reference Standards,D012015,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Superior semicircular canal dehiscence syndrome,1,True,Semicircular Canal Dehiscence,D000084322,C(질환(Diseases)),False
+Supine position,1,True,Supine Position,D016683,G(생물학적 현상(Phenomena and Processes)),False
+Suppression,1,False,,,,False
+Surgery,1,True,surgery,Q000601,Y(?),True
+Surgical decompression,1,True,"Decompression, Surgical",D019299,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Surveys and questionnaires,1,True,Surveys and Questionnaires,D011795,E(분석·진단·치료 기법(Techniques and Equipment));N(보건의료(Health Care)),False
+Sympathetic function,1,False,,,,False
+Sympathetic nerve,1,False,,,,False
+Synaptic transmission,1,True,Synaptic Transmission,D009435,G(생물학적 현상(Phenomena and Processes)),False
+Syncope,1,True,Syncope,D013575,C(질환(Diseases)),False
+Systemic lupus erythematous,1,False,,,,False
+Temporal bone,1,True,Temporal Bone,D013701,A(해부학(Anatomy)),False
+Tetrode electrode,1,False,,,,False
+Theoretical models,1,True,"Models, Theoretical",D008962,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Therapeutics,1,True,Therapeutics,D013812,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Therapy,1,True,therapy,Q000628,Y(?),True
+Thiamine deficiency,1,True,Thiamine Deficiency,D013832,C(질환(Diseases)),False
+Three dimensional reconstruction,1,False,,,,False
+Thrombosis,1,True,Thrombosis,D013927,C(질환(Diseases)),False
+Tilt-table test,1,True,Tilt-Table Test,D018667,E(분석·진단·치료 기법(Techniques and Equipment)),False
+Torsional nystagmus,1,False,,,,False
+Traumatic pneumolabyrinth,1,False,,,,False
+Traumatic vertigo,1,False,,,,False
+Treatment failure,1,True,Treatment Failure,D017211,E(분석·진단·치료 기법(Techniques and Equipment));N(보건의료(Health Care)),False
+Treatment outcome,1,True,Treatment Outcome,D016896,E(분석·진단·치료 기법(Techniques and Equipment));N(보건의료(Health Care)),False
+Trochlear nerve,1,True,Trochlear Nerve,D014321,A(해부학(Anatomy)),False
+Tumarkin otolithic crisis,1,False,,,,False
+Utriculo-ocular reflex,1,False,,,,False
+VOR gain,1,False,,,,False
+Vaccination,1,True,Vaccination,D014611,E(분석·진단·치료 기법(Techniques and Equipment));N(보건의료(Health Care)),False
+Validity,1,False,,,,False
+Valsalva maneuver,1,True,Valsalva Maneuver,D014636,E(분석·진단·치료 기법(Techniques and Equipment));G(생물학적 현상(Phenomena and Processes)),False
+Varicella-zoster virus infection,1,True,Varicella Zoster Virus Infection,D000073618,C(질환(Diseases)),False
+Vascular compression,1,False,,,,False
+Vasculitis,1,True,Vasculitis,D014657,C(질환(Diseases)),False
+Velocity step test,1,False,,,,False
+Velocity-storage,1,False,,,,False
+Ventrolateral medulla,1,False,,,,False
+Vertebral artery,1,True,Vertebral Artery,D014711,A(해부학(Anatomy)),False
+Vertebral artery dissection,1,True,Vertebral Artery Dissection,D020217,C(질환(Diseases)),False
+Vertebrobasilar dolichoectasia,1,True,Vertebrobasilar Insufficiency,D014715,C(질환(Diseases)),False
+Vertical nystagmus,1,True,"Nystagmus, Pathologic",D009759,C(질환(Diseases)),False
+Vestibular epilepsy,1,False,,,,False
+Vestibular function,1,False,,,,False
+Vestibular lesion,1,False,,,,False
+Vestibular nerve,1,True,Vestibular Nerve,D014725,A(해부학(Anatomy)),False
+Vestibular nucleus infarction,1,False,,,,False
+Vestibular rehabilitation exercise,1,False,,,,False
+Vestibular substitution device,1,False,,,,False
+Vestibular testing,1,False,,,,False
+Vestibulo-cardiovascular reflex,1,False,,,,False
+Video-oculography,1,False,,,,False
+Videonystagmography,1,False,,,,False
+Virtual reality exposure therapy,1,True,Virtual Reality Exposure Therapy,D063367,F(정신의학·심리학(Psychiatry and Psychology)),False
+Vision,1,True,"Vision, Ocular",D014785,F(정신의학·심리학(Psychiatry and Psychology));G(생물학적 현상(Phenomena and Processes)),False
+Visual fixation,1,True,"Fixation, Ocular",D005403,G(생물학적 현상(Phenomena and Processes)),False
+Visual vertigo,1,False,,,,False
+Visuospatial memory,1,False,,,,False
+Vitamins,1,True,Vitamins,D014815,D(화학물질·약물(Chemicals and Drugs)),False
+Vomiting,1,True,Vomiting,D014839,C(질환(Diseases)),False
+Weightlessness,1,True,Weightlessness,D014893,G(생물학적 현상(Phenomena and Processes)),False
+Women,1,True,Women,D014930,M(인구집단(Named Groups)),False
+Yoga,1,True,Yoga,D015013,E(분석·진단·치료 기법(Techniques and Equipment));K(인문학(Humanities)),False
+Zoledronic acid,1,True,Zoledronic Acid,D000077211,D(화학물질·약물(Chemicals and Drugs)),False

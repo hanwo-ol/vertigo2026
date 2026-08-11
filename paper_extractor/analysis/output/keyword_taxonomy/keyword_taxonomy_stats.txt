@@ -1,0 +1,17 @@
+=== 커뮤니티 탐지 다중시드 안정성 (seed 0~29, 30회, Louvain vs Leiden) ===
+[Louvain] 군집 개수 범위: 6~9개 (평균 7.2) / 파티션 간 평균 ARI: 0.577
+[Leiden] 군집 개수 범위: 6~9개 (평균 7.3) / 파티션 간 평균 ARI: 0.637
+
+--- 수작업 버킷 구성원의 시드 간 co-clustering 비율 (Louvain vs Leiden) ---
+전통 3대 질환 (네트워크에 남은 4개): Louvain 7.8% / Leiden 1.7%
+신흥 질환 (네트워크에 남은 4개): Louvain 15.6% / Leiden 14.4%
+디지털헬스/AI (네트워크에 남은 4개): Louvain 48.9% / Leiden 46.7%
+
+Louvain vs Leiden 대표 파티션(seed=0) 자체 일치도: Louvain(seed=0) vs Leiden(seed=0) (공통 120개): ARI=0.550, NMI=0.681
+
+=== 세 분류 체계 간 쌍별 일치도 (커뮤니티 탐지는 Leiden 채택) ===
+수작업 10카테고리 vs Leiden(seed=0) (공통 120개): ARI=0.034, NMI=0.219
+수작업 10카테고리 vs MeSH 최상위 브랜치 (공통 322개): ARI=0.612, NMI=0.512
+Leiden(seed=0) vs MeSH 최상위 브랜치 (공통 96개): ARI=0.038, NMI=0.233
+
+해석: 수작업-MeSH는 상대적으로 높게 일치(ARI 0.6대) — 둘 다 결국 '개념 종류'라는 같은 축을 측정하기 때문이다. 커뮤니티 탐지(Louvain·Leiden 공통)는 수작업·MeSH 양쪽과 거의 무관하다 (ARI 0.04 안팎) — '공동 언급 맥락'이 개념 기반 분류축과는 사실상 독립적인 정보라는 뜻이며, 이 결론은 Louvain 단독이 아니라 Leiden으로도 재확인됐다.

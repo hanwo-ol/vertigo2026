@@ -1,0 +1,18 @@
+=== 키워드 지형도(방향 B) 요약 ===
+네트워크 노드(등장 2회 이상): 120개, 엣지: 453개
+Leiden 커뮤니티 수: 8개
+  #0 (29개): Vertigo, Sudden hearing loss, Sensorineural hearing loss, Vestibular neuritis, Bilateral vestibulopathy, Hearing loss
+  #1 (25개): Dizziness, Vestibular diseases, Vestibule, Aged, Orthostatic hypotension, Orthostatic intolerance
+  #2 (16개): Nystagmus, Cerebellum, Brainstem, Ataxia, Ramsay Hunt syndrome, Downbeat nystagmus
+  #3 (15개): Benign paroxysmal positional vertigo, Vestibular system, Virtual reality, Horizontal canal, Carbamazepine, Mobile applications
+  #4 (14개): Vestibulo-ocular reflex, Vestibular function tests, Semicircular canals, Head impulse test, Video head impulse test, Caloric tests
+  #5 (12개): Meniere disease, Endolymphatic hydrops, Magnetic resonance imaging, Vestibular evoked myogenic potentials, Inner ear, Vestibular
+  #6 (6개): Headache, Migraine disorders, Diagnosis, Vestibular migraine, Dissection, Miller Fisher syndrome
+  #7 (3개): Prevalence, Big data, Health insurance
+
+=== 수작업 3버킷 vs Leiden 커뮤니티 대조 ===
+전통 3대 질환: {'Benign paroxysmal positional vertigo': 3, 'Vestibular neuritis': 0, 'Meniere disease': 5, 'Vestibular neuronitis': 4} → 커뮤니티 #3에 1/4개 몰림
+신흥 질환: {'Central vertigo': 1, 'Persistent postural-perceptual dizziness': 1, 'Vestibular migraine': 6, 'Bilateral vestibulopathy': 0} → 커뮤니티 #1에 2/4개 몰림
+디지털헬스/AI: {'Big data': 7, 'Virtual reality': 3, 'Telemedicine': 3, 'Mobile applications': 3} → 커뮤니티 #3에 3/4개 몰림
+
+Leiden이 찾은 전체 커뮤니티 수: 8개 (상위 8개 크기: [29, 25, 16, 15, 14, 12, 6, 3])

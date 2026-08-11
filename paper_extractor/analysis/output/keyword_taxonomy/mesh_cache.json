@@ -1,0 +1,4150 @@
+{
+ "AFG3L2 gene": {
+  "matched": false
+ },
+ "Abducens nerve": {
+  "matched": true,
+  "uid": "68000010",
+  "canonical_name": "Abducens Nerve",
+  "meshui": "D000010",
+  "treenums": [
+   "A08.800.800.120.030"
+  ],
+  "year_introduced": "1977"
+ },
+ "Abducens nerve palsy": {
+  "matched": true,
+  "uid": "68020434",
+  "canonical_name": "Abducens Nerve Diseases",
+  "meshui": "D020434",
+  "treenums": [
+   "C10.292.150"
+  ],
+  "year_introduced": "2000"
+ },
+ "Accidental falls": {
+  "matched": true,
+  "uid": "68000058",
+  "canonical_name": "Accidental Falls",
+  "meshui": "D000058",
+  "treenums": [
+   "N06.850.135.122"
+  ],
+  "year_introduced": "1991(1987)"
+ },
+ "Acoustic neuroma": {
+  "matched": true,
+  "uid": "68009464",
+  "canonical_name": "Neuroma, Acoustic",
+  "meshui": "D009464",
+  "treenums": [
+   "C04.557.465.625.650.595.610",
+   "C04.557.580.600.610.595.610",
+   "C04.557.580.625.650.595.610",
+   "C04.588.614.300.015",
+   "C04.588.614.596.240.015",
+   "C09.218.807.800.675",
+   "C09.647.675",
+   "C10.292.225.750",
+   "C10.292.910.600"
+  ],
+  "year_introduced": "1978"
+ },
+ "Acute arterial hypotension": {
+  "matched": false
+ },
+ "Acute peripheral vestibulopathy": {
+  "matched": true,
+  "uid": "68020338",
+  "canonical_name": "Vestibular Neuronitis",
+  "meshui": "D020338",
+  "treenums": [
+   "C09.218.807.800.837",
+   "C10.292.910.850"
+  ],
+  "year_introduced": "2000"
+ },
+ "Acute unilateral vestibulopathy": {
+  "matched": false
+ },
+ "Acute vestibular neuritis": {
+  "matched": true,
+  "uid": "68020338",
+  "canonical_name": "Vestibular Neuronitis",
+  "meshui": "D020338",
+  "treenums": [
+   "C09.218.807.800.837",
+   "C10.292.910.850"
+  ],
+  "year_introduced": "2000"
+ },
+ "Acute vestibular syndrome": {
+  "matched": false
+ },
+ "Adrenergic function test": {
+  "matched": false
+ },
+ "Age": {
+  "matched": false
+ },
+ "Aged": {
+  "matched": true,
+  "uid": "68000368",
+  "canonical_name": "Aged",
+  "meshui": "D000368",
+  "treenums": [
+   "M01.060.116.100"
+  ],
+  "year_introduced": "1966"
+ },
+ "Alfa-glucosidase inhibitor": {
+  "matched": false
+ },
+ "Aminoglycosides": {
+  "matched": true,
+  "uid": "68000617",
+  "canonical_name": "Aminoglycosides",
+  "meshui": "D000617",
+  "treenums": [
+   "D09.408.051"
+  ],
+  "year_introduced": "1974"
+ },
+ "Animal model": {
+  "matched": true,
+  "uid": "68023421",
+  "canonical_name": "Models, Animal",
+  "meshui": "D023421",
+  "treenums": [
+   "E05.598"
+  ],
+  "year_introduced": "2001"
+ },
+ "Anterior semicircular canal": {
+  "matched": false
+ },
+ "Anti-GQ1b antibody syndrome": {
+  "matched": false
+ },
+ "Antihypertensive agents": {
+  "matched": true,
+  "uid": "82000959",
+  "canonical_name": "Antihypertensive Agents",
+  "meshui": "D000959",
+  "treenums": [
+   "D000959"
+  ],
+  "year_introduced": ""
+ },
+ "Anxiety": {
+  "matched": true,
+  "uid": "68001007",
+  "canonical_name": "Anxiety",
+  "meshui": "D001007",
+  "treenums": [
+   "F01.470.132"
+  ],
+  "year_introduced": ""
+ },
+ "Apogeotropic direction changing positional nystagm": {
+  "matched": false
+ },
+ "Aquaporins": {
+  "matched": true,
+  "uid": "68020346",
+  "canonical_name": "Aquaporins",
+  "meshui": "D020346",
+  "treenums": [
+   "D12.776.157.530.400.500.040",
+   "D12.776.543.550.450.730.040",
+   "D12.776.543.585.400.730.040"
+  ],
+  "year_introduced": "1999"
+ },
+ "Area postrema": {
+  "matched": true,
+  "uid": "68031608",
+  "canonical_name": "Area Postrema",
+  "meshui": "D031608",
+  "treenums": [
+   "A06.688.178.500",
+   "A08.186.211.132.810.591.500.286",
+   "A08.713.049.500"
+  ],
+  "year_introduced": "2003"
+ },
+ "Arnold-Chiari malformation": {
+  "matched": true,
+  "uid": "68001139",
+  "canonical_name": "Arnold-Chiari Malformation",
+  "meshui": "D001139",
+  "treenums": [
+   "C10.500.680.291",
+   "C16.131.666.680.291"
+  ],
+  "year_introduced": "2000(1963)"
+ },
+ "Arterial dissection": {
+  "matched": true,
+  "uid": "2103329",
+  "canonical_name": "Dissection, Blood Vessel",
+  "meshui": "D000094665",
+  "treenums": [
+   "C14.907.055.448"
+  ],
+  "year_introduced": "2023"
+ },
+ "Artificial intelligence": {
+  "matched": true,
+  "uid": "68001185",
+  "canonical_name": "Artificial Intelligence",
+  "meshui": "D001185",
+  "treenums": [
+   "G17.035.250",
+   "L01.224.050.375"
+  ],
+  "year_introduced": "1986"
+ },
+ "Ataxia": {
+  "matched": true,
+  "uid": "68001259",
+  "canonical_name": "Ataxia",
+  "meshui": "D001259",
+  "treenums": [
+   "C10.597.350.090",
+   "C23.888.592.350.090"
+  ],
+  "year_introduced": ""
+ },
+ "Athletes": {
+  "matched": true,
+  "uid": "68056352",
+  "canonical_name": "Athletes",
+  "meshui": "D056352",
+  "treenums": [
+   "M01.072"
+  ],
+  "year_introduced": "2010"
+ },
+ "Audiovestibular": {
+  "matched": false
+ },
+ "Auditory brainstem response": {
+  "matched": true,
+  "uid": "68016057",
+  "canonical_name": "Evoked Potentials, Auditory, Brain Stem",
+  "meshui": "D016057",
+  "treenums": [
+   "G07.265.216.500.370.300",
+   "G07.888.250.300",
+   "G11.561.200.500.370.300"
+  ],
+  "year_introduced": "1991"
+ },
+ "Auditory threshold": {
+  "matched": true,
+  "uid": "68001309",
+  "canonical_name": "Auditory Threshold",
+  "meshui": "D001309",
+  "treenums": [
+   "F02.463.593.071.173",
+   "F02.463.593.710.190",
+   "G07.888.125.173"
+  ],
+  "year_introduced": "1968"
+ },
+ "Autoimmune": {
+  "matched": false
+ },
+ "Autoimmune inner ear disease": {
+  "matched": true,
+  "uid": "2108913",
+  "canonical_name": "Autoimmune Inner Ear Disease",
+  "meshui": "D000099105",
+  "treenums": [
+   "C09.218.568.001",
+   "C20.111.281"
+  ],
+  "year_introduced": "2026"
+ },
+ "Autoimmune thyroiditis": {
+  "matched": true,
+  "uid": "68050031",
+  "canonical_name": "Hashimoto Disease",
+  "meshui": "D050031",
+  "treenums": [
+   "C19.874.871.102.500",
+   "C20.111.809.500"
+  ],
+  "year_introduced": "2006"
+ },
+ "Autonomic dysfunction": {
+  "matched": true,
+  "uid": "68001342",
+  "canonical_name": "Autonomic Nervous System Diseases",
+  "meshui": "D001342",
+  "treenums": [
+   "C10.177"
+  ],
+  "year_introduced": "1981"
+ },
+ "Autonomic nervous system": {
+  "matched": true,
+  "uid": "68001341",
+  "canonical_name": "Autonomic Nervous System",
+  "meshui": "D001341",
+  "treenums": [
+   "A08.800.050"
+  ],
+  "year_introduced": ""
+ },
+ "Balance disorder": {
+  "matched": false
+ },
+ "Baroreflex": {
+  "matched": true,
+  "uid": "68017704",
+  "canonical_name": "Baroreflex",
+  "meshui": "D017704",
+  "treenums": [
+   "G09.330.380.057",
+   "G11.561.731.063"
+  ],
+  "year_introduced": "1994"
+ },
+ "Basilar artery": {
+  "matched": true,
+  "uid": "68001488",
+  "canonical_name": "Basilar Artery",
+  "meshui": "D001488",
+  "treenums": [
+   "A07.015.114.106"
+  ],
+  "year_introduced": ""
+ },
+ "Behavior": {
+  "matched": true,
+  "uid": "68001519",
+  "canonical_name": "Behavior",
+  "meshui": "D001519",
+  "treenums": [
+   "F01.145"
+  ],
+  "year_introduced": ""
+ },
+ "Benign paroxysmal positional vertigo": {
+  "matched": true,
+  "uid": "68065635",
+  "canonical_name": "Benign Paroxysmal Positional Vertigo",
+  "meshui": "D065635",
+  "treenums": [
+   "C09.218.568.900.883.500",
+   "C10.597.951.500",
+   "C23.888.592.958.500"
+  ],
+  "year_introduced": "2015"
+ },
+ "Big data": {
+  "matched": true,
+  "uid": "2028072",
+  "canonical_name": "Big Data",
+  "meshui": "D000077558",
+  "treenums": [
+   "L01.313.500.750.300.092"
+  ],
+  "year_introduced": "2019"
+ },
+ "Bilateral coordination": {
+  "matched": false
+ },
+ "Bilateral vestibulopathy": {
+  "matched": true,
+  "uid": "2016531",
+  "canonical_name": "Bilateral Vestibulopathy",
+  "meshui": "D000071699",
+  "treenums": [
+   "C09.218.568.900.442",
+   "C10.597.057",
+   "C23.888.592.057"
+  ],
+  "year_introduced": "2017"
+ },
+ "Biomarkers": {
+  "matched": true,
+  "uid": "68015415",
+  "canonical_name": "Biomarkers",
+  "meshui": "D015415",
+  "treenums": [
+   "D23.101"
+  ],
+  "year_introduced": "2016(1989)"
+ },
+ "Biomechanical phenomena": {
+  "matched": true,
+  "uid": "68001696",
+  "canonical_name": "Biomechanical Phenomena",
+  "meshui": "D001696",
+  "treenums": [
+   "G01.154.090",
+   "G01.374.089"
+  ],
+  "year_introduced": "1968"
+ },
+ "Block design": {
+  "matched": false
+ },
+ "Blood platelet": {
+  "matched": true,
+  "uid": "68001792",
+  "canonical_name": "Blood Platelets",
+  "meshui": "D001792",
+  "treenums": [
+   "A11.118.188",
+   "A15.145.229.188"
+  ],
+  "year_introduced": ""
+ },
+ "Body composition": {
+  "matched": true,
+  "uid": "68001823",
+  "canonical_name": "Body Composition",
+  "meshui": "D001823",
+  "treenums": [
+   "G02.111.130",
+   "G03.180",
+   "G07.100.049"
+  ],
+  "year_introduced": ""
+ },
+ "Bone conduction": {
+  "matched": true,
+  "uid": "68001844",
+  "canonical_name": "Bone Conduction",
+  "meshui": "D001844",
+  "treenums": [
+   "F02.830.816.263.500",
+   "G07.888.500.500",
+   "G11.561.790.263.398"
+  ],
+  "year_introduced": "1967(1964)"
+ },
+ "Brain concussion": {
+  "matched": true,
+  "uid": "68001924",
+  "canonical_name": "Brain Concussion",
+  "meshui": "D001924",
+  "treenums": [
+   "C10.228.140.199.444.250",
+   "C10.900.300.087.235.250",
+   "C10.900.300.350.300",
+   "C26.915.300.200.194.250",
+   "C26.915.300.450.500",
+   "C26.974.382.200"
+  ],
+  "year_introduced": "1965(1963)"
+ },
+ "Brain ischemia": {
+  "matched": true,
+  "uid": "68002545",
+  "canonical_name": "Brain Ischemia",
+  "meshui": "D002545",
+  "treenums": [
+   "C10.228.140.300.150",
+   "C14.907.253.092"
+  ],
+  "year_introduced": "2000(1979)"
+ },
+ "Brain magnetic resonance image": {
+  "matched": false
+ },
+ "Brain neoplasms": {
+  "matched": true,
+  "uid": "68001932",
+  "canonical_name": "Brain Neoplasms",
+  "meshui": "D001932",
+  "treenums": [
+   "C04.588.614.250.195",
+   "C10.228.140.211",
+   "C10.551.240.250"
+  ],
+  "year_introduced": ""
+ },
+ "Brain stem infarctions": {
+  "matched": true,
+  "uid": "68020526",
+  "canonical_name": "Brain Stem Infarctions",
+  "meshui": "D020526",
+  "treenums": [
+   "C10.228.140.300.150.477.100",
+   "C10.228.140.300.775.200.100",
+   "C14.907.253.092.477.100",
+   "C14.907.253.855.200.100",
+   "C23.550.513.355.250.100",
+   "C23.550.717.489.250.100"
+  ],
+  "year_introduced": "2000"
+ },
+ "Brainstem": {
+  "matched": true,
+  "uid": "68001933",
+  "canonical_name": "Brain Stem",
+  "meshui": "D001933",
+  "treenums": [
+   "A08.186.211.132"
+  ],
+  "year_introduced": ""
+ },
+ "Brainstem vertigo": {
+  "matched": true,
+  "uid": "68014717",
+  "canonical_name": "Vertigo",
+  "meshui": "D014717",
+  "treenums": [
+   "C09.218.568.900.883",
+   "C10.597.951",
+   "C23.888.592.958"
+  ],
+  "year_introduced": ""
+ },
+ "COVID-19": {
+  "matched": true,
+  "uid": "2052179",
+  "canonical_name": "COVID-19",
+  "meshui": "D000086382",
+  "treenums": [
+   "C01.748.610.763.500",
+   "C01.925.705.500",
+   "C01.925.782.600.550.200.163",
+   "C08.381.677.807.500",
+   "C08.730.610.763.500"
+  ],
+  "year_introduced": "2021(2020)"
+ },
+ "COVID-19 vaccines": {
+  "matched": true,
+  "uid": "2052191",
+  "canonical_name": "COVID-19 Vaccines",
+  "meshui": "D000086663",
+  "treenums": [
+   "D20.215.894.899.085"
+  ],
+  "year_introduced": "2021"
+ },
+ "Calcitonin gene-related peptide": {
+  "matched": true,
+  "uid": "68015740",
+  "canonical_name": "Calcitonin Gene-Related Peptide",
+  "meshui": "D015740",
+  "treenums": [
+   "D12.644.400.097",
+   "D12.776.631.650.097"
+  ],
+  "year_introduced": "1990"
+ },
+ "Caloric paresis": {
+  "matched": false
+ },
+ "Caloric tests": {
+  "matched": true,
+  "uid": "68002150",
+  "canonical_name": "Caloric Tests",
+  "meshui": "D002150",
+  "treenums": [
+   "E01.370.382.900.150"
+  ],
+  "year_introduced": "1991(1975)"
+ },
+ "Carbamazepine": {
+  "matched": true,
+  "uid": "68002220",
+  "canonical_name": "Carbamazepine",
+  "meshui": "D002220",
+  "treenums": [
+   "D03.633.300.240.127"
+  ],
+  "year_introduced": "1972 (1968)"
+ },
+ "Cardiac arrhythmia": {
+  "matched": true,
+  "uid": "68001145",
+  "canonical_name": "Arrhythmias, Cardiac",
+  "meshui": "D001145",
+  "treenums": [
+   "C14.280.067",
+   "C23.550.073"
+  ],
+  "year_introduced": "2008 (1963)"
+ },
+ "Cardiovascular diseases": {
+  "matched": true,
+  "uid": "68002318",
+  "canonical_name": "Cardiovascular Diseases",
+  "meshui": "D002318",
+  "treenums": [
+   "C14"
+  ],
+  "year_introduced": ""
+ },
+ "Case reports": {
+  "matched": true,
+  "uid": "68002363",
+  "canonical_name": "Case Reports",
+  "meshui": "D002363",
+  "treenums": [
+   "V03.100"
+  ],
+  "year_introduced": "2008(1966)"
+ },
+ "Center of pressure": {
+  "matched": false
+ },
+ "Central nervous system venous angioma": {
+  "matched": true,
+  "uid": "68020787",
+  "canonical_name": "Central Nervous System Venous Angioma",
+  "meshui": "D020787",
+  "treenums": [
+   "C04.557.645.375.185",
+   "C10.500.190.100",
+   "C14.240.850.875.124",
+   "C16.131.666.190.100"
+  ],
+  "year_introduced": "2000"
+ },
+ "Central origin vertigo": {
+  "matched": true,
+  "uid": "68014717",
+  "canonical_name": "Vertigo",
+  "meshui": "D014717",
+  "treenums": [
+   "C09.218.568.900.883",
+   "C10.597.951",
+   "C23.888.592.958"
+  ],
+  "year_introduced": ""
+ },
+ "Central positional nystagmus": {
+  "matched": false
+ },
+ "Central vertigo": {
+  "matched": false
+ },
+ "Central vestibulopathy": {
+  "matched": false
+ },
+ "Cerebellar ataxia": {
+  "matched": true,
+  "uid": "68002524",
+  "canonical_name": "Cerebellar Ataxia",
+  "meshui": "D002524",
+  "treenums": [
+   "C10.228.140.252.190",
+   "C10.597.350.090.500",
+   "C23.888.592.350.090.200"
+  ],
+  "year_introduced": "1968"
+ },
+ "Cerebellar diseases": {
+  "matched": true,
+  "uid": "68002526",
+  "canonical_name": "Cerebellar Diseases",
+  "meshui": "D002526",
+  "treenums": [
+   "C10.228.140.252"
+  ],
+  "year_introduced": ""
+ },
+ "Cerebellar dysfunction": {
+  "matched": true,
+  "uid": "68002526",
+  "canonical_name": "Cerebellar Diseases",
+  "meshui": "D002526",
+  "treenums": [
+   "C10.228.140.252"
+  ],
+  "year_introduced": ""
+ },
+ "Cerebellar vermis": {
+  "matched": true,
+  "uid": "68065814",
+  "canonical_name": "Cerebellar Vermis",
+  "meshui": "D065814",
+  "treenums": [
+   "A08.186.211.132.810.428.200.212.299"
+  ],
+  "year_introduced": "2015"
+ },
+ "Cerebellum": {
+  "matched": true,
+  "uid": "68002531",
+  "canonical_name": "Cerebellum",
+  "meshui": "D002531",
+  "treenums": [
+   "A08.186.211.132.810.428.200"
+  ],
+  "year_introduced": ""
+ },
+ "Cerebral infarction": {
+  "matched": true,
+  "uid": "68002544",
+  "canonical_name": "Cerebral Infarction",
+  "meshui": "D002544",
+  "treenums": [
+   "C10.228.140.300.150.477.200",
+   "C10.228.140.300.775.200.200",
+   "C14.907.253.092.477.200",
+   "C14.907.253.855.200.200",
+   "C23.550.513.355.250.200",
+   "C23.550.717.489.250.200"
+  ],
+  "year_introduced": "1979"
+ },
+ "Cervical vertigo": {
+  "matched": true,
+  "uid": "2108914",
+  "canonical_name": "Cervical Dizziness",
+  "meshui": "D000099106",
+  "treenums": [
+   "C23.888.592.612.553.001",
+   "C23.888.592.763.237.001"
+  ],
+  "year_introduced": "2026"
+ },
+ "Cervical vestibular evoked myogenic potentials": {
+  "matched": true,
+  "uid": "68058585",
+  "canonical_name": "Vestibular Evoked Myogenic Potentials",
+  "meshui": "D058585",
+  "treenums": [
+   "G07.265.216.500.385.500"
+  ],
+  "year_introduced": "2011"
+ },
+ "Cholesteatoma": {
+  "matched": true,
+  "uid": "68002781",
+  "canonical_name": "Cholesteatoma",
+  "meshui": "D002781",
+  "treenums": [
+   "C17.800.428.260"
+  ],
+  "year_introduced": ""
+ },
+ "Cholinesterase inhibitor": {
+  "matched": true,
+  "uid": "82002800",
+  "canonical_name": "Cholinesterase Inhibitors",
+  "meshui": "D002800",
+  "treenums": [
+   "D002800"
+  ],
+  "year_introduced": ""
+ },
+ "Chronic otitis media": {
+  "matched": false
+ },
+ "Chronic subjective dizziness": {
+  "matched": true,
+  "uid": "2108911",
+  "canonical_name": "Persistent Postural-Perceptual Dizziness",
+  "meshui": "D000099102",
+  "treenums": [
+   "C09.218.568.900.553",
+   "C23.888.592.763.237.003"
+  ],
+  "year_introduced": "2026"
+ },
+ "Chronic unilateral vestibulopathy": {
+  "matched": false
+ },
+ "Clarithromycin": {
+  "matched": true,
+  "uid": "68017291",
+  "canonical_name": "Clarithromycin",
+  "meshui": "D017291",
+  "treenums": [
+   "D02.540.576.500.992.100"
+  ],
+  "year_introduced": "1993"
+ },
+ "Cogan syndrome": {
+  "matched": true,
+  "uid": "68055952",
+  "canonical_name": "Cogan Syndrome",
+  "meshui": "D055952",
+  "treenums": [
+   "C10.114.001",
+   "C10.292.910.299",
+   "C11.180",
+   "C14.907.940.320"
+  ],
+  "year_introduced": "2010"
+ },
+ "Cognition": {
+  "matched": true,
+  "uid": "68003071",
+  "canonical_name": "Cognition",
+  "meshui": "D003071",
+  "treenums": [
+   "F02.463.188"
+  ],
+  "year_introduced": ""
+ },
+ "Compensation": {
+  "matched": true,
+  "uid": "68035881",
+  "canonical_name": "Compensation and Redress",
+  "meshui": "D035881",
+  "treenums": [
+   "I01.880.604.583.050",
+   "N03.219.075",
+   "N03.706.535.125"
+  ],
+  "year_introduced": "2003"
+ },
+ "Compensation and redress": {
+  "matched": true,
+  "uid": "68035881",
+  "canonical_name": "Compensation and Redress",
+  "meshui": "D035881",
+  "treenums": [
+   "I01.880.604.583.050",
+   "N03.219.075",
+   "N03.706.535.125"
+  ],
+  "year_introduced": "2003"
+ },
+ "Computer simulation": {
+  "matched": true,
+  "uid": "68003198",
+  "canonical_name": "Computer Simulation",
+  "meshui": "D003198",
+  "treenums": [
+   "L01.224.160"
+  ],
+  "year_introduced": "1987"
+ },
+ "Criteria": {
+  "matched": true,
+  "uid": "81000592",
+  "canonical_name": "standards",
+  "meshui": "Q000592",
+  "treenums": [
+   "Y06.040"
+  ],
+  "year_introduced": "1968"
+ },
+ "Cupula dynamics": {
+  "matched": false
+ },
+ "Customized vestibular exercise": {
+  "matched": false
+ },
+ "Customized vestibular rehabilitation": {
+  "matched": false
+ },
+ "Customized vestibular rehabilitation exercise": {
+  "matched": false
+ },
+ "Deafness": {
+  "matched": true,
+  "uid": "68003638",
+  "canonical_name": "Deafness",
+  "meshui": "D003638",
+  "treenums": [
+   "C09.218.458.341.186",
+   "C10.597.751.418.341.186",
+   "C23.888.592.763.393.341.186"
+  ],
+  "year_introduced": "DEAF-MUTISM was heading 1963-1979"
+ },
+ "Dementia": {
+  "matched": true,
+  "uid": "68003704",
+  "canonical_name": "Dementia",
+  "meshui": "D003704",
+  "treenums": [
+   "C10.228.140.380",
+   "F03.615.400"
+  ],
+  "year_introduced": "1981(1963)"
+ },
+ "Demyelinating diseases": {
+  "matched": true,
+  "uid": "68003711",
+  "canonical_name": "Demyelinating Diseases",
+  "meshui": "D003711",
+  "treenums": [
+   "C10.314"
+  ],
+  "year_introduced": "1979"
+ },
+ "Depression": {
+  "matched": true,
+  "uid": "68003866",
+  "canonical_name": "Depressive Disorder",
+  "meshui": "D003866",
+  "treenums": [
+   "F03.600.300"
+  ],
+  "year_introduced": "1981"
+ },
+ "Diagnosis": {
+  "matched": true,
+  "uid": "81000175",
+  "canonical_name": "diagnosis",
+  "meshui": "Q000175",
+  "treenums": [
+   "Y04"
+  ],
+  "year_introduced": "1966"
+ },
+ "Diagnostic accuracy": {
+  "matched": false
+ },
+ "Diagnostic criteria": {
+  "matched": false
+ },
+ "Differential diagnosis": {
+  "matched": true,
+  "uid": "68003937",
+  "canonical_name": "Diagnosis, Differential",
+  "meshui": "D003937",
+  "treenums": [
+   "E01.171"
+  ],
+  "year_introduced": ""
+ },
+ "Diffuse axonal injury": {
+  "matched": true,
+  "uid": "68020833",
+  "canonical_name": "Diffuse Axonal Injury",
+  "meshui": "D020833",
+  "treenums": [
+   "C10.228.140.199.388.500",
+   "C10.900.300.087.219.500",
+   "C26.915.300.200.188.500"
+  ],
+  "year_introduced": "2000"
+ },
+ "Dimenhydrinate": {
+  "matched": true,
+  "uid": "68004111",
+  "canonical_name": "Dimenhydrinate",
+  "meshui": "D004111",
+  "treenums": [
+   "D02.092.471.320.250",
+   "D02.455.426.559.389.115.250.250",
+   "D03.633.100.759.758.824.751.162",
+   "D26.310.368"
+  ],
+  "year_introduced": ""
+ },
+ "Diplopia": {
+  "matched": true,
+  "uid": "68004172",
+  "canonical_name": "Diplopia",
+  "meshui": "D004172",
+  "treenums": [
+   "C10.597.751.941.339",
+   "C11.966.339",
+   "C23.888.592.763.941.339"
+  ],
+  "year_introduced": ""
+ },
+ "Direction changing head-shaking nystagmus": {
+  "matched": false
+ },
+ "Direction-changing nystagmus": {
+  "matched": false
+ },
+ "Disability evaluation": {
+  "matched": true,
+  "uid": "68004185",
+  "canonical_name": "Disability Evaluation",
+  "meshui": "D004185",
+  "treenums": [
+   "E01.370.400"
+  ],
+  "year_introduced": ""
+ },
+ "Disease management": {
+  "matched": true,
+  "uid": "81000628",
+  "canonical_name": "therapy",
+  "meshui": "Q000628",
+  "treenums": [
+   "Y11"
+  ],
+  "year_introduced": "1966"
+ },
+ "Disease prevention": {
+  "matched": false
+ },
+ "Dissection": {
+  "matched": true,
+  "uid": "68004210",
+  "canonical_name": "Dissection",
+  "meshui": "D004210",
+  "treenums": [
+   "E01.370.225.998.221",
+   "E04.221",
+   "E05.200.998.221"
+  ],
+  "year_introduced": ""
+ },
+ "Dissociated vertical-torsional nystagmus": {
+  "matched": false
+ },
+ "Diuretics": {
+  "matched": true,
+  "uid": "82004232",
+  "canonical_name": "Diuretics",
+  "meshui": "D004232",
+  "treenums": [
+   "D004232"
+  ],
+  "year_introduced": ""
+ },
+ "Dizziness": {
+  "matched": true,
+  "uid": "68014717",
+  "canonical_name": "Vertigo",
+  "meshui": "D014717",
+  "treenums": [
+   "C09.218.568.900.883",
+   "C10.597.951",
+   "C23.888.592.958"
+  ],
+  "year_introduced": ""
+ },
+ "Dizziness handicap inventory": {
+  "matched": false
+ },
+ "Downbeat nystagmus": {
+  "matched": false
+ },
+ "Drug interactions": {
+  "matched": true,
+  "uid": "68004347",
+  "canonical_name": "Drug Interactions",
+  "meshui": "D004347",
+  "treenums": [
+   "G07.690.773.968"
+  ],
+  "year_introduced": "1972"
+ },
+ "Dural arteriovenous fistula": {
+  "matched": true,
+  "uid": "68020785",
+  "canonical_name": "Central Nervous System Vascular Malformations",
+  "meshui": "D020785",
+  "treenums": [
+   "C10.500.190",
+   "C14.240.850.875",
+   "C16.131.240.850.875",
+   "C16.131.666.190"
+  ],
+  "year_introduced": "2000"
+ },
+ "Ear surgery": {
+  "matched": true,
+  "uid": "68013506",
+  "canonical_name": "Otologic Surgical Procedures",
+  "meshui": "D013506",
+  "treenums": [
+   "E04.580.450"
+  ],
+  "year_introduced": "1998"
+ },
+ "Electrophysiology": {
+  "matched": true,
+  "uid": "68004594",
+  "canonical_name": "Electrophysiology",
+  "meshui": "D004594",
+  "treenums": [
+   "H01.158.344.528",
+   "H01.158.782.236"
+  ],
+  "year_introduced": ""
+ },
+ "Encephalitis": {
+  "matched": true,
+  "uid": "68004660",
+  "canonical_name": "Encephalitis",
+  "meshui": "D004660",
+  "treenums": [
+   "C10.228.140.430",
+   "C10.586.250"
+  ],
+  "year_introduced": ""
+ },
+ "Endolymphatic hydrops": {
+  "matched": true,
+  "uid": "68018159",
+  "canonical_name": "Endolymphatic Hydrops",
+  "meshui": "D018159",
+  "treenums": [
+   "C09.218.568.217"
+  ],
+  "year_introduced": "1994"
+ },
+ "Endolymphatic hydrops imaging": {
+  "matched": false
+ },
+ "Endolymphatic sac": {
+  "matched": true,
+  "uid": "68004712",
+  "canonical_name": "Endolymphatic Sac",
+  "meshui": "D004712",
+  "treenums": [
+   "A09.246.300.909.957.360.701",
+   "A09.923.500.957.360.701"
+  ],
+  "year_introduced": "1991(1979)"
+ },
+ "Epidemiology": {
+  "matched": true,
+  "uid": "81000453",
+  "canonical_name": "epidemiology",
+  "meshui": "Q000453",
+  "treenums": [
+   "Y09.010"
+  ],
+  "year_introduced": "1989"
+ },
+ "Epidural anesthesia": {
+  "matched": true,
+  "uid": "68000767",
+  "canonical_name": "Anesthesia, Epidural",
+  "meshui": "D000767",
+  "treenums": [
+   "E03.155.086.131"
+  ],
+  "year_introduced": "1972(1971)"
+ },
+ "Epileptic vertigo": {
+  "matched": true,
+  "uid": "68012640",
+  "canonical_name": "Seizures",
+  "meshui": "D012640",
+  "treenums": [
+   "C10.597.742",
+   "C23.888.592.742"
+  ],
+  "year_introduced": "1979"
+ },
+ "Evidence-Based Medicine": {
+  "matched": true,
+  "uid": "68019317",
+  "canonical_name": "Evidence-Based Medicine",
+  "meshui": "D019317",
+  "treenums": [
+   "H02.249.750",
+   "H02.403.200.400",
+   "N04.590.374.214",
+   "N05.300.319"
+  ],
+  "year_introduced": "1997"
+ },
+ "Eye abnormalities": {
+  "matched": true,
+  "uid": "68005124",
+  "canonical_name": "Eye Abnormalities",
+  "meshui": "D005124",
+  "treenums": [
+   "C11.250",
+   "C16.131.384"
+  ],
+  "year_introduced": "1990"
+ },
+ "Eye manifestation": {
+  "matched": true,
+  "uid": "68005132",
+  "canonical_name": "Eye Manifestations",
+  "meshui": "D005132",
+  "treenums": [
+   "C11.300",
+   "C23.888.307"
+  ],
+  "year_introduced": ""
+ },
+ "Eye movement measurement": {
+  "matched": true,
+  "uid": "68053483",
+  "canonical_name": "Eye Movement Measurements",
+  "meshui": "D053483",
+  "treenums": [
+   "E01.370.380.230",
+   "E01.370.405.312"
+  ],
+  "year_introduced": "2007"
+ },
+ "Eye movements": {
+  "matched": true,
+  "uid": "68005133",
+  "canonical_name": "Eye Movements",
+  "meshui": "D005133",
+  "treenums": [
+   "G11.427.410.140",
+   "G14.350"
+  ],
+  "year_introduced": ""
+ },
+ "Eye-tracking": {
+  "matched": true,
+  "uid": "2052079",
+  "canonical_name": "Eye-Tracking Technology",
+  "meshui": "D000084542",
+  "treenums": [
+   "E01.370.380.230.642",
+   "E01.370.405.312.642",
+   "J01.293.688.001"
+  ],
+  "year_introduced": "2021"
+ },
+ "Eye-tracking technology": {
+  "matched": true,
+  "uid": "2052079",
+  "canonical_name": "Eye-Tracking Technology",
+  "meshui": "D000084542",
+  "treenums": [
+   "E01.370.380.230.642",
+   "E01.370.405.312.642",
+   "J01.293.688.001"
+  ],
+  "year_introduced": "2021"
+ },
+ "EyeSeeCam": {
+  "matched": false
+ },
+ "Facial paralysis": {
+  "matched": true,
+  "uid": "68005158",
+  "canonical_name": "Facial Paralysis",
+  "meshui": "D005158",
+  "treenums": [
+   "C07.465.327",
+   "C10.597.622.214",
+   "C23.888.592.636.214"
+  ],
+  "year_introduced": ""
+ },
+ "Factors": {
+  "matched": false
+ },
+ "Falls": {
+  "matched": true,
+  "uid": "68000058",
+  "canonical_name": "Accidental Falls",
+  "meshui": "D000058",
+  "treenums": [
+   "N06.850.135.122"
+  ],
+  "year_introduced": "1991(1987)"
+ },
+ "Fatigibility": {
+  "matched": false
+ },
+ "Fatigue": {
+  "matched": true,
+  "uid": "68005221",
+  "canonical_name": "Fatigue",
+  "meshui": "D005221",
+  "treenums": [
+   "C23.888.369"
+  ],
+  "year_introduced": ""
+ },
+ "Fistula": {
+  "matched": true,
+  "uid": "68005402",
+  "canonical_name": "Fistula",
+  "meshui": "D005402",
+  "treenums": [
+   "C23.300.575"
+  ],
+  "year_introduced": ""
+ },
+ "Floccular infarction": {
+  "matched": false
+ },
+ "Fluctuating hearing loss": {
+  "matched": false
+ },
+ "Follow-up studies": {
+  "matched": true,
+  "uid": "68005500",
+  "canonical_name": "Follow-Up Studies",
+  "meshui": "D005500",
+  "treenums": [
+   "E05.318.372.500.750.249",
+   "N05.715.360.330.500.750.350",
+   "N06.850.520.450.500.750.350"
+  ],
+  "year_introduced": "1967(1965)"
+ },
+ "Foramen magnum stenosis": {
+  "matched": false
+ },
+ "Frenzel goggles": {
+  "matched": false
+ },
+ "Friedreich ataxia": {
+  "matched": true,
+  "uid": "68005621",
+  "canonical_name": "Friedreich Ataxia",
+  "meshui": "D005621",
+  "treenums": [
+   "C10.228.140.252.700.150",
+   "C10.228.854.787.200",
+   "C10.574.500.825.200",
+   "C16.320.400.780.200",
+   "C18.452.660.300"
+  ],
+  "year_introduced": "2000(1966)"
+ },
+ "Frontal lobe": {
+  "matched": true,
+  "uid": "68005625",
+  "canonical_name": "Frontal Lobe",
+  "meshui": "D005625",
+  "treenums": [
+   "A08.186.211.200.885.287.500.270"
+  ],
+  "year_introduced": ""
+ },
+ "Gait": {
+  "matched": true,
+  "uid": "68005684",
+  "canonical_name": "Gait",
+  "meshui": "D005684",
+  "treenums": [
+   "E01.370.600.250",
+   "G11.427.410.568.900.750"
+  ],
+  "year_introduced": ""
+ },
+ "Gait ataxia": {
+  "matched": true,
+  "uid": "68020234",
+  "canonical_name": "Gait Ataxia",
+  "meshui": "D020234",
+  "treenums": [
+   "C10.597.350.090.750",
+   "C10.597.404.450",
+   "C23.888.592.350.090.600",
+   "C23.888.592.413.450"
+  ],
+  "year_introduced": "2000"
+ },
+ "Galvanic vestibular stimulation": {
+  "matched": false
+ },
+ "Gaze palsy": {
+  "matched": false
+ },
+ "Gaze stabilization": {
+  "matched": false
+ },
+ "Gene expression profiling": {
+  "matched": true,
+  "uid": "68046228",
+  "canonical_name": "Microarray Analysis",
+  "meshui": "D046228",
+  "treenums": [
+   "E05.588.570"
+  ],
+  "year_introduced": "2005"
+ },
+ "Genes": {
+  "matched": true,
+  "uid": "68005796",
+  "canonical_name": "Genes",
+  "meshui": "D005796",
+  "treenums": [
+   "G05.360.340.024.340"
+  ],
+  "year_introduced": "1965"
+ },
+ "Genetic studies": {
+  "matched": false
+ },
+ "Genetics": {
+  "matched": true,
+  "uid": "81000235",
+  "canonical_name": "genetics",
+  "meshui": "Q000235",
+  "treenums": [
+   "Y05.050",
+   "Y08.010"
+  ],
+  "year_introduced": "1978"
+ },
+ "Gentamicin": {
+  "matched": true,
+  "uid": "68005839",
+  "canonical_name": "Gentamicins",
+  "meshui": "D005839",
+  "treenums": [
+   "D09.408.051.374"
+  ],
+  "year_introduced": "1978"
+ },
+ "Ginseng": {
+  "matched": true,
+  "uid": "68005894",
+  "canonical_name": "Panax",
+  "meshui": "D005894",
+  "treenums": [
+   "B01.875.800.575.912.250.087.500"
+  ],
+  "year_introduced": ""
+ },
+ "Glufosinate": {
+  "matched": false
+ },
+ "Golf": {
+  "matched": true,
+  "uid": "68006055",
+  "canonical_name": "Golf",
+  "meshui": "D006055",
+  "treenums": [
+   "I03.450.642.845.400"
+  ],
+  "year_introduced": "1990(1976)"
+ },
+ "Gravity": {
+  "matched": true,
+  "uid": "68006112",
+  "canonical_name": "Gravitation",
+  "meshui": "D006112",
+  "treenums": [
+   "G01.060.350"
+  ],
+  "year_introduced": ""
+ },
+ "Hashimoto’s encephalitis": {
+  "matched": false
+ },
+ "Head": {
+  "matched": true,
+  "uid": "68006257",
+  "canonical_name": "Head",
+  "meshui": "D006257",
+  "treenums": [
+   "A01.456"
+  ],
+  "year_introduced": ""
+ },
+ "Head impulse test": {
+  "matched": true,
+  "uid": "68064087",
+  "canonical_name": "Head Impulse Test",
+  "meshui": "D064087",
+  "treenums": [
+   "E01.370.382.900.640"
+  ],
+  "year_introduced": "2014"
+ },
+ "Head trauma": {
+  "matched": true,
+  "uid": "68006259",
+  "canonical_name": "Craniocerebral Trauma",
+  "meshui": "D006259",
+  "treenums": [
+   "C10.900.300",
+   "C26.915.300"
+  ],
+  "year_introduced": "2000(1966)"
+ },
+ "Head-mounted display": {
+  "matched": true,
+  "uid": "2030937",
+  "canonical_name": "Smart Glasses",
+  "meshui": "D000080310",
+  "treenums": [
+   "E07.305.906.750",
+   "L01.224.230.260.550.750"
+  ],
+  "year_introduced": "2020"
+ },
+ "Head-shaking nystagmus": {
+  "matched": false
+ },
+ "Headache": {
+  "matched": true,
+  "uid": "68006261",
+  "canonical_name": "Headache",
+  "meshui": "D006261",
+  "treenums": [
+   "C23.888.592.612.441",
+   "F02.830.816.444.441",
+   "G11.561.790.444.473"
+  ],
+  "year_introduced": "2006 (1963)"
+ },
+ "Health insurance": {
+  "matched": true,
+  "uid": "68007348",
+  "canonical_name": "Insurance, Health",
+  "meshui": "D007348",
+  "treenums": [
+   "N03.219.521.576.343"
+  ],
+  "year_introduced": ""
+ },
+ "Hearing fluctuation": {
+  "matched": false
+ },
+ "Hearing loss": {
+  "matched": true,
+  "uid": "68034381",
+  "canonical_name": "Hearing Loss",
+  "meshui": "D034381",
+  "treenums": [
+   "C09.218.458.341",
+   "C10.597.751.418.341",
+   "C23.888.592.763.393.341"
+  ],
+  "year_introduced": "2003"
+ },
+ "Hearing recovery": {
+  "matched": false
+ },
+ "Hemi-seesaw nystagmus": {
+  "matched": false
+ },
+ "Hemifacial spasm": {
+  "matched": true,
+  "uid": "68019569",
+  "canonical_name": "Hemifacial Spasm",
+  "meshui": "D019569",
+  "treenums": [
+   "C07.465.364",
+   "C10.597.613.750.400",
+   "C23.888.592.608.750.400"
+  ],
+  "year_introduced": "1998"
+ },
+ "Hemiparesis": {
+  "matched": true,
+  "uid": "68010291",
+  "canonical_name": "Paresis",
+  "meshui": "D010291",
+  "treenums": [
+   "C10.597.636",
+   "C23.888.592.643"
+  ],
+  "year_introduced": "1963"
+ },
+ "Hemispheric dominance": {
+  "matched": false
+ },
+ "Hemodynamics": {
+  "matched": true,
+  "uid": "68006439",
+  "canonical_name": "Hemodynamics",
+  "meshui": "D006439",
+  "treenums": [
+   "G09.330.380"
+  ],
+  "year_introduced": "2008, 1966-2003 (1964)"
+ },
+ "Hemorrhage": {
+  "matched": true,
+  "uid": "68006470",
+  "canonical_name": "Hemorrhage",
+  "meshui": "D006470",
+  "treenums": [
+   "C23.550.414"
+  ],
+  "year_introduced": ""
+ },
+ "Hemosiderin": {
+  "matched": true,
+  "uid": "68006485",
+  "canonical_name": "Hemosiderin",
+  "meshui": "D006485",
+  "treenums": [
+   "D12.776.556.526"
+  ],
+  "year_introduced": "1966(1963)"
+ },
+ "Herpes zoster oticus": {
+  "matched": true,
+  "uid": "68016697",
+  "canonical_name": "Herpes Zoster Oticus",
+  "meshui": "D016697",
+  "treenums": [
+   "C01.925.256.466.930.750.733",
+   "C07.465.299.750",
+   "C09.218.513",
+   "C10.292.319.750"
+  ],
+  "year_introduced": "1992"
+ },
+ "Histopathology": {
+  "matched": true,
+  "uid": "81000473",
+  "canonical_name": "pathology",
+  "meshui": "Q000473",
+  "treenums": [
+   "Y02.050"
+  ],
+  "year_introduced": "1966"
+ },
+ "Horizontal canal": {
+  "matched": false
+ },
+ "Horner syndrome": {
+  "matched": true,
+  "uid": "68006732",
+  "canonical_name": "Horner Syndrome",
+  "meshui": "D006732",
+  "treenums": [
+   "C10.177.350",
+   "C10.228.140.232.750",
+   "C10.597.690.362.500",
+   "C11.710.528.500",
+   "C23.888.592.708.362.500"
+  ],
+  "year_introduced": "2000(1966)"
+ },
+ "Hypergravity": {
+  "matched": true,
+  "uid": "68018471",
+  "canonical_name": "Hypergravity",
+  "meshui": "D018471",
+  "treenums": [
+   "G01.060.350.369.300"
+  ],
+  "year_introduced": "1995"
+ },
+ "Hypertension": {
+  "matched": true,
+  "uid": "68006973",
+  "canonical_name": "Hypertension",
+  "meshui": "D006973",
+  "treenums": [
+   "C14.907.489"
+  ],
+  "year_introduced": ""
+ },
+ "Hypotension": {
+  "matched": true,
+  "uid": "68007022",
+  "canonical_name": "Hypotension",
+  "meshui": "D007022",
+  "treenums": [
+   "C14.907.514"
+  ],
+  "year_introduced": ""
+ },
+ "Hypoxic brain damage": {
+  "matched": true,
+  "uid": "68002534",
+  "canonical_name": "Hypoxia, Brain",
+  "meshui": "D002534",
+  "treenums": [
+   "C10.228.140.624",
+   "C23.888.852.079.797"
+  ],
+  "year_introduced": "2000(1963)"
+ },
+ "Iatrogenic disease": {
+  "matched": true,
+  "uid": "68007049",
+  "canonical_name": "Iatrogenic Disease",
+  "meshui": "D007049",
+  "treenums": [
+   "C23.550.291.875"
+  ],
+  "year_introduced": ""
+ },
+ "Ictal phase": {
+  "matched": false
+ },
+ "Idiopathic intracranial hypertension": {
+  "matched": true,
+  "uid": "68011559",
+  "canonical_name": "Pseudotumor Cerebri",
+  "meshui": "D011559",
+  "treenums": [
+   "C10.228.140.631.750"
+  ],
+  "year_introduced": "1973(1964)"
+ },
+ "IgA vasculitis": {
+  "matched": true,
+  "uid": "68011695",
+  "canonical_name": "IgA Vasculitis",
+  "meshui": "D011695",
+  "treenums": [
+   "C14.907.940.777",
+   "C15.378.100.802.375",
+   "C15.378.463.515.580",
+   "C17.800.862.329",
+   "C20.543.520.600",
+   "C23.550.414.950.375",
+   "C23.888.885.687.375"
+  ],
+  "year_introduced": "2022(1975)"
+ },
+ "Imbalance": {
+  "matched": false
+ },
+ "Immunotherapy": {
+  "matched": true,
+  "uid": "68007167",
+  "canonical_name": "Immunotherapy",
+  "meshui": "D007167",
+  "treenums": [
+   "E02.095.465.425"
+  ],
+  "year_introduced": "1973"
+ },
+ "Incidence": {
+  "matched": true,
+  "uid": "81000453",
+  "canonical_name": "epidemiology",
+  "meshui": "Q000453",
+  "treenums": [
+   "Y09.010"
+  ],
+  "year_introduced": "1989"
+ },
+ "Inertial senor": {
+  "matched": false
+ },
+ "Inferior olivary nucleus": {
+  "matched": true,
+  "uid": "2106411",
+  "canonical_name": "Inferior Olivary Complex",
+  "meshui": "D000095746",
+  "treenums": [
+   "A08.186.211.132.810.591.500.430",
+   "A08.186.211.132.810.591.750.250"
+  ],
+  "year_introduced": "2024"
+ },
+ "Inferior vestibular neuritis": {
+  "matched": false
+ },
+ "Injury": {
+  "matched": true,
+  "uid": "68014947",
+  "canonical_name": "Wounds and Injuries",
+  "meshui": "D014947",
+  "treenums": [
+   "C26"
+  ],
+  "year_introduced": ""
+ },
+ "Inner ear": {
+  "matched": true,
+  "uid": "68007758",
+  "canonical_name": "Ear, Inner",
+  "meshui": "D007758",
+  "treenums": [
+   "A09.246.300"
+  ],
+  "year_introduced": "2006 (1963)"
+ },
+ "Inner ear disease": {
+  "matched": true,
+  "uid": "68007759",
+  "canonical_name": "Labyrinth Diseases",
+  "meshui": "D007759",
+  "treenums": [
+   "C09.218.568"
+  ],
+  "year_introduced": ""
+ },
+ "Intermediolateral nucleus": {
+  "matched": true,
+  "uid": "68066152",
+  "canonical_name": "Spinal Cord Lateral Horn",
+  "meshui": "D066152",
+  "treenums": [
+   "A08.186.854.443"
+  ],
+  "year_introduced": "2015"
+ },
+ "Internuclear ophthalmoplegia": {
+  "matched": true,
+  "uid": "68015835",
+  "canonical_name": "Ocular Motility Disorders",
+  "meshui": "D015835",
+  "treenums": [
+   "C10.228.758",
+   "C10.292.562",
+   "C11.590"
+  ],
+  "year_introduced": "1990"
+ },
+ "Intracanalicular mass": {
+  "matched": false
+ },
+ "Intracranial hypotension": {
+  "matched": true,
+  "uid": "68019585",
+  "canonical_name": "Intracranial Hypotension",
+  "meshui": "D019585",
+  "treenums": [
+   "C10.228.140.638"
+  ],
+  "year_introduced": "1998"
+ },
+ "Intravenous gadolinium": {
+  "matched": false
+ },
+ "Ion channel": {
+  "matched": true,
+  "uid": "68007473",
+  "canonical_name": "Ion Channels",
+  "meshui": "D007473",
+  "treenums": [
+   "D12.776.157.530.400",
+   "D12.776.543.550.450",
+   "D12.776.543.585.400"
+  ],
+  "year_introduced": "1979"
+ },
+ "Ischemia": {
+  "matched": true,
+  "uid": "68007511",
+  "canonical_name": "Ischemia",
+  "meshui": "D007511",
+  "treenums": [
+   "C23.550.513"
+  ],
+  "year_introduced": ""
+ },
+ "Ischemic stroke": {
+  "matched": true,
+  "uid": "2052021",
+  "canonical_name": "Ischemic Stroke",
+  "meshui": "D000083242",
+  "treenums": [
+   "C10.228.140.300.775.400",
+   "C14.907.253.855.400"
+  ],
+  "year_introduced": "2021"
+ },
+ "Isolated infarcts of the pons": {
+  "matched": false
+ },
+ "Item response theory": {
+  "matched": false
+ },
+ "Korea": {
+  "matched": true,
+  "uid": "68007723",
+  "canonical_name": "Korea",
+  "meshui": "D007723",
+  "treenums": [
+   "Z01.252.474.557",
+   "Z01.586.407"
+  ],
+  "year_introduced": ""
+ },
+ "Korea National Health and Nutrition Examination Surveys": {
+  "matched": false
+ },
+ "Laboratories": {
+  "matched": true,
+  "uid": "68007753",
+  "canonical_name": "Laboratories",
+  "meshui": "D007753",
+  "treenums": [
+   "J03.520",
+   "N02.278.487"
+  ],
+  "year_introduced": ""
+ },
+ "Labyrinth": {
+  "matched": true,
+  "uid": "68007758",
+  "canonical_name": "Ear, Inner",
+  "meshui": "D007758",
+  "treenums": [
+   "A09.246.300"
+  ],
+  "year_introduced": "2006 (1963)"
+ },
+ "Labyrinth diseases": {
+  "matched": true,
+  "uid": "68007759",
+  "canonical_name": "Labyrinth Diseases",
+  "meshui": "D007759",
+  "treenums": [
+   "C09.218.568"
+  ],
+  "year_introduced": ""
+ },
+ "Labyrinthitis": {
+  "matched": true,
+  "uid": "68007762",
+  "canonical_name": "Labyrinthitis",
+  "meshui": "D007762",
+  "treenums": [
+   "C09.218.568.558",
+   "C09.218.705.371"
+  ],
+  "year_introduced": "1991(1979)"
+ },
+ "Lasers": {
+  "matched": true,
+  "uid": "68007834",
+  "canonical_name": "Lasers",
+  "meshui": "D007834",
+  "treenums": [
+   "E07.632.490",
+   "E07.710.520"
+  ],
+  "year_introduced": "1965(1963)"
+ },
+ "Leukemia": {
+  "matched": true,
+  "uid": "68007938",
+  "canonical_name": "Leukemia",
+  "meshui": "D007938",
+  "treenums": [
+   "C04.557.337",
+   "C15.378.508"
+  ],
+  "year_introduced": ""
+ },
+ "Light cupula": {
+  "matched": false
+ },
+ "Listeria monocytogenes": {
+  "matched": true,
+  "uid": "68008089",
+  "canonical_name": "Listeria monocytogenes",
+  "meshui": "D008089",
+  "treenums": [
+   "B03.353.500.500.500",
+   "B03.510.100.500.500",
+   "B03.510.460.400.410.485.500"
+  ],
+  "year_introduced": ""
+ },
+ "Locus of control": {
+  "matched": true,
+  "uid": "68007389",
+  "canonical_name": "Internal-External Control",
+  "meshui": "D007389",
+  "treenums": [
+   "F01.829.379"
+  ],
+  "year_introduced": "1972"
+ },
+ "Magnetic resonance imaging": {
+  "matched": true,
+  "uid": "68008279",
+  "canonical_name": "Magnetic Resonance Imaging",
+  "meshui": "D008279",
+  "treenums": [
+   "E01.370.350.825.500"
+  ],
+  "year_introduced": "1988"
+ },
+ "Medial vestibular nucleus": {
+  "matched": true,
+  "uid": "68014726",
+  "canonical_name": "Vestibular Nuclei",
+  "meshui": "D014726",
+  "treenums": [
+   "A08.186.211.132.810.428.600.800",
+   "A09.923.375"
+  ],
+  "year_introduced": "1967(1965)"
+ },
+ "Medication": {
+  "matched": true,
+  "uid": "68004364",
+  "canonical_name": "Pharmaceutical Preparations",
+  "meshui": "D004364",
+  "treenums": [
+   "D26"
+  ],
+  "year_introduced": "1998(1963)"
+ },
+ "Meniere disease": {
+  "matched": true,
+  "uid": "68008575",
+  "canonical_name": "Meniere Disease",
+  "meshui": "D008575",
+  "treenums": [
+   "C09.218.568.217.500"
+  ],
+  "year_introduced": "2008 (1963)"
+ },
+ "Meningioma": {
+  "matched": true,
+  "uid": "68008579",
+  "canonical_name": "Meningioma",
+  "meshui": "D008579",
+  "treenums": [
+   "C04.557.580.520",
+   "C04.557.645.520",
+   "C04.588.614.250.580.500",
+   "C10.551.240.500.500"
+  ],
+  "year_introduced": ""
+ },
+ "Meningitis": {
+  "matched": true,
+  "uid": "68008581",
+  "canonical_name": "Meningitis",
+  "meshui": "D008581",
+  "treenums": [
+   "C10.586.625"
+  ],
+  "year_introduced": ""
+ },
+ "Meningoencephalitis": {
+  "matched": true,
+  "uid": "68008590",
+  "canonical_name": "Meningoencephalitis",
+  "meshui": "D008590",
+  "treenums": [
+   "C01.207.245.550",
+   "C01.207.570",
+   "C10.228.140.430.550",
+   "C10.228.228.245.550",
+   "C10.228.228.570",
+   "C10.586.250.550",
+   "C10.586.625.500"
+  ],
+  "year_introduced": ""
+ },
+ "Mesencephalon": {
+  "matched": true,
+  "uid": "68008636",
+  "canonical_name": "Mesencephalon",
+  "meshui": "D008636",
+  "treenums": [
+   "A08.186.211.132.659"
+  ],
+  "year_introduced": ""
+ },
+ "Mesodiencephalic infarction": {
+  "matched": false
+ },
+ "Meteorology": {
+  "matched": true,
+  "uid": "68055904",
+  "canonical_name": "Meteorology",
+  "meshui": "D055904",
+  "treenums": [
+   "H01.277.687",
+   "H01.671.547"
+  ],
+  "year_introduced": "2009"
+ },
+ "Metronidazole": {
+  "matched": true,
+  "uid": "68008795",
+  "canonical_name": "Metronidazole",
+  "meshui": "D008795",
+  "treenums": [
+   "D02.640.672.500",
+   "D03.383.129.308.658.500"
+  ],
+  "year_introduced": "1964"
+ },
+ "Mice": {
+  "matched": true,
+  "uid": "68051379",
+  "canonical_name": "Mice",
+  "meshui": "D051379",
+  "treenums": [
+   "B01.050.150.900.649.313.992.635.505.500"
+  ],
+  "year_introduced": "2006"
+ },
+ "Midbrain": {
+  "matched": true,
+  "uid": "68008636",
+  "canonical_name": "Mesencephalon",
+  "meshui": "D008636",
+  "treenums": [
+   "A08.186.211.132.659"
+  ],
+  "year_introduced": ""
+ },
+ "Middle ear pressure therapy": {
+  "matched": false
+ },
+ "Migraine": {
+  "matched": true,
+  "uid": "68008881",
+  "canonical_name": "Migraine Disorders",
+  "meshui": "D008881",
+  "treenums": [
+   "C10.228.140.546.399.750"
+  ],
+  "year_introduced": "2006 (1963)"
+ },
+ "Migraine disorders": {
+  "matched": true,
+  "uid": "68008881",
+  "canonical_name": "Migraine Disorders",
+  "meshui": "D008881",
+  "treenums": [
+   "C10.228.140.546.399.750"
+  ],
+  "year_introduced": "2006 (1963)"
+ },
+ "Miller Fisher syndrome": {
+  "matched": true,
+  "uid": "68019846",
+  "canonical_name": "Miller Fisher Syndrome",
+  "meshui": "D019846",
+  "treenums": [
+   "C10.114.750.100.500",
+   "C10.228.140.252.500",
+   "C10.292.562.350",
+   "C10.314.750.450.500",
+   "C10.668.829.800.750.300.500",
+   "C11.590.312",
+   "C20.111.258.750.400.500"
+  ],
+  "year_introduced": "1998"
+ },
+ "Minerals": {
+  "matched": true,
+  "uid": "68008903",
+  "canonical_name": "Minerals",
+  "meshui": "D008903",
+  "treenums": [
+   "D01.578"
+  ],
+  "year_introduced": "/metabolism was MINERAL METABOLISM 1963-1965"
+ },
+ "Mobile applications": {
+  "matched": true,
+  "uid": "68063731",
+  "canonical_name": "Mobile Applications",
+  "meshui": "D063731",
+  "treenums": [
+   "L01.224.900.685"
+  ],
+  "year_introduced": "2014"
+ },
+ "Mouse": {
+  "matched": true,
+  "uid": "68051379",
+  "canonical_name": "Mice",
+  "meshui": "D051379",
+  "treenums": [
+   "B01.050.150.900.649.313.992.635.505.500"
+  ],
+  "year_introduced": "2006"
+ },
+ "Mucosa-associated lymphoid tissue lymphoma": {
+  "matched": true,
+  "uid": "68018442",
+  "canonical_name": "Lymphoma, B-Cell, Marginal Zone",
+  "meshui": "D018442",
+  "treenums": [
+   "C04.557.386.480.150.570",
+   "C15.604.515.569.480.150.570",
+   "C20.683.515.761.480.150.570"
+  ],
+  "year_introduced": "2008 (1995)"
+ },
+ "Multicenter study": {
+  "matched": true,
+  "uid": "68016448",
+  "canonical_name": "Multicenter Study",
+  "meshui": "D016448",
+  "treenums": [
+   "V03.650"
+  ],
+  "year_introduced": "2008(1991)"
+ },
+ "Multimodal integration": {
+  "matched": false
+ },
+ "Multiple sclerosis": {
+  "matched": true,
+  "uid": "68009103",
+  "canonical_name": "Multiple Sclerosis",
+  "meshui": "D009103",
+  "treenums": [
+   "C10.114.375.500",
+   "C10.314.350.500",
+   "C20.111.258.250.500"
+  ],
+  "year_introduced": ""
+ },
+ "Myasthenia gravis": {
+  "matched": true,
+  "uid": "68009157",
+  "canonical_name": "Myasthenia Gravis",
+  "meshui": "D009157",
+  "treenums": [
+   "C04.588.614.550.500",
+   "C04.730.856.490",
+   "C10.114.656",
+   "C10.574.781.588",
+   "C10.668.758.725",
+   "C20.111.258.500"
+  ],
+  "year_introduced": ""
+ },
+ "Møller’s criteria": {
+  "matched": false
+ },
+ "Nerve compression syndrome": {
+  "matched": true,
+  "uid": "68009408",
+  "canonical_name": "Nerve Compression Syndromes",
+  "meshui": "D009408",
+  "treenums": [
+   "C10.668.829.550"
+  ],
+  "year_introduced": "1973(1972)"
+ },
+ "Neurodegenerative disorders": {
+  "matched": true,
+  "uid": "68019636",
+  "canonical_name": "Neurodegenerative Diseases",
+  "meshui": "D019636",
+  "treenums": [
+   "C10.574"
+  ],
+  "year_introduced": "1998"
+ },
+ "Neuroimaging": {
+  "matched": true,
+  "uid": "68059906",
+  "canonical_name": "Neuroimaging",
+  "meshui": "D059906",
+  "treenums": [
+   "E01.370.350.578",
+   "E01.370.376.537",
+   "E05.629"
+  ],
+  "year_introduced": "2012"
+ },
+ "Neuromyelitis optica": {
+  "matched": true,
+  "uid": "68009471",
+  "canonical_name": "Neuromyelitis Optica",
+  "meshui": "D009471",
+  "treenums": [
+   "C10.114.375.600.500",
+   "C10.114.375.800",
+   "C10.292.700.550.500",
+   "C10.314.350.600.500",
+   "C10.314.350.800",
+   "C11.640.576.695",
+   "C20.111.258.250.550.500",
+   "C20.111.258.250.775"
+  ],
+  "year_introduced": "1991(1975)"
+ },
+ "Neuromyelitis optica spectrum disorder": {
+  "matched": true,
+  "uid": "68009471",
+  "canonical_name": "Neuromyelitis Optica",
+  "meshui": "D009471",
+  "treenums": [
+   "C10.114.375.600.500",
+   "C10.114.375.800",
+   "C10.292.700.550.500",
+   "C10.314.350.600.500",
+   "C10.314.350.800",
+   "C11.640.576.695",
+   "C20.111.258.250.550.500",
+   "C20.111.258.250.775"
+  ],
+  "year_introduced": "1991(1975)"
+ },
+ "Neuronal firing": {
+  "matched": false
+ },
+ "Neuroscience": {
+  "matched": true,
+  "uid": "68009488",
+  "canonical_name": "Neurosciences",
+  "meshui": "D009488",
+  "treenums": [
+   "H01.158.610"
+  ],
+  "year_introduced": "1986"
+ },
+ "Neurotoxicity syndromes": {
+  "matched": true,
+  "uid": "68020258",
+  "canonical_name": "Neurotoxicity Syndromes",
+  "meshui": "D020258",
+  "treenums": [
+   "C10.720",
+   "C25.723.705"
+  ],
+  "year_introduced": "2000"
+ },
+ "Neurovascular compression": {
+  "matched": false
+ },
+ "Neurovascular compression syndrome": {
+  "matched": false
+ },
+ "Newborn": {
+  "matched": true,
+  "uid": "68007231",
+  "canonical_name": "Infant, Newborn",
+  "meshui": "D007231",
+  "treenums": [
+   "M01.060.703.520"
+  ],
+  "year_introduced": ""
+ },
+ "Next generation sequencing": {
+  "matched": true,
+  "uid": "68059014",
+  "canonical_name": "High-Throughput Nucleotide Sequencing",
+  "meshui": "D059014",
+  "treenums": [
+   "E05.393.760.319"
+  ],
+  "year_introduced": "2011"
+ },
+ "Normative data": {
+  "matched": false
+ },
+ "Nutritional status": {
+  "matched": true,
+  "uid": "68009752",
+  "canonical_name": "Nutritional Status",
+  "meshui": "D009752",
+  "treenums": [
+   "G07.203.650.650",
+   "I01.240.425.635",
+   "N01.224.425.525"
+  ],
+  "year_introduced": "1987"
+ },
+ "Nystagmus": {
+  "matched": true,
+  "uid": "68009759",
+  "canonical_name": "Nystagmus, Pathologic",
+  "meshui": "D009759",
+  "treenums": [
+   "C10.292.562.675",
+   "C11.590.400"
+  ],
+  "year_introduced": "2000"
+ },
+ "Nystagmus, Pathologic": {
+  "matched": true,
+  "uid": "68009759",
+  "canonical_name": "Nystagmus, Pathologic",
+  "meshui": "D009759",
+  "treenums": [
+   "C10.292.562.675",
+   "C11.590.400"
+  ],
+  "year_introduced": "2000"
+ },
+ "Obesity": {
+  "matched": true,
+  "uid": "68009765",
+  "canonical_name": "Obesity",
+  "meshui": "D009765",
+  "treenums": [
+   "C18.654.726.750.500",
+   "C23.888.144.699.500"
+  ],
+  "year_introduced": ""
+ },
+ "Ocular flutter": {
+  "matched": false
+ },
+ "Ocular motility disorder": {
+  "matched": true,
+  "uid": "68015835",
+  "canonical_name": "Ocular Motility Disorders",
+  "meshui": "D015835",
+  "treenums": [
+   "C10.228.758",
+   "C10.292.562",
+   "C11.590"
+  ],
+  "year_introduced": "1990"
+ },
+ "Ocular torsion": {
+  "matched": false
+ },
+ "Oculomotor abnormalities": {
+  "matched": false
+ },
+ "Oculomotor nerve palsy": {
+  "matched": true,
+  "uid": "68015840",
+  "canonical_name": "Oculomotor Nerve Diseases",
+  "meshui": "D015840",
+  "treenums": [
+   "C10.292.562.700",
+   "C11.590.436"
+  ],
+  "year_introduced": "2000(1990)"
+ },
+ "Ophthalmoplegia": {
+  "matched": true,
+  "uid": "68009886",
+  "canonical_name": "Ophthalmoplegia",
+  "meshui": "D009886",
+  "treenums": [
+   "C10.292.562.750",
+   "C10.597.622.447",
+   "C11.590.472",
+   "C23.888.592.636.447"
+  ],
+  "year_introduced": "1979"
+ },
+ "Opsoclonus-myoclonus syndrome": {
+  "matched": true,
+  "uid": "68053578",
+  "canonical_name": "Opsoclonus-Myoclonus Syndrome",
+  "meshui": "D053578",
+  "treenums": [
+   "C04.588.614.550.600",
+   "C04.730.856.596",
+   "C10.228.758.500",
+   "C10.292.562.831",
+   "C10.574.781.662",
+   "C10.597.350.500.500",
+   "C11.590.725"
+  ],
+  "year_introduced": "2007"
+ },
+ "Organophosphate poisoning": {
+  "matched": true,
+  "uid": "68062025",
+  "canonical_name": "Organophosphate Poisoning",
+  "meshui": "D062025",
+  "treenums": [
+   "C25.723.717"
+  ],
+  "year_introduced": "2013"
+ },
+ "Orthostatic": {
+  "matched": true,
+  "uid": "2028241",
+  "canonical_name": "Standing Position",
+  "meshui": "D000078783",
+  "treenums": [
+   "G11.427.695.600"
+  ],
+  "year_introduced": "2019"
+ },
+ "Orthostatic dizziness": {
+  "matched": false
+ },
+ "Orthostatic headache": {
+  "matched": true,
+  "uid": "68006261",
+  "canonical_name": "Headache",
+  "meshui": "D006261",
+  "treenums": [
+   "C23.888.592.612.441",
+   "F02.830.816.444.441",
+   "G11.561.790.444.473"
+  ],
+  "year_introduced": "2006 (1963)"
+ },
+ "Orthostatic hypotension": {
+  "matched": true,
+  "uid": "68007024",
+  "canonical_name": "Hypotension, Orthostatic",
+  "meshui": "D007024",
+  "treenums": [
+   "C10.177.575.600.450",
+   "C14.907.514.482"
+  ],
+  "year_introduced": ""
+ },
+ "Orthostatic intolerance": {
+  "matched": true,
+  "uid": "68054971",
+  "canonical_name": "Orthostatic Intolerance",
+  "meshui": "D054971",
+  "treenums": [
+   "C10.177.575.600",
+   "C23.888.592.610"
+  ],
+  "year_introduced": "2009"
+ },
+ "Ossification": {
+  "matched": true,
+  "uid": "68010012",
+  "canonical_name": "Osteogenesis",
+  "meshui": "D010012",
+  "treenums": [
+   "G07.345.500.325.377.625.050.500.729",
+   "G11.427.578.050.500.729"
+  ],
+  "year_introduced": "1965"
+ },
+ "Osteoporosis": {
+  "matched": true,
+  "uid": "68015663",
+  "canonical_name": "Osteoporosis, Postmenopausal",
+  "meshui": "D015663",
+  "treenums": [
+   "C05.116.198.579.610",
+   "C18.452.104.579.610"
+  ],
+  "year_introduced": "1990"
+ },
+ "Otolaryngology": {
+  "matched": true,
+  "uid": "68010036",
+  "canonical_name": "Otolaryngology",
+  "meshui": "D010036",
+  "treenums": [
+   "H02.403.810.526"
+  ],
+  "year_introduced": "1980"
+ },
+ "Otolin-1": {
+  "matched": false
+ },
+ "Otolith": {
+  "matched": true,
+  "uid": "68010037",
+  "canonical_name": "Otolithic Membrane",
+  "meshui": "D010037",
+  "treenums": [
+   "A09.246.300.909.625.125.680",
+   "A09.923.500.625.125.680"
+  ],
+  "year_introduced": "1991(1983)"
+ },
+ "Otolith organs": {
+  "matched": false
+ },
+ "Otolithic membrane": {
+  "matched": true,
+  "uid": "68010037",
+  "canonical_name": "Otolithic Membrane",
+  "meshui": "D010037",
+  "treenums": [
+   "A09.246.300.909.625.125.680",
+   "A09.923.500.625.125.680"
+  ],
+  "year_introduced": "1991(1983)"
+ },
+ "Otoliths": {
+  "matched": true,
+  "uid": "68010037",
+  "canonical_name": "Otolithic Membrane",
+  "meshui": "D010037",
+  "treenums": [
+   "A09.246.300.909.625.125.680",
+   "A09.923.500.625.125.680"
+  ],
+  "year_introduced": "1991(1983)"
+ },
+ "Ototoxicity": {
+  "matched": true,
+  "uid": "2031054",
+  "canonical_name": "Ototoxicity",
+  "meshui": "D000081015",
+  "treenums": [
+   "C09.218.788",
+   "C23.550.753",
+   "C25.100.656",
+   "C26.733.650",
+   "G01.750.748.500.650"
+  ],
+  "year_introduced": "2020"
+ },
+ "Outcome and process assessment": {
+  "matched": true,
+  "uid": "68010043",
+  "canonical_name": "Outcome and Process Assessment, Health Care",
+  "meshui": "D010043",
+  "treenums": [
+   "N04.761.559",
+   "N05.715.360.575"
+  ],
+  "year_introduced": "2020 (1979)"
+ },
+ "Paraneoplastic cerebellar degeneration": {
+  "matched": true,
+  "uid": "68020362",
+  "canonical_name": "Paraneoplastic Cerebellar Degeneration",
+  "meshui": "D020362",
+  "treenums": [
+   "C04.588.614.550.650",
+   "C04.730.856.650",
+   "C10.228.140.252.620",
+   "C10.574.781.700"
+  ],
+  "year_introduced": "2000"
+ },
+ "Parasympathetic nerve": {
+  "matched": false
+ },
+ "Parkinson disease": {
+  "matched": true,
+  "uid": "68010300",
+  "canonical_name": "Parkinson Disease",
+  "meshui": "D010300",
+  "treenums": [
+   "C10.228.140.079.862.500",
+   "C10.228.662.600.400",
+   "C10.574.928.750"
+  ],
+  "year_introduced": "1979(1963)"
+ },
+ "Parkinsonian syndromes": {
+  "matched": true,
+  "uid": "68020734",
+  "canonical_name": "Parkinsonian Disorders",
+  "meshui": "D020734",
+  "treenums": [
+   "C10.228.140.079.862",
+   "C10.228.662.600"
+  ],
+  "year_introduced": "2000"
+ },
+ "Pediatrics": {
+  "matched": true,
+  "uid": "68010372",
+  "canonical_name": "Pediatrics",
+  "meshui": "D010372",
+  "treenums": [
+   "H02.403.670"
+  ],
+  "year_introduced": ""
+ },
+ "Penetrating injury": {
+  "matched": true,
+  "uid": "68014950",
+  "canonical_name": "Wounds, Penetrating",
+  "meshui": "D014950",
+  "treenums": [
+   "C26.986"
+  ],
+  "year_introduced": "1976"
+ },
+ "Perception": {
+  "matched": true,
+  "uid": "68010465",
+  "canonical_name": "Perception",
+  "meshui": "D010465",
+  "treenums": [
+   "F02.463.593"
+  ],
+  "year_introduced": ""
+ },
+ "Perceptual disorders": {
+  "matched": true,
+  "uid": "68010468",
+  "canonical_name": "Perceptual Disorders",
+  "meshui": "D010468",
+  "treenums": [
+   "C10.597.606.762",
+   "C23.888.592.604.764",
+   "F01.700.750"
+  ],
+  "year_introduced": "1969"
+ },
+ "Perilymphatic fistula": {
+  "matched": true,
+  "uid": "2108912",
+  "canonical_name": "Perilymphatic Fistula",
+  "meshui": "D000099103",
+  "treenums": [
+   "C09.218.568.900.608",
+   "C23.300.575.594"
+  ],
+  "year_introduced": "2026"
+ },
+ "Periodic alternating nystagmus": {
+  "matched": true,
+  "uid": "68009759",
+  "canonical_name": "Nystagmus, Pathologic",
+  "meshui": "D009759",
+  "treenums": [
+   "C10.292.562.675",
+   "C11.590.400"
+  ],
+  "year_introduced": "2000"
+ },
+ "Periodic fluctuation": {
+  "matched": false
+ },
+ "Peripheral dizziness": {
+  "matched": false
+ },
+ "Peripheral vertigo": {
+  "matched": true,
+  "uid": "68014717",
+  "canonical_name": "Vertigo",
+  "meshui": "D014717",
+  "treenums": [
+   "C09.218.568.900.883",
+   "C10.597.951",
+   "C23.888.592.958"
+  ],
+  "year_introduced": ""
+ },
+ "Peripheral vestibular nerve disorder": {
+  "matched": false
+ },
+ "Peripheral vestibulopathy": {
+  "matched": false
+ },
+ "Persistent postural-perceptual dizziness": {
+  "matched": true,
+  "uid": "2108911",
+  "canonical_name": "Persistent Postural-Perceptual Dizziness",
+  "meshui": "D000099102",
+  "treenums": [
+   "C09.218.568.900.553",
+   "C23.888.592.763.237.003"
+  ],
+  "year_introduced": "2026"
+ },
+ "Physiological adaptation": {
+  "matched": true,
+  "uid": "68000222",
+  "canonical_name": "Adaptation, Physiological",
+  "meshui": "D000222",
+  "treenums": [
+   "G07.025",
+   "G16.012.500"
+  ],
+  "year_introduced": ""
+ },
+ "Pneumocephalus": {
+  "matched": true,
+  "uid": "68011007",
+  "canonical_name": "Pneumocephalus",
+  "meshui": "D011007",
+  "treenums": [
+   "C10.228.140.199.700",
+   "C10.228.806",
+   "C10.900.300.087.700",
+   "C26.915.300.200.650"
+  ],
+  "year_introduced": "1968(1964)"
+ },
+ "Pneumolabyrinth": {
+  "matched": false
+ },
+ "Polycythemia vera": {
+  "matched": true,
+  "uid": "68011087",
+  "canonical_name": "Polycythemia Vera",
+  "meshui": "D011087",
+  "treenums": [
+   "C04.588.448.200.500",
+   "C15.378.190.250.500",
+   "C15.378.190.636.753",
+   "C15.378.400.200.500"
+  ],
+  "year_introduced": ""
+ },
+ "Polypharmacy": {
+  "matched": true,
+  "uid": "68019338",
+  "canonical_name": "Polypharmacy",
+  "meshui": "D019338",
+  "treenums": [
+   "E02.319.698",
+   "N02.421.380.450.188.500",
+   "N05.300.150.395.450.188.500"
+  ],
+  "year_introduced": "1997"
+ },
+ "Pons": {
+  "matched": true,
+  "uid": "68011149",
+  "canonical_name": "Pons",
+  "meshui": "D011149",
+  "treenums": [
+   "A08.186.211.132.810.428.600"
+  ],
+  "year_introduced": ""
+ },
+ "Ponto-medullary junction": {
+  "matched": false
+ },
+ "Position": {
+  "matched": false
+ },
+ "Positional audiometry": {
+  "matched": false
+ },
+ "Positional nystagmus": {
+  "matched": true,
+  "uid": "68009760",
+  "canonical_name": "Nystagmus, Physiologic",
+  "meshui": "D009760",
+  "treenums": [
+   "G14.350.378"
+  ],
+  "year_introduced": "1983"
+ },
+ "Positional vertigo": {
+  "matched": true,
+  "uid": "68014717",
+  "canonical_name": "Vertigo",
+  "meshui": "D014717",
+  "treenums": [
+   "C09.218.568.900.883",
+   "C10.597.951",
+   "C23.888.592.958"
+  ],
+  "year_introduced": ""
+ },
+ "Positron-emission tomography": {
+  "matched": true,
+  "uid": "68049268",
+  "canonical_name": "Positron-Emission Tomography",
+  "meshui": "D049268",
+  "treenums": [
+   "E01.370.350.350.800.700",
+   "E01.370.350.600.350.800.399",
+   "E01.370.350.710.800.399",
+   "E01.370.350.825.800.399",
+   "E01.370.384.730.800.399"
+  ],
+  "year_introduced": "2005"
+ },
+ "Postconcussional syndrome": {
+  "matched": true,
+  "uid": "68038223",
+  "canonical_name": "Post-Concussion Syndrome",
+  "meshui": "D038223",
+  "treenums": [
+   "C10.900.300.350.300.500",
+   "C26.915.300.450.500.500",
+   "C26.974.382.200.500"
+  ],
+  "year_introduced": "2003"
+ },
+ "Posterior canal": {
+  "matched": false
+ },
+ "Posterior semicircular canal": {
+  "matched": false
+ },
+ "Postoperative vertigo": {
+  "matched": false
+ },
+ "Postprandial dizziness": {
+  "matched": false
+ },
+ "Posttraumatic migraine": {
+  "matched": false
+ },
+ "Posttraumatic vertigo": {
+  "matched": false
+ },
+ "Postural balance": {
+  "matched": true,
+  "uid": "68004856",
+  "canonical_name": "Postural Balance",
+  "meshui": "D004856",
+  "treenums": [
+   "F02.830.816.541.752",
+   "G07.888.750.500",
+   "G11.427.690",
+   "G11.561.790.541.595"
+  ],
+  "year_introduced": "2009(1963)"
+ },
+ "Postural orthostatic tachycardia syndrome": {
+  "matched": true,
+  "uid": "68054972",
+  "canonical_name": "Postural Orthostatic Tachycardia Syndrome",
+  "meshui": "D054972",
+  "treenums": [
+   "C10.177.575.600.625"
+  ],
+  "year_introduced": "2009"
+ },
+ "Posture": {
+  "matched": true,
+  "uid": "68011187",
+  "canonical_name": "Posture",
+  "meshui": "D011187",
+  "treenums": [
+   "G11.427.695"
+  ],
+  "year_introduced": ""
+ },
+ "Premature birth": {
+  "matched": true,
+  "uid": "68047928",
+  "canonical_name": "Premature Birth",
+  "meshui": "D047928",
+  "treenums": [
+   "C12.050.703.420.491.500"
+  ],
+  "year_introduced": "2005"
+ },
+ "Prevalence": {
+  "matched": true,
+  "uid": "81000453",
+  "canonical_name": "epidemiology",
+  "meshui": "Q000453",
+  "treenums": [
+   "Y09.010"
+  ],
+  "year_introduced": "1989"
+ },
+ "Prevention": {
+  "matched": true,
+  "uid": "81000517",
+  "canonical_name": "prevention  and  control",
+  "meshui": "Q000517",
+  "treenums": [
+   "Y11.040"
+  ],
+  "year_introduced": "1966"
+ },
+ "Primary dysautonomias": {
+  "matched": true,
+  "uid": "68054969",
+  "canonical_name": "Primary Dysautonomias",
+  "meshui": "D054969",
+  "treenums": [
+   "C10.177.575"
+  ],
+  "year_introduced": "2009"
+ },
+ "Principal component analysis": {
+  "matched": true,
+  "uid": "68025341",
+  "canonical_name": "Principal Component Analysis",
+  "meshui": "D025341",
+  "treenums": [
+   "E05.318.740.325.500"
+  ],
+  "year_introduced": "2002"
+ },
+ "Prognosis": {
+  "matched": true,
+  "uid": "68011379",
+  "canonical_name": "Prognosis",
+  "meshui": "D011379",
+  "treenums": [
+   "E01.789"
+  ],
+  "year_introduced": ""
+ },
+ "Psychogenic dizziness": {
+  "matched": false
+ },
+ "Pulse wave analysis": {
+  "matched": true,
+  "uid": "68063177",
+  "canonical_name": "Pulse Wave Analysis",
+  "meshui": "D063177",
+  "treenums": [
+   "E01.370.370.680"
+  ],
+  "year_introduced": "2013"
+ },
+ "Pure-tone audiometry": {
+  "matched": true,
+  "uid": "68001301",
+  "canonical_name": "Audiometry, Pure-Tone",
+  "meshui": "D001301",
+  "treenums": [
+   "E01.370.382.375.060.055"
+  ],
+  "year_introduced": "1991(1980)"
+ },
+ "Quality of life": {
+  "matched": true,
+  "uid": "68011788",
+  "canonical_name": "Quality of Life",
+  "meshui": "D011788",
+  "treenums": [
+   "I01.800",
+   "K01.752.400.750",
+   "N06.850.505.400.425.837"
+  ],
+  "year_introduced": "1977(1975)"
+ },
+ "RNA sequence analysis": {
+  "matched": true,
+  "uid": "68017423",
+  "canonical_name": "Sequence Analysis, RNA",
+  "meshui": "D017423",
+  "treenums": [
+   "E05.393.760.710"
+  ],
+  "year_introduced": "1993"
+ },
+ "Radiation": {
+  "matched": true,
+  "uid": "68060733",
+  "canonical_name": "Electromagnetic Radiation",
+  "meshui": "D060733",
+  "treenums": [
+   "G01.358.500.505",
+   "G01.750.250"
+  ],
+  "year_introduced": "2012"
+ },
+ "Radiosurgeries": {
+  "matched": false
+ },
+ "Ramsay Hunt syndrome": {
+  "matched": true,
+  "uid": "68016697",
+  "canonical_name": "Herpes Zoster Oticus",
+  "meshui": "D016697",
+  "treenums": [
+   "C01.925.256.466.930.750.733",
+   "C07.465.299.750",
+   "C09.218.513",
+   "C10.292.319.750"
+  ],
+  "year_introduced": "1992"
+ },
+ "Rasch analysis": {
+  "matched": false
+ },
+ "Raymond syndrome": {
+  "matched": false
+ },
+ "Recurrence": {
+  "matched": true,
+  "uid": "68012008",
+  "canonical_name": "Recurrence",
+  "meshui": "D012008",
+  "treenums": [
+   "C23.550.291.937"
+  ],
+  "year_introduced": "1991(1971)"
+ },
+ "Rehabilitation": {
+  "matched": true,
+  "uid": "81000534",
+  "canonical_name": "rehabilitation",
+  "meshui": "Q000534",
+  "treenums": [
+   "Y11.060"
+  ],
+  "year_introduced": "1967"
+ },
+ "Relapsing polychondritis": {
+  "matched": true,
+  "uid": "68011081",
+  "canonical_name": "Polychondritis, Relapsing",
+  "meshui": "D011081",
+  "treenums": [
+   "C05.182.531",
+   "C17.300.182.531"
+  ],
+  "year_introduced": "1972(1967)"
+ },
+ "Risk": {
+  "matched": true,
+  "uid": "68012306",
+  "canonical_name": "Risk",
+  "meshui": "D012306",
+  "treenums": [
+   "E05.318.740.600.800",
+   "G17.680.750",
+   "N05.715.360.750.625.700",
+   "N06.850.520.830.600.800"
+  ],
+  "year_introduced": "1988(1975)"
+ },
+ "Risk factors": {
+  "matched": true,
+  "uid": "68012307",
+  "canonical_name": "Risk Factors",
+  "meshui": "D012307",
+  "treenums": [
+   "E05.318.740.600.800.725",
+   "N05.715.350.200.700",
+   "N05.715.360.750.625.700.700",
+   "N06.850.490.625.750",
+   "N06.850.520.830.600.800.725"
+  ],
+  "year_introduced": "1988"
+ },
+ "Rotational vertebral artery compression": {
+  "matched": false
+ },
+ "Rotatory chair test": {
+  "matched": false
+ },
+ "Routinely collected health data": {
+  "matched": true,
+  "uid": "2052123",
+  "canonical_name": "Routinely Collected Health Data",
+  "meshui": "D000085143",
+  "treenums": [
+   "N03.349.380.210.875",
+   "N05.425.210.750"
+  ],
+  "year_introduced": "2021"
+ },
+ "SARS-CoV-2": {
+  "matched": true,
+  "uid": "2052180",
+  "canonical_name": "SARS-CoV-2",
+  "meshui": "D000086402",
+  "treenums": [
+   "B04.820.578.500.540.150.113.937.500"
+  ],
+  "year_introduced": "2021(2020)"
+ },
+ "Saccades": {
+  "matched": true,
+  "uid": "68012438",
+  "canonical_name": "Saccades",
+  "meshui": "D012438",
+  "treenums": [
+   "G14.350.500"
+  ],
+  "year_introduced": "1991(1975)"
+ },
+ "Saccadic oscillation": {
+  "matched": false
+ },
+ "Saccular hydrops": {
+  "matched": false
+ },
+ "Sarcoidosis": {
+  "matched": true,
+  "uid": "68012507",
+  "canonical_name": "Sarcoidosis",
+  "meshui": "D012507",
+  "treenums": [
+   "C15.604.515.827",
+   "C20.543.418.575"
+  ],
+  "year_introduced": "PSEUDOTUBERCULOSIS use SARCOIDOSIS 1963-1992"
+ },
+ "Sarcopenia": {
+  "matched": true,
+  "uid": "68055948",
+  "canonical_name": "Sarcopenia",
+  "meshui": "D055948",
+  "treenums": [
+   "C10.597.613.612.500",
+   "C23.300.070.500.500",
+   "C23.888.592.608.612.500"
+  ],
+  "year_introduced": "2010"
+ },
+ "Satisfaction": {
+  "matched": true,
+  "uid": "68010549",
+  "canonical_name": "Personal Satisfaction",
+  "meshui": "D010549",
+  "treenums": [
+   "F01.145.677"
+  ],
+  "year_introduced": "1972(1970)"
+ },
+ "Scrub typhus": {
+  "matched": true,
+  "uid": "68012612",
+  "canonical_name": "Scrub Typhus",
+  "meshui": "D012612",
+  "treenums": [
+   "C01.150.252.400.789.850",
+   "C01.920.914.850"
+  ],
+  "year_introduced": "TSUTSUGAMUSHI DISEASE was TSUTSUGAMUSHI see SCRUB TYPHUS 1963-1991"
+ },
+ "Seasons": {
+  "matched": true,
+  "uid": "68012621",
+  "canonical_name": "Seasons",
+  "meshui": "D012621",
+  "treenums": [
+   "G01.910.645.661",
+   "G16.500.275.071.590",
+   "N06.230.300.100.250.525"
+  ],
+  "year_introduced": ""
+ },
+ "Self-efficacy": {
+  "matched": true,
+  "uid": "68020377",
+  "canonical_name": "Self Efficacy",
+  "meshui": "D020377",
+  "treenums": [
+   "F01.752.747.792.700"
+  ],
+  "year_introduced": "1999"
+ },
+ "Semicircular canal dehiscence": {
+  "matched": true,
+  "uid": "2052064",
+  "canonical_name": "Semicircular Canal Dehiscence",
+  "meshui": "D000084322",
+  "treenums": [
+   "C09.218.568.900.663"
+  ],
+  "year_introduced": "2021"
+ },
+ "Semicircular canals": {
+  "matched": true,
+  "uid": "68012665",
+  "canonical_name": "Semicircular Canals",
+  "meshui": "D012665",
+  "treenums": [
+   "A09.246.300.663"
+  ],
+  "year_introduced": ""
+ },
+ "Sensorineural hearing loss": {
+  "matched": true,
+  "uid": "68006319",
+  "canonical_name": "Hearing Loss, Sensorineural",
+  "meshui": "D006319",
+  "treenums": [
+   "C09.218.458.341.887",
+   "C10.597.751.418.341.887",
+   "C23.888.592.763.393.341.887"
+  ],
+  "year_introduced": "1979"
+ },
+ "Single photon emission computed tomography": {
+  "matched": true,
+  "uid": "68015899",
+  "canonical_name": "Tomography, Emission-Computed, Single-Photon",
+  "meshui": "D015899",
+  "treenums": [
+   "E01.370.350.350.800.800",
+   "E01.370.350.600.350.800.800",
+   "E01.370.350.710.800.800",
+   "E01.370.350.825.800.800",
+   "E01.370.384.730.800.800"
+  ],
+  "year_introduced": "1990"
+ },
+ "Skew deviation": {
+  "matched": true,
+  "uid": "68015835",
+  "canonical_name": "Ocular Motility Disorders",
+  "meshui": "D015835",
+  "treenums": [
+   "C10.228.758",
+   "C10.292.562",
+   "C11.590"
+  ],
+  "year_introduced": "1990"
+ },
+ "Skull fractures": {
+  "matched": true,
+  "uid": "68012887",
+  "canonical_name": "Skull Fractures",
+  "meshui": "D012887",
+  "treenums": [
+   "C10.900.300.918",
+   "C26.404.750",
+   "C26.915.300.745"
+  ],
+  "year_introduced": ""
+ },
+ "Sleep": {
+  "matched": true,
+  "uid": "68012890",
+  "canonical_name": "Sleep",
+  "meshui": "D012890",
+  "treenums": [
+   "F02.830.855",
+   "G11.561.803"
+  ],
+  "year_introduced": "2026"
+ },
+ "Smooth pursuit": {
+  "matched": true,
+  "uid": "68011698",
+  "canonical_name": "Pursuit, Smooth",
+  "meshui": "D011698",
+  "treenums": [
+   "G14.350.453"
+  ],
+  "year_introduced": "1991(1984)"
+ },
+ "Snake bites": {
+  "matched": true,
+  "uid": "68012909",
+  "canonical_name": "Snake Bites",
+  "meshui": "D012909",
+  "treenums": [
+   "C25.723.127.442",
+   "C26.176.724"
+  ],
+  "year_introduced": ""
+ },
+ "Solitary tract nucleus": {
+  "matched": true,
+  "uid": "68017552",
+  "canonical_name": "Solitary Nucleus",
+  "meshui": "D017552",
+  "treenums": [
+   "A08.186.211.132.810.591.500.750"
+  ],
+  "year_introduced": "1994"
+ },
+ "Space flight": {
+  "matched": true,
+  "uid": "68013026",
+  "canonical_name": "Space Flight",
+  "meshui": "D013026",
+  "treenums": [
+   "J01.937.285.850"
+  ],
+  "year_introduced": ""
+ },
+ "Space medicine": {
+  "matched": true,
+  "uid": "68000337",
+  "canonical_name": "Aerospace Medicine",
+  "meshui": "D000337",
+  "treenums": [
+   "H02.403.029"
+  ],
+  "year_introduced": "1980"
+ },
+ "Spatial learning": {
+  "matched": true,
+  "uid": "68065853",
+  "canonical_name": "Spatial Learning",
+  "meshui": "D065853",
+  "treenums": [
+   "F01.145.875.730",
+   "F02.463.425.874",
+   "F02.784.629.529.775"
+  ],
+  "year_introduced": "2015"
+ },
+ "Spatial orientation": {
+  "matched": true,
+  "uid": "2016705",
+  "canonical_name": "Orientation, Spatial",
+  "meshui": "D000072458",
+  "treenums": [
+   "F01.058.577.500",
+   "F01.145.875.439",
+   "F02.830.606.793"
+  ],
+  "year_introduced": "2017"
+ },
+ "Spike sorting": {
+  "matched": false
+ },
+ "Spinocerebellar ataxia": {
+  "matched": true,
+  "uid": "68020754",
+  "canonical_name": "Spinocerebellar Ataxias",
+  "meshui": "D020754",
+  "treenums": [
+   "C10.228.140.252.190.530",
+   "C10.228.140.252.700.700",
+   "C10.228.854.787.875",
+   "C10.574.500.825.700",
+   "C10.597.350.090.500.530",
+   "C16.320.400.780.875"
+  ],
+  "year_introduced": "2000"
+ },
+ "Spinocerebellar ataxia type 28": {
+  "matched": false
+ },
+ "Spontaneous nystagmus": {
+  "matched": false
+ },
+ "Standardization": {
+  "matched": true,
+  "uid": "68012015",
+  "canonical_name": "Reference Standards",
+  "meshui": "D012015",
+  "treenums": [
+   "E05.978.808"
+  ],
+  "year_introduced": "1979"
+ },
+ "Steroids": {
+  "matched": true,
+  "uid": "68013256",
+  "canonical_name": "Steroids",
+  "meshui": "D013256",
+  "treenums": [
+   "D04.210.500"
+  ],
+  "year_introduced": "1963"
+ },
+ "Sudden hearing loss": {
+  "matched": true,
+  "uid": "68003639",
+  "canonical_name": "Hearing Loss, Sudden",
+  "meshui": "D003639",
+  "treenums": [
+   "C09.218.458.341.900",
+   "C10.597.751.418.341.900",
+   "C23.888.592.763.393.341.900"
+  ],
+  "year_introduced": "2003 (1979)"
+ },
+ "Sudden sensorineural hearing loss": {
+  "matched": false
+ },
+ "Superficial siderosis": {
+  "matched": false
+ },
+ "Superior semicircular canal dehiscence syndrome": {
+  "matched": true,
+  "uid": "2052064",
+  "canonical_name": "Semicircular Canal Dehiscence",
+  "meshui": "D000084322",
+  "treenums": [
+   "C09.218.568.900.663"
+  ],
+  "year_introduced": "2021"
+ },
+ "Supine position": {
+  "matched": true,
+  "uid": "68016683",
+  "canonical_name": "Supine Position",
+  "meshui": "D016683",
+  "treenums": [
+   "G11.427.695.625"
+  ],
+  "year_introduced": "1992"
+ },
+ "Suppression": {
+  "matched": false
+ },
+ "Surgery": {
+  "matched": true,
+  "uid": "81000601",
+  "canonical_name": "surgery",
+  "meshui": "Q000601",
+  "treenums": [
+   "Y11.070"
+  ],
+  "year_introduced": "1966"
+ },
+ "Surgical decompression": {
+  "matched": true,
+  "uid": "68019299",
+  "canonical_name": "Decompression, Surgical",
+  "meshui": "D019299",
+  "treenums": [
+   "E04.188"
+  ],
+  "year_introduced": "1997"
+ },
+ "Surveys and questionnaires": {
+  "matched": true,
+  "uid": "68011795",
+  "canonical_name": "Surveys and Questionnaires",
+  "meshui": "D011795",
+  "treenums": [
+   "E05.318.308.980",
+   "N05.715.360.300.800",
+   "N06.850.520.308.980"
+  ],
+  "year_introduced": "2016(1973)"
+ },
+ "Sympathetic function": {
+  "matched": false
+ },
+ "Sympathetic nerve": {
+  "matched": false
+ },
+ "Synaptic transmission": {
+  "matched": true,
+  "uid": "68009435",
+  "canonical_name": "Synaptic Transmission",
+  "meshui": "D009435",
+  "treenums": [
+   "G02.111.820.850",
+   "G04.835.850",
+   "G07.265.880",
+   "G11.561.830"
+  ],
+  "year_introduced": "1994"
+ },
+ "Syncope": {
+  "matched": true,
+  "uid": "68013575",
+  "canonical_name": "Syncope",
+  "meshui": "D013575",
+  "treenums": [
+   "C10.597.606.358.800.600",
+   "C23.888.592.604.359.800.600"
+  ],
+  "year_introduced": ""
+ },
+ "Systemic lupus erythematous": {
+  "matched": false
+ },
+ "Telemedicine": {
+  "matched": true,
+  "uid": "68017216",
+  "canonical_name": "Telemedicine",
+  "meshui": "D017216",
+  "treenums": [
+   "H02.403.840",
+   "L01.462.500.847.652",
+   "N04.590.374.800"
+  ],
+  "year_introduced": "1993"
+ },
+ "Temporal bone": {
+  "matched": true,
+  "uid": "68013701",
+  "canonical_name": "Temporal Bone",
+  "meshui": "D013701",
+  "treenums": [
+   "A02.835.232.781.885"
+  ],
+  "year_introduced": ""
+ },
+ "Tetrode electrode": {
+  "matched": false
+ },
+ "Theoretical models": {
+  "matched": true,
+  "uid": "68008962",
+  "canonical_name": "Models, Theoretical",
+  "meshui": "D008962",
+  "treenums": [
+   "E05.599"
+  ],
+  "year_introduced": "1968"
+ },
+ "Therapeutics": {
+  "matched": true,
+  "uid": "68013812",
+  "canonical_name": "Therapeutics",
+  "meshui": "D013812",
+  "treenums": [
+   "E02"
+  ],
+  "year_introduced": ""
+ },
+ "Therapy": {
+  "matched": true,
+  "uid": "81000628",
+  "canonical_name": "therapy",
+  "meshui": "Q000628",
+  "treenums": [
+   "Y11"
+  ],
+  "year_introduced": "1966"
+ },
+ "Thiamine deficiency": {
+  "matched": true,
+  "uid": "68013832",
+  "canonical_name": "Thiamine Deficiency",
+  "meshui": "D013832",
+  "treenums": [
+   "C18.654.521.500.133.699.827"
+  ],
+  "year_introduced": ""
+ },
+ "Three dimensional reconstruction": {
+  "matched": false
+ },
+ "Thrombosis": {
+  "matched": true,
+  "uid": "68013927",
+  "canonical_name": "Thrombosis",
+  "meshui": "D013927",
+  "treenums": [
+   "C14.907.355.830"
+  ],
+  "year_introduced": ""
+ },
+ "Tilt-table test": {
+  "matched": true,
+  "uid": "68018667",
+  "canonical_name": "Tilt-Table Test",
+  "meshui": "D018667",
+  "treenums": [
+   "E01.370.370.750"
+  ],
+  "year_introduced": "1995"
+ },
+ "Tinnitus": {
+  "matched": true,
+  "uid": "68014012",
+  "canonical_name": "Tinnitus",
+  "meshui": "D014012",
+  "treenums": [
+   "C09.218.458.670",
+   "C10.597.751.418.670",
+   "C23.888.592.763.393.670"
+  ],
+  "year_introduced": ""
+ },
+ "Torsional nystagmus": {
+  "matched": false
+ },
+ "Transcranial Doppler": {
+  "matched": true,
+  "uid": "68017585",
+  "canonical_name": "Ultrasonography, Doppler, Transcranial",
+  "meshui": "D017585",
+  "treenums": [
+   "E01.370.350.578.937.260.850",
+   "E01.370.350.700.560.260.850",
+   "E01.370.350.850.260.850",
+   "E01.370.350.850.850.870",
+   "E01.370.376.537.750.260.850",
+   "E05.629.937.260.850"
+  ],
+  "year_introduced": "1995"
+ },
+ "Traumatic brain injury": {
+  "matched": true,
+  "uid": "2016311",
+  "canonical_name": "Brain Injuries, Traumatic",
+  "meshui": "D000070642",
+  "treenums": [
+   "C10.228.140.199.444",
+   "C10.900.300.087.235",
+   "C26.915.300.200.194"
+  ],
+  "year_introduced": "2017"
+ },
+ "Traumatic pneumolabyrinth": {
+  "matched": false
+ },
+ "Traumatic vertigo": {
+  "matched": false
+ },
+ "Treatment": {
+  "matched": true,
+  "uid": "81000628",
+  "canonical_name": "therapy",
+  "meshui": "Q000628",
+  "treenums": [
+   "Y11"
+  ],
+  "year_introduced": "1966"
+ },
+ "Treatment failure": {
+  "matched": true,
+  "uid": "68017211",
+  "canonical_name": "Treatment Failure",
+  "meshui": "D017211",
+  "treenums": [
+   "E01.789.800.760",
+   "N04.761.559.590.800.760",
+   "N05.715.360.575.575.800.760"
+  ],
+  "year_introduced": "1993"
+ },
+ "Treatment outcome": {
+  "matched": true,
+  "uid": "68016896",
+  "canonical_name": "Treatment Outcome",
+  "meshui": "D016896",
+  "treenums": [
+   "E01.789.800",
+   "N04.761.559.590.800",
+   "N05.715.360.575.575.800"
+  ],
+  "year_introduced": "1992"
+ },
+ "Trochlear nerve": {
+  "matched": true,
+  "uid": "68014321",
+  "canonical_name": "Trochlear Nerve",
+  "meshui": "D014321",
+  "treenums": [
+   "A08.800.800.120.800"
+  ],
+  "year_introduced": ""
+ },
+ "Tumarkin otolithic crisis": {
+  "matched": false
+ },
+ "Utriculo-ocular reflex": {
+  "matched": false
+ },
+ "VOR gain": {
+  "matched": false
+ },
+ "Vaccination": {
+  "matched": true,
+  "uid": "68014611",
+  "canonical_name": "Vaccination",
+  "meshui": "D014611",
+  "treenums": [
+   "E02.095.465.425.400.530.890",
+   "E05.478.550.600.890",
+   "N02.421.726.758.310.890",
+   "N06.850.780.200.425.900",
+   "N06.850.780.680.310.890"
+  ],
+  "year_introduced": ""
+ },
+ "Validity": {
+  "matched": false
+ },
+ "Valsalva maneuver": {
+  "matched": true,
+  "uid": "68014636",
+  "canonical_name": "Valsalva Maneuver",
+  "meshui": "D014636",
+  "treenums": [
+   "E01.370.370.380.950",
+   "E01.370.386.700.950",
+   "G09.330.380.875",
+   "G09.772.910"
+  ],
+  "year_introduced": "2004(1963)"
+ },
+ "Varicella-zoster virus infection": {
+  "matched": true,
+  "uid": "2023147",
+  "canonical_name": "Varicella Zoster Virus Infection",
+  "meshui": "D000073618",
+  "treenums": [
+   "C01.925.256.466.930"
+  ],
+  "year_introduced": "2018"
+ },
+ "Vascular compression": {
+  "matched": false
+ },
+ "Vasculitis": {
+  "matched": true,
+  "uid": "68014657",
+  "canonical_name": "Vasculitis",
+  "meshui": "D014657",
+  "treenums": [
+   "C14.907.940"
+  ],
+  "year_introduced": "1978"
+ },
+ "Velocity step test": {
+  "matched": false
+ },
+ "Velocity-storage": {
+  "matched": false
+ },
+ "Ventrolateral medulla": {
+  "matched": false
+ },
+ "Vertebral artery": {
+  "matched": true,
+  "uid": "68014711",
+  "canonical_name": "Vertebral Artery",
+  "meshui": "D014711",
+  "treenums": [
+   "A07.015.114.955"
+  ],
+  "year_introduced": ""
+ },
+ "Vertebral artery dissection": {
+  "matched": true,
+  "uid": "68020217",
+  "canonical_name": "Vertebral Artery Dissection",
+  "meshui": "D020217",
+  "treenums": [
+   "C10.228.140.300.350.875",
+   "C10.900.250.650",
+   "C14.907.055.448.750",
+   "C14.907.253.535.800",
+   "C26.915.200.600"
+  ],
+  "year_introduced": "2000"
+ },
+ "Vertebrobasilar dolichoectasia": {
+  "matched": true,
+  "uid": "68014715",
+  "canonical_name": "Vertebrobasilar Insufficiency",
+  "meshui": "D014715",
+  "treenums": [
+   "C10.228.140.300.150.956",
+   "C14.907.253.092.956"
+  ],
+  "year_introduced": "1980"
+ },
+ "Vertebrobasilar insufficiency": {
+  "matched": true,
+  "uid": "68014715",
+  "canonical_name": "Vertebrobasilar Insufficiency",
+  "meshui": "D014715",
+  "treenums": [
+   "C10.228.140.300.150.956",
+   "C14.907.253.092.956"
+  ],
+  "year_introduced": "1980"
+ },
+ "Vertical nystagmus": {
+  "matched": true,
+  "uid": "68009759",
+  "canonical_name": "Nystagmus, Pathologic",
+  "meshui": "D009759",
+  "treenums": [
+   "C10.292.562.675",
+   "C11.590.400"
+  ],
+  "year_introduced": "2000"
+ },
+ "Vertigo": {
+  "matched": true,
+  "uid": "68014717",
+  "canonical_name": "Vertigo",
+  "meshui": "D014717",
+  "treenums": [
+   "C09.218.568.900.883",
+   "C10.597.951",
+   "C23.888.592.958"
+  ],
+  "year_introduced": ""
+ },
+ "Vestibular": {
+  "matched": false
+ },
+ "Vestibular compensation": {
+  "matched": false
+ },
+ "Vestibular diseases": {
+  "matched": true,
+  "uid": "68015837",
+  "canonical_name": "Vestibular Diseases",
+  "meshui": "D015837",
+  "treenums": [
+   "C09.218.568.900"
+  ],
+  "year_introduced": "1990"
+ },
+ "Vestibular epilepsy": {
+  "matched": false
+ },
+ "Vestibular evoked myogenic potentials": {
+  "matched": true,
+  "uid": "68058585",
+  "canonical_name": "Vestibular Evoked Myogenic Potentials",
+  "meshui": "D058585",
+  "treenums": [
+   "G07.265.216.500.385.500"
+  ],
+  "year_introduced": "2011"
+ },
+ "Vestibular function": {
+  "matched": false
+ },
+ "Vestibular function tests": {
+  "matched": true,
+  "uid": "68014724",
+  "canonical_name": "Vestibular Function Tests",
+  "meshui": "D014724",
+  "treenums": [
+   "E01.370.382.900"
+  ],
+  "year_introduced": ""
+ },
+ "Vestibular lesion": {
+  "matched": false
+ },
+ "Vestibular migraine": {
+  "matched": true,
+  "uid": "2108908",
+  "canonical_name": "Vestibular Migraine",
+  "meshui": "D000099099",
+  "treenums": [
+   "C09.218.568.900.883.501",
+   "C10.228.140.546.399.750.726"
+  ],
+  "year_introduced": "2026"
+ },
+ "Vestibular nerve": {
+  "matched": true,
+  "uid": "68014725",
+  "canonical_name": "Vestibular Nerve",
+  "meshui": "D014725",
+  "treenums": [
+   "A08.800.800.120.910.900",
+   "A09.923.250"
+  ],
+  "year_introduced": "SCARPA'S GANGLION was see under VESTIBULAR NERVE 1963-1978"
+ },
+ "Vestibular neuritis": {
+  "matched": true,
+  "uid": "68020338",
+  "canonical_name": "Vestibular Neuronitis",
+  "meshui": "D020338",
+  "treenums": [
+   "C09.218.807.800.837",
+   "C10.292.910.850"
+  ],
+  "year_introduced": "2000"
+ },
+ "Vestibular neuronitis": {
+  "matched": true,
+  "uid": "68020338",
+  "canonical_name": "Vestibular Neuronitis",
+  "meshui": "D020338",
+  "treenums": [
+   "C09.218.807.800.837",
+   "C10.292.910.850"
+  ],
+  "year_introduced": "2000"
+ },
+ "Vestibular nuclei": {
+  "matched": true,
+  "uid": "68014726",
+  "canonical_name": "Vestibular Nuclei",
+  "meshui": "D014726",
+  "treenums": [
+   "A08.186.211.132.810.428.600.800",
+   "A09.923.375"
+  ],
+  "year_introduced": "1967(1965)"
+ },
+ "Vestibular nucleus infarction": {
+  "matched": false
+ },
+ "Vestibular paroxysmia": {
+  "matched": false
+ },
+ "Vestibular rehabilitation": {
+  "matched": false
+ },
+ "Vestibular rehabilitation exercise": {
+  "matched": false
+ },
+ "Vestibular schwannoma": {
+  "matched": true,
+  "uid": "68009464",
+  "canonical_name": "Neuroma, Acoustic",
+  "meshui": "D009464",
+  "treenums": [
+   "C04.557.465.625.650.595.610",
+   "C04.557.580.600.610.595.610",
+   "C04.557.580.625.650.595.610",
+   "C04.588.614.300.015",
+   "C04.588.614.596.240.015",
+   "C09.218.807.800.675",
+   "C09.647.675",
+   "C10.292.225.750",
+   "C10.292.910.600"
+  ],
+  "year_introduced": "1978"
+ },
+ "Vestibular substitution device": {
+  "matched": false
+ },
+ "Vestibular system": {
+  "matched": true,
+  "uid": "2101257",
+  "canonical_name": "Vestibular System",
+  "meshui": "D000091282",
+  "treenums": [
+   "A09.923"
+  ],
+  "year_introduced": "2022"
+ },
+ "Vestibular testing": {
+  "matched": false
+ },
+ "Vestibule": {
+  "matched": true,
+  "uid": "68014722",
+  "canonical_name": "Vestibule, Labyrinth",
+  "meshui": "D014722",
+  "treenums": [
+   "A09.246.300.909",
+   "A09.923.500"
+  ],
+  "year_introduced": "2008 (1979)"
+ },
+ "Vestibulo-cardiovascular reflex": {
+  "matched": false
+ },
+ "Vestibulo-ocular reflex": {
+  "matched": true,
+  "uid": "68012027",
+  "canonical_name": "Reflex, Vestibulo-Ocular",
+  "meshui": "D012027",
+  "treenums": [
+   "G07.888.937",
+   "G11.561.731.795"
+  ],
+  "year_introduced": "1987"
+ },
+ "Vestibulocochlear nerve": {
+  "matched": true,
+  "uid": "68000159",
+  "canonical_name": "Vestibulocochlear Nerve",
+  "meshui": "D000159",
+  "treenums": [
+   "A08.800.800.120.910"
+  ],
+  "year_introduced": "2000(1963)"
+ },
+ "Vestibulopathy": {
+  "matched": true,
+  "uid": "68015837",
+  "canonical_name": "Vestibular Diseases",
+  "meshui": "D015837",
+  "treenums": [
+   "C09.218.568.900"
+  ],
+  "year_introduced": "1990"
+ },
+ "Video head impulse test": {
+  "matched": false
+ },
+ "Video-oculography": {
+  "matched": false
+ },
+ "Videonystagmography": {
+  "matched": false
+ },
+ "Virtual reality": {
+  "matched": true,
+  "uid": "2023512",
+  "canonical_name": "Virtual Reality",
+  "meshui": "D000076142",
+  "treenums": [
+   "L01.224.160.875",
+   "L01.296.555"
+  ],
+  "year_introduced": "2018"
+ },
+ "Virtual reality exposure therapy": {
+  "matched": true,
+  "uid": "68063367",
+  "canonical_name": "Virtual Reality Exposure Therapy",
+  "meshui": "D063367",
+  "treenums": [
+   "F04.754.137.506.662"
+  ],
+  "year_introduced": "2013"
+ },
+ "Vision": {
+  "matched": true,
+  "uid": "68014785",
+  "canonical_name": "Vision, Ocular",
+  "meshui": "D014785",
+  "treenums": [
+   "F02.830.816.964",
+   "G02.111.820.480.900",
+   "G04.835.480.900",
+   "G11.561.790.964",
+   "G14.935"
+  ],
+  "year_introduced": "2009 (1963)"
+ },
+ "Visual fixation": {
+  "matched": true,
+  "uid": "68005403",
+  "canonical_name": "Fixation, Ocular",
+  "meshui": "D005403",
+  "treenums": [
+   "G14.350.253"
+  ],
+  "year_introduced": "1968(1964)"
+ },
+ "Visual vertigo": {
+  "matched": false,
+  "error": "502 Server Error: Bad Gateway for url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=mesh&id=2108911&retmode=json"
+ },
+ "Visuospatial memory": {
+  "matched": false
+ },
+ "Vitamins": {
+  "matched": true,
+  "uid": "82014815",
+  "canonical_name": "Vitamins",
+  "meshui": "D014815",
+  "treenums": [
+   "D014815"
+  ],
+  "year_introduced": ""
+ },
+ "Vomiting": {
+  "matched": true,
+  "uid": "68014839",
+  "canonical_name": "Vomiting",
+  "meshui": "D014839",
+  "treenums": [
+   "C23.888.821.937"
+  ],
+  "year_introduced": ""
+ },
+ "Weightlessness": {
+  "matched": true,
+  "uid": "68014893",
+  "canonical_name": "Weightlessness",
+  "meshui": "D014893",
+  "treenums": [
+   "G01.060.350.369.400.900"
+  ],
+  "year_introduced": ""
+ },
+ "Wernicke encephalopathy": {
+  "matched": true,
+  "uid": "68014899",
+  "canonical_name": "Wernicke Encephalopathy",
+  "meshui": "D014899",
+  "treenums": [
+   "C10.228.140.163.960",
+   "C18.452.132.960",
+   "C18.654.521.500.133.699.827.822",
+   "C25.775.100.625",
+   "F03.900.100.875"
+  ],
+  "year_introduced": "2000(1964)"
+ },
+ "Women": {
+  "matched": true,
+  "uid": "68014930",
+  "canonical_name": "Women",
+  "meshui": "D014930",
+  "treenums": [
+   "M01.975"
+  ],
+  "year_introduced": ""
+ },
+ "Yoga": {
+  "matched": true,
+  "uid": "68015013",
+  "canonical_name": "Yoga",
+  "meshui": "D015013",
+  "treenums": [
+   "E02.190.525.937",
+   "E02.190.901.984",
+   "E02.779.474.937",
+   "K01.844.799.867"
+  ],
+  "year_introduced": ""
+ },
+ "Zoledronic acid": {
+  "matched": true,
+  "uid": "2027935",
+  "canonical_name": "Zoledronic Acid",
+  "meshui": "D000077211",
+  "treenums": [
+   "D02.705.429.500.942",
+   "D03.383.129.308.990"
+  ],
+  "year_introduced": "2019 (1994)"
+ }
+}

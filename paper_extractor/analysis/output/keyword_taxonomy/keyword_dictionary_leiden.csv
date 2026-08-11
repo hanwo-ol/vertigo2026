@@ -1,0 +1,477 @@
+﻿keyword,count,in_network,leiden_community,community_size
+Vertigo,52,True,0,29
+Dizziness,37,True,1,25
+Benign paroxysmal positional vertigo,36,True,3,15
+Meniere disease,19,True,5,12
+Vestibulo-ocular reflex,18,True,4,14
+Nystagmus,16,True,2,16
+Vestibular diseases,16,True,1,25
+Semicircular canals,13,True,4,14
+Vestibular function tests,13,True,4,14
+Cerebellum,10,True,2,16
+Sensorineural hearing loss,10,True,0,29
+Sudden hearing loss,10,True,0,29
+Vestibular neuritis,10,True,0,29
+Head impulse test,9,True,4,14
+Endolymphatic hydrops,8,True,5,12
+Video head impulse test,8,True,4,14
+Bilateral vestibulopathy,7,True,0,29
+Headache,7,True,6,6
+Hearing loss,7,True,0,29
+Magnetic resonance imaging,7,True,5,12
+Vestibular system,7,True,3,15
+Caloric tests,5,True,4,14
+Prognosis,5,True,0,29
+Sudden sensorineural hearing loss,5,True,0,29
+Vestibular evoked myogenic potentials,5,True,5,12
+Vestibular neuronitis,5,True,4,14
+Aged,4,True,1,25
+Ataxia,4,True,2,16
+Brainstem,4,True,2,16
+Case reports,4,True,0,29
+Horizontal canal,4,True,3,15
+Inner ear,4,True,5,12
+Migraine disorders,4,True,6,6
+Orthostatic hypotension,4,True,1,25
+Ramsay Hunt syndrome,4,True,2,16
+Steroids,4,True,0,29
+Vestibular,4,True,5,12
+Vestibule,4,True,1,25
+Vestibulocochlear nerve,4,True,0,29
+Vestibulopathy,4,True,4,14
+Virtual reality,4,True,3,15
+Carbamazepine,3,True,3,15
+Cerebellar ataxia,3,True,2,16
+Diagnosis,3,True,6,6
+Diuretics,3,True,0,29
+Downbeat nystagmus,3,True,2,16
+Eye movements,3,True,4,14
+Mobile applications,3,True,3,15
+Ophthalmoplegia,3,True,2,16
+Orthostatic intolerance,3,True,1,25
+Positional nystagmus,3,True,0,29
+Positional vertigo,3,True,2,16
+Postural balance,3,True,3,15
+Postural orthostatic tachycardia syndrome,3,True,1,25
+Prevalence,3,True,7,3
+Smooth pursuit,3,True,4,14
+Tinnitus,3,True,0,29
+Treatment,3,True,1,25
+Vestibular migraine,3,True,6,6
+Vestibular paroxysmia,3,True,3,15
+Accidental falls,2,True,1,25
+Acoustic neuroma,2,True,5,12
+Acute vestibular syndrome,2,True,0,29
+Animal model,2,True,5,12
+Anxiety,2,True,1,25
+Arnold-Chiari malformation,2,True,2,16
+Auditory threshold,2,True,0,29
+Autonomic nervous system,2,True,1,25
+Big data,2,True,7,3
+Brain concussion,2,True,1,25
+Brain stem infarctions,2,True,5,12
+Cardiovascular diseases,2,True,0,29
+Central vertigo,2,True,1,25
+Cerebral infarction,2,True,5,12
+Cogan syndrome,2,True,0,29
+Dementia,2,True,1,25
+Depression,2,True,1,25
+Direction-changing nystagmus,2,True,3,15
+Dissection,2,True,6,6
+Dizziness handicap inventory,2,True,0,29
+Encephalitis,2,True,2,16
+Epidemiology,2,True,1,25
+Gait,2,True,4,14
+Gravity,2,True,3,15
+Head trauma,2,True,1,25
+Health insurance,2,True,7,3
+Hemi-seesaw nystagmus,2,True,2,16
+Herpes zoster oticus,2,True,2,16
+Hypertension,2,True,0,29
+Ischemia,2,True,5,12
+Ischemic stroke,2,True,0,29
+Labyrinthitis,2,True,0,29
+Light cupula,2,True,2,16
+Medication,2,True,1,25
+Meningitis,2,True,0,29
+Miller Fisher syndrome,2,True,6,6
+"Nystagmus, Pathologic",2,True,0,29
+Orthostatic,2,True,0,29
+Orthostatic dizziness,2,True,1,25
+Osteoporosis,2,True,3,15
+Otolith,2,True,3,15
+Persistent postural-perceptual dizziness,2,True,1,25
+Pons,2,True,2,16
+Posterior semicircular canal,2,True,0,29
+Pure-tone audiometry,2,True,0,29
+Recurrence,2,True,3,15
+Rehabilitation,2,True,1,25
+Rotatory chair test,2,True,4,14
+Saccades,2,True,4,14
+Semicircular canal dehiscence,2,True,5,12
+Spontaneous nystagmus,2,True,3,15
+Superficial siderosis,2,True,0,29
+Telemedicine,2,True,3,15
+Transcranial Doppler,2,True,1,25
+Traumatic brain injury,2,True,1,25
+Vertebrobasilar insufficiency,2,True,1,25
+Vestibular compensation,2,True,4,14
+Vestibular nuclei,2,False,,
+Vestibular rehabilitation,2,True,0,29
+Vestibular schwannoma,2,True,1,25
+Wernicke encephalopathy,2,True,2,16
+AFG3L2 gene,1,False,,
+Abducens nerve,1,False,,
+Abducens nerve palsy,1,False,,
+Acute arterial hypotension,1,False,,
+Acute peripheral vestibulopathy,1,False,,
+Acute unilateral vestibulopathy,1,False,,
+Acute vestibular neuritis,1,False,,
+Adrenergic function test,1,False,,
+Age,1,False,,
+Alfa-glucosidase inhibitor,1,False,,
+Aminoglycosides,1,False,,
+Anterior semicircular canal,1,False,,
+Anti-GQ1b antibody syndrome,1,False,,
+Antihypertensive agents,1,False,,
+Apogeotropic direction changing positional nystagm,1,False,,
+Aquaporins,1,False,,
+Area postrema,1,False,,
+Arterial dissection,1,False,,
+Artificial intelligence,1,False,,
+Athletes,1,False,,
+Audiovestibular,1,False,,
+Auditory brainstem response,1,False,,
+Autoimmune,1,False,,
+Autoimmune inner ear disease,1,False,,
+Autoimmune thyroiditis,1,False,,
+Autonomic dysfunction,1,False,,
+Balance disorder,1,False,,
+Baroreflex,1,False,,
+Basilar artery,1,False,,
+Behavior,1,False,,
+Bilateral coordination,1,False,,
+Biomarkers,1,False,,
+Biomechanical phenomena,1,False,,
+Block design,1,False,,
+Blood platelet,1,False,,
+Body composition,1,False,,
+Bone conduction,1,False,,
+Brain ischemia,1,False,,
+Brain magnetic resonance image,1,False,,
+Brain neoplasms,1,False,,
+Brainstem vertigo,1,False,,
+COVID-19,1,False,,
+COVID-19 vaccines,1,False,,
+Calcitonin gene-related peptide,1,False,,
+Caloric paresis,1,False,,
+Cardiac arrhythmia,1,False,,
+Center of pressure,1,False,,
+Central nervous system venous angioma,1,False,,
+Central origin vertigo,1,False,,
+Central positional nystagmus,1,False,,
+Central vestibulopathy,1,False,,
+Cerebellar diseases,1,False,,
+Cerebellar dysfunction,1,False,,
+Cerebellar vermis,1,False,,
+Cervical vertigo,1,False,,
+Cervical vestibular evoked myogenic potentials,1,False,,
+Cholesteatoma,1,False,,
+Cholinesterase inhibitor,1,False,,
+Chronic otitis media,1,False,,
+Chronic subjective dizziness,1,False,,
+Chronic unilateral vestibulopathy,1,False,,
+Clarithromycin,1,False,,
+Cognition,1,False,,
+Compensation,1,False,,
+Compensation and redress,1,False,,
+Computer simulation,1,False,,
+Criteria,1,False,,
+Cupula dynamics,1,False,,
+Customized vestibular exercise,1,False,,
+Customized vestibular rehabilitation,1,False,,
+Customized vestibular rehabilitation exercise,1,False,,
+Deafness,1,False,,
+Demyelinating diseases,1,False,,
+Diagnostic accuracy,1,False,,
+Diagnostic criteria,1,False,,
+Differential diagnosis,1,False,,
+Diffuse axonal injury,1,False,,
+Dimenhydrinate,1,False,,
+Diplopia,1,False,,
+Direction changing head-shaking nystagmus,1,False,,
+Disability evaluation,1,False,,
+Disease management,1,False,,
+Disease prevention,1,False,,
+Dissociated vertical-torsional nystagmus,1,False,,
+Drug interactions,1,False,,
+Dural arteriovenous fistula,1,False,,
+Ear surgery,1,False,,
+Electrophysiology,1,False,,
+Endolymphatic hydrops imaging,1,False,,
+Endolymphatic sac,1,False,,
+Epidural anesthesia,1,False,,
+Epileptic vertigo,1,False,,
+Evidence-Based Medicine,1,False,,
+Eye abnormalities,1,False,,
+Eye manifestation,1,False,,
+Eye movement measurement,1,False,,
+Eye-tracking,1,False,,
+Eye-tracking technology,1,False,,
+EyeSeeCam,1,False,,
+Facial paralysis,1,False,,
+Factors,1,False,,
+Falls,1,False,,
+Fatigibility,1,False,,
+Fatigue,1,False,,
+Fistula,1,False,,
+Floccular infarction,1,False,,
+Fluctuating hearing loss,1,False,,
+Follow-up studies,1,False,,
+Foramen magnum stenosis,1,False,,
+Frenzel goggles,1,False,,
+Friedreich ataxia,1,False,,
+Frontal lobe,1,False,,
+Gait ataxia,1,False,,
+Galvanic vestibular stimulation,1,False,,
+Gaze palsy,1,False,,
+Gaze stabilization,1,False,,
+Gene expression profiling,1,False,,
+Genes,1,False,,
+Genetic studies,1,False,,
+Genetics,1,False,,
+Gentamicin,1,False,,
+Ginseng,1,False,,
+Glufosinate,1,False,,
+Golf,1,False,,
+Hashimoto’s encephalitis,1,False,,
+Head,1,False,,
+Head-mounted display,1,False,,
+Head-shaking nystagmus,1,False,,
+Hearing fluctuation,1,False,,
+Hearing recovery,1,False,,
+Hemifacial spasm,1,False,,
+Hemiparesis,1,False,,
+Hemispheric dominance,1,False,,
+Hemodynamics,1,False,,
+Hemorrhage,1,False,,
+Hemosiderin,1,False,,
+Histopathology,1,False,,
+Horner syndrome,1,False,,
+Hypergravity,1,False,,
+Hypotension,1,False,,
+Hypoxic brain damage,1,False,,
+Iatrogenic disease,1,False,,
+Ictal phase,1,False,,
+Idiopathic intracranial hypertension,1,False,,
+IgA vasculitis,1,False,,
+Imbalance,1,False,,
+Immunotherapy,1,False,,
+Incidence,1,False,,
+Inertial senor,1,False,,
+Inferior olivary nucleus,1,False,,
+Inferior vestibular neuritis,1,False,,
+Injury,1,False,,
+Inner ear disease,1,False,,
+Intermediolateral nucleus,1,False,,
+Internuclear ophthalmoplegia,1,False,,
+Intracanalicular mass,1,False,,
+Intracranial hypotension,1,False,,
+Intravenous gadolinium,1,False,,
+Ion channel,1,False,,
+Isolated infarcts of the pons,1,False,,
+Item response theory,1,False,,
+Korea,1,False,,
+Korea National Health and Nutrition Examination Surveys,1,False,,
+Laboratories,1,False,,
+Labyrinth,1,False,,
+Labyrinth diseases,1,False,,
+Lasers,1,False,,
+Leukemia,1,False,,
+Listeria monocytogenes,1,False,,
+Locus of control,1,False,,
+Medial vestibular nucleus,1,False,,
+Meningioma,1,False,,
+Meningoencephalitis,1,False,,
+Mesencephalon,1,False,,
+Mesodiencephalic infarction,1,False,,
+Meteorology,1,False,,
+Metronidazole,1,False,,
+Mice,1,False,,
+Midbrain,1,False,,
+Middle ear pressure therapy,1,False,,
+Migraine,1,False,,
+Minerals,1,False,,
+Mouse,1,False,,
+Mucosa-associated lymphoid tissue lymphoma,1,False,,
+Multicenter study,1,False,,
+Multimodal integration,1,False,,
+Multiple sclerosis,1,False,,
+Myasthenia gravis,1,False,,
+Møller’s criteria,1,False,,
+Nerve compression syndrome,1,False,,
+Neurodegenerative disorders,1,False,,
+Neuroimaging,1,False,,
+Neuromyelitis optica,1,False,,
+Neuromyelitis optica spectrum disorder,1,False,,
+Neuronal firing,1,False,,
+Neuroscience,1,False,,
+Neurotoxicity syndromes,1,False,,
+Neurovascular compression,1,False,,
+Neurovascular compression syndrome,1,False,,
+Newborn,1,False,,
+Next generation sequencing,1,False,,
+Normative data,1,False,,
+Nutritional status,1,False,,
+Obesity,1,False,,
+Ocular flutter,1,False,,
+Ocular motility disorder,1,False,,
+Ocular torsion,1,False,,
+Oculomotor abnormalities,1,False,,
+Oculomotor nerve palsy,1,False,,
+Opsoclonus-myoclonus syndrome,1,False,,
+Organophosphate poisoning,1,False,,
+Orthostatic headache,1,False,,
+Ossification,1,False,,
+Otolaryngology,1,False,,
+Otolin-1,1,False,,
+Otolith organs,1,False,,
+Otolithic membrane,1,False,,
+Otoliths,1,False,,
+Ototoxicity,1,False,,
+Outcome and process assessment,1,False,,
+Paraneoplastic cerebellar degeneration,1,False,,
+Parasympathetic nerve,1,False,,
+Parkinson disease,1,False,,
+Parkinsonian syndromes,1,False,,
+Pediatrics,1,False,,
+Penetrating injury,1,False,,
+Perception,1,False,,
+Perceptual disorders,1,False,,
+Perilymphatic fistula,1,False,,
+Periodic alternating nystagmus,1,False,,
+Periodic fluctuation,1,False,,
+Peripheral dizziness,1,False,,
+Peripheral vertigo,1,False,,
+Peripheral vestibular nerve disorder,1,False,,
+Peripheral vestibulopathy,1,False,,
+Physiological adaptation,1,False,,
+Pneumocephalus,1,False,,
+Pneumolabyrinth,1,False,,
+Polycythemia vera,1,False,,
+Polypharmacy,1,False,,
+Ponto-medullary junction,1,False,,
+Position,1,False,,
+Positional audiometry,1,False,,
+Positron-emission tomography,1,False,,
+Postconcussional syndrome,1,False,,
+Posterior canal,1,False,,
+Postoperative vertigo,1,False,,
+Postprandial dizziness,1,False,,
+Posttraumatic migraine,1,False,,
+Posttraumatic vertigo,1,False,,
+Posture,1,False,,
+Premature birth,1,False,,
+Prevention,1,False,,
+Primary dysautonomias,1,False,,
+Principal component analysis,1,False,,
+Psychogenic dizziness,1,False,,
+Pulse wave analysis,1,False,,
+Quality of life,1,False,,
+RNA sequence analysis,1,False,,
+Radiation,1,False,,
+Radiosurgeries,1,False,,
+Rasch analysis,1,False,,
+Raymond syndrome,1,False,,
+Relapsing polychondritis,1,False,,
+Risk,1,False,,
+Risk factors,1,False,,
+Rotational vertebral artery compression,1,False,,
+Routinely collected health data,1,False,,
+SARS-CoV-2,1,False,,
+Saccadic oscillation,1,False,,
+Saccular hydrops,1,False,,
+Sarcoidosis,1,False,,
+Sarcopenia,1,False,,
+Satisfaction,1,False,,
+Scrub typhus,1,False,,
+Seasons,1,False,,
+Self-efficacy,1,False,,
+Single photon emission computed tomography,1,False,,
+Skew deviation,1,False,,
+Skull fractures,1,False,,
+Sleep,1,False,,
+Snake bites,1,False,,
+Solitary tract nucleus,1,False,,
+Space flight,1,False,,
+Space medicine,1,False,,
+Spatial learning,1,False,,
+Spatial orientation,1,False,,
+Spike sorting,1,False,,
+Spinocerebellar ataxia,1,False,,
+Spinocerebellar ataxia type 28,1,False,,
+Standardization,1,False,,
+Superior semicircular canal dehiscence syndrome,1,False,,
+Supine position,1,False,,
+Suppression,1,False,,
+Surgery,1,False,,
+Surgical decompression,1,False,,
+Surveys and questionnaires,1,False,,
+Sympathetic function,1,False,,
+Sympathetic nerve,1,False,,
+Synaptic transmission,1,False,,
+Syncope,1,False,,
+Systemic lupus erythematous,1,False,,
+Temporal bone,1,False,,
+Tetrode electrode,1,False,,
+Theoretical models,1,False,,
+Therapeutics,1,False,,
+Therapy,1,False,,
+Thiamine deficiency,1,False,,
+Three dimensional reconstruction,1,False,,
+Thrombosis,1,False,,
+Tilt-table test,1,False,,
+Torsional nystagmus,1,False,,
+Traumatic pneumolabyrinth,1,False,,
+Traumatic vertigo,1,False,,
+Treatment failure,1,False,,
+Treatment outcome,1,False,,
+Trochlear nerve,1,False,,
+Tumarkin otolithic crisis,1,False,,
+Utriculo-ocular reflex,1,False,,
+VOR gain,1,False,,
+Vaccination,1,False,,
+Validity,1,False,,
+Valsalva maneuver,1,False,,
+Varicella-zoster virus infection,1,False,,
+Vascular compression,1,False,,
+Vasculitis,1,False,,
+Velocity step test,1,False,,
+Velocity-storage,1,False,,
+Ventrolateral medulla,1,False,,
+Vertebral artery,1,False,,
+Vertebral artery dissection,1,False,,
+Vertebrobasilar dolichoectasia,1,False,,
+Vertical nystagmus,1,False,,
+Vestibular epilepsy,1,False,,
+Vestibular function,1,False,,
+Vestibular lesion,1,False,,
+Vestibular nerve,1,False,,
+Vestibular nucleus infarction,1,False,,
+Vestibular rehabilitation exercise,1,False,,
+Vestibular substitution device,1,False,,
+Vestibular testing,1,False,,
+Vestibulo-cardiovascular reflex,1,False,,
+Video-oculography,1,False,,
+Videonystagmography,1,False,,
+Virtual reality exposure therapy,1,False,,
+Vision,1,False,,
+Visual fixation,1,False,,
+Visual vertigo,1,False,,
+Visuospatial memory,1,False,,
+Vitamins,1,False,,
+Vomiting,1,False,,
+Weightlessness,1,False,,
+Women,1,False,,
+Yoga,1,False,,
+Zoledronic acid,1,False,,

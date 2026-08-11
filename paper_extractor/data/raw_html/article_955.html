@@ -1,0 +1,3305 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--[if IE 7]><html xmlns="http://www.w3.org/1999/xhtml" lang="eng" xml:lang="eng" class="ie7"><![endif]-->
+<!--[if IE 8]><html xmlns="http://www.w3.org/1999/xhtml" lang="eng" xml:lang="eng" class="ie8"><![endif]-->
+<!--[if IE 9]><html xmlns="http://www.w3.org/1999/xhtml" lang="eng" xml:lang="eng" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!--><html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="eng" xmlns:mml="http://www.w3.org/1998/Math/MathML"><!--<![endif]-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Quantifying the Prevalence of Acute Vestibular Neuritis through Big Data Analysis</title>
+<META NAME="Title" CONTENT="Research in Vestibular Science">
+<META NAME="Subject" CONTENT="Research in Vestibular Science">
+<META NAME="Keywords" CONTENT="Research in Vestibular Science, Res Vestib Sci, Res Vestib Sci, Journal">
+<META NAME="Description" CONTENT="">
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, minimum-scale=1.0, user-scalable=no, target-densityDpi=medium-dpi">
+<link rel="shortcut icon" href="/image/icon/favicon.ico">
+<link type="text/css" rel="stylesheet" charset="UTF-8" href="https://translate.googleapis.com/translate_static/css/translateelement.css">
+<link type="text/css" rel="stylesheet" href="/css/rw.css">
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.9.0/jquery.js" integrity="sha512-jymc62HrooU2gWUYX3egHMUklNxdW0gwAG4sdJP+zy1Z3NilGVJFg8VgU3jNknZ2g9BxK76XRyP5K8j64hr+sA==" crossorigin="anonymous"></script>
+<script type="text/javascript" src="/script/user.js?t=20260810173141"></script>
+
+<link rel="stylesheet" href="/flowplayer/skin/minimalist.css">
+<script src="/flowplayer/flowplayer.min.js"></script>
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({ 
+	SVG: { 
+	  scale: 90, 
+	  linebreaks: {
+		automatic: true, 
+		width: "container" 
+	  } 
+	}, 
+	showProcessingMessages: false, 
+	messageStyle: "none"
+  }); 
+
+
+
+function transText(f) {
+	if(!f.term_all.value) return false;
+}
+</script>
+<script type="text/javascript" src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_SVG" integrity="sha512-fbCw+1lkTjrBjDmGo/CdY8BSo0/5CVX3rZUiC+P6GPs8w3rov7Tr9naNMcHWdtU/0hWg0rGkz/fiPwiAIpz7qA==" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RX2FF8Z20H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-RX2FF8Z20H');
+</script>
+<meta name="citation_fulltext_html_url" content="https://www.e-rvs.org/journal/view.php?number=955"/>
+<meta name="citation_publisher" content="The Korean Balance Society"/>
+<meta name="citation_journal_title" content="Research in Vestibular Science"/>
+<meta name="citation_journal_abbrev" content="Res Vestib Sci"/>
+<meta name="citation_title" content="건강 보험 데이터 분석을 통한 급성 전정신경염의 유병률 측정"/>
+<meta name="citation_author" content="Chul Young Yoon"/>
+<meta name="citation_author_institution" content=""/>
+<meta name="citation_author" content="Seulgi Hong"/>
+<meta name="citation_author_institution" content=""/>
+<meta name="citation_author" content="Ji-Yun Park"/>
+<meta name="citation_author_institution" content=""/>
+<meta name="citation_author" content="Young Joon Seo"/>
+<meta name="citation_author_institution" content=""/>
+<meta name="citation_author_email" content="lullu21@hanmail.net"/>
+<meta name="citation_publication_date" content="2023/9/15"/>
+<meta name="citation_volume" content="22"/>
+<meta name="citation_issue" content="3"/>
+<meta name="citation_firstpage" content="68"/>
+<meta name="citation_lastpage" content="76"/>
+<meta name="citation_doi" content="10.21790/rvs.2023.22.3.68"/>
+<meta name="dc.identifier" content="doi:10.21790/rvs.2023.22.3.68"/>
+<meta name="citation_issn" content="2092-8882">
+<meta name="citation_issn" content="2093-5501">
+<meta name="citation_language" content="English"/>
+<meta name="citation_keywords" content="Vestibular neuritis; Prevalence; Big data; Health insurance; Routinely collected health data; 전정신경염; 유병률; 빅데이터; 건강 보험; 보건의료 데이터"/>
+<meta name='citation_reference' content='citation_title=Final diagnosis of patients with clinically suspected vestibular neuritis showing normal caloric response; citation_author=SH Ahn; citation_author=JE Shin; citation_author=CH Kim; citation_journal_title=J Clin Neurosci; citation_volume=41; citation_issue=41; citation_pages=107-10; citation_date=2017;'/>
+<meta name='citation_reference' content='citation_title=Clinical implication of ocular torsion in peripheral vestibulopathy; citation_author=JW Choi; citation_author=SI Kang; citation_author=JH Rhee; citation_author=BY Choi; citation_author=JS Kim; citation_author=JW Koo; citation_journal_title=Eur Arch Otorhinolaryngol; citation_volume=272; citation_issue=272; citation_pages=1613-7; citation_date=2015;'/>
+<meta name='citation_reference' content='citation_title=Vestibular neuritis; citation_author=M Strupp; citation_author=T Brandt; citation_journal_title=Semin Neurol; citation_volume=29; citation_issue=29; citation_pages=509-19; citation_date=2009;'/>
+<meta name='citation_reference' content='citation_title=Association of dietary factors with noise-induced hearing loss in Korean population: a 3-year national cohort study; citation_author=HJ Lee; citation_author=J Lee; citation_author=C Yoon; citation_author=Y Park; citation_author=YH Joo; citation_author=JO Park; citation_journal_title=PLoS One; citation_volume=17; citation_issue=17; citation_pages=e0279884; citation_date=2022;'/>
+<meta name='citation_reference' content='citation_title=Epidemiology of idiopathic sudden sensorineural hearing loss in the era of big data; citation_author=CY Yoon; citation_author=TH Kong; citation_author=J Lee; citation_author=YJ Seo; citation_author=JJ Ahn; citation_journal_title=Eur Arch Otorhinolaryngol; citation_volume=280; citation_issue=280; citation_pages=2181-90; citation_date=2023;'/>
+<meta name='citation_reference' content='citation_title=Relationship between Nutrient Intake and Hearing Loss According to the Income Level of Working-Aged Adults: A Korean National Health and Nutrition Survey; citation_author=J Lee; citation_author=JH Lee; citation_author=C Yoon; citation_author=C Kwak; citation_author=JJ Ahn; citation_author=TH Kong; citation_journal_title=Nutrients; citation_volume=14; citation_issue=14; citation_pages=1655; citation_date=2022;'/>
+<meta name='citation_reference' content='citation_title=Head position and increased head velocity to optimize video head impulse test sensitivity; citation_author=YJ Seo; citation_author=YA Park; citation_author=TH Kong; citation_author=MR Bae; citation_author=SH Kim; citation_journal_title=Eur Arch Otorhinolaryngol; citation_volume=273; citation_issue=273; citation_pages=3595-602; citation_date=2016;'/>
+<meta name='citation_reference' content='citation_title=Is vestibular neuropathy rather a neuritis?; citation_author=SM Haeussler; citation_author=SI Zabaneh; citation_author=M Stegemann; citation_author=H Olze; citation_author=A Böttcher; citation_author=K Stölzel; citation_journal_title=Cureus; citation_volume=14; citation_issue=14; citation_pages=e29959; citation_date=2022;'/>
+<meta name='citation_reference' content='citation_title=Direction-changing and direction-fixed positional nystagmus in patients with vestibular neuritis and Meniere disease; citation_author=CH Kim; citation_author=JE Shin; citation_author=MH Yoo; citation_author=HJ Park; citation_journal_title=Clin Exp Otorhinolaryngol; citation_volume=12; citation_issue=12; citation_pages=255-60; citation_date=2019;'/>
+<meta name='citation_reference' content='citation_title=Vertigo with sudden hearing loss: audio-vestibular characteristics; citation_author=JM Pogson; citation_author=RL Taylor; citation_author=AS Young; citation_author=LA McGarvie; citation_author=S Flanagan; citation_author=GM Halmagyi; citation_journal_title=J Neurol; citation_volume=263; citation_issue=263; citation_pages=2086-96; citation_date=2016;'/>
+<meta name='citation_reference' content='citation_title=Acute unilateral vestibulopathy/vestibular neuritis: diagnostic criteria; citation_author=M Strupp; citation_author=A Bisdorff; citation_author=J Furman; citation_author=J Hornibrook; citation_author=K Jahn; citation_author=R Maire; citation_journal_title=J Vestib Res; citation_volume=32; citation_issue=32; citation_pages=389-406; citation_date=2022;'/>
+<meta name='citation_reference' content='citation_title=About the pathophysiology of acute unilateral vestibular deficit: vestibular neuritis (VN) or peripheral vestibulopathy (PVP)?; citation_author=DS Uffer; citation_author=SC Hegemann; citation_journal_title=J Vestib Res; citation_volume=26; citation_issue=26; citation_pages=311-7; citation_date=2016;'/>
+<meta name='citation_reference' content='citation_title=Measurement of horizontal ocular deviation on magnetic resonance imaging in various disease with acute vertigo; citation_author=YJ Yang; citation_author=JE Choi; citation_author=MT Kim; citation_author=SH Kim; citation_author=MY Lee; citation_author=DS Yoo; citation_journal_title=PLoS One; citation_volume=14; citation_issue=14; citation_pages=e0224605; citation_date=2019;'/>
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+	<div id="headerWrap">
+		
+		<dl id="skipNavi">
+			<dt>Skip Navigation</dt>
+			<dd><a href="#container">Skip to contents</a></dd>
+		</dl>
+
+		<h1><a href="/"><img src="/image/header_logo.svg" alt="Res Vestib Sci : Research in Vestibular Science"></a></h1>
+
+		<div class="header__container">
+			<ul id="gnb"> 
+				<li>
+					<a href="/about/">About</a> 
+					<ul>
+						<li><a href="/about/index.php">Aims and scope</a></li>
+<li><a href="/about/about.php">About the journal</a></li>
+<li><a href="/about/editorial.php">Editorial board</a></li>
+<li><a href="/about/management.php">Management team</a></li>
+<li><a href="/about/best_practice.php">Best practice</a></li>
+<li><a href="/about/contact.php">Contact us	</a></li>
+ 
+					</ul> 
+				</li> 
+
+				<li>
+					<a href="/articles/archive.php">Browse articles</a>
+					<ul>
+						<li><a href="/articles/archive.php">All issues</a></li>
+<li><a href="/articles/print.php">Ahead of print articles</a></li>
+<li><a href="/articles/current.php">Current issue</a></li>
+<li><a href="/articles/mostread.php">Most read articles</a></li>
+<li><a href="/articles/mostcited.php">Most cited articles</a></li>
+<li><a href="/articles/category.php">Article category</a></li>
+<li><a href="/articles/search.php">Res Vestib Sci search</a></li>
+<li><a href="/articles/author_index.php">Author index</a></li>
+<li><a href="/articles/metrics.php">Metrics</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="/policy/ethics.php">Editorial policy</a>
+					<ul>
+						<li><a href="/policy/ethics.php" >Research & publication ethics</a></li>
+<li><a href="/policy/review.php" >Peer review policy</a></li>
+<li><a href="/policy/access.php" >Copyright & OA policy</a></li>
+<li><a href="/policy/article_sharing.php" >Article sharing policy</a></li>
+<li><a href="/policy/data_archiving.php" >Archiving policy</a></li>
+<li><a href="/policy/data_sharing.php" >Data sharing policy</a></li>
+<li><a href="/policy/preprint.php" >Preprint policy</a></li>
+<li><a href="/policy/advertising.php" >Advertising policy</a></li>
+					</ul>
+				</li>
+
+				<li>
+					<a href="/authors/authors.php">For contributors</a>
+					<ul>
+						<li><a href="/authors/authors.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For authors</font></a></li>
+<li><a href="/authors/authors.php" >Instructions for authors</a></li>
+<li><a href="/authors/checklist.php" >Author checklist</a></li>
+<li><a href="/authors/copyright_transfer_agreement.php" >Copyright transfer agreement</a></li>
+<li><a href="/authors/conflict_of_interest.php" >Conflict of interest statement</a></li>
+<li><a href="/authors/processing_charge.php" >Article processing charge</a></li>
+<li><a href="https://submit.e-rvs.org" >e-Submission</a></li>
+<li><a href="/authors/reviewer.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For reviewers</font></a></li>
+<li><a href="/authors/reviewer.php" >Instructions for reviewers</a></li>
+<li><a href="/authors/for_reviewers.php" >How to become a reviewer</a></li>
+<li><a href="/authors/readership.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For readers</font></a></li>
+<li><a href="/authors/readership.php" >Readership</a></li>
+<li><a href="/authors/subscription.php" >Subscription</a></li>
+<li><a href="/authors/TOCAlerts.php" >TOC alerts</a></li>
+					</ul>
+				</li>
+
+				<a href="/">
+					<div style='position:absolute;'></div>
+				</a>
+
+			</ul>
+		</div>
+
+		<ul class="headerMenu">
+			<li><a href="https://www.vertigo.or.kr/html/?pmode=English" target='_blank' rel='noopener' ><img src="/image/logo_ic.png" style="padding-right: 5px; position: relative; top: 4px;"> KBS</a></li>
+			<li><a href="/about/contact.php">Contact us</a></li>
+			<!--li>
+				<div id="google_translate_element"></div>
+				<script type="text/javascript">
+				function googleTranslateElementInit() {
+				  new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false}, 'google_translate_element');
+				}
+				</script>
+				<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+			</li-->
+			<li class="bg"><a href="https://submit.e-rvs.org/" target='_blank' rel='noopener'  alt="Sumissioin : submit your manuscript" title="Sumissioin: submit your manuscript">E-SUBMISSION</a></li>
+		</ul>
+
+
+
+		<div class="headerBnr"><img src="/image/header_open_access.gif" alt="OPEN ACCESS" title="OPEN ACCESS"></div>
+
+		
+		<dl class="gnbSearch"> 
+			<dt><a href="#">SEARCH</a></dt> 
+			<dd> 
+				<form name="searformform" method="post" action="/articles/search_result.php" onsubmit="return transText(this);"> 
+					<fieldset> 
+						<legend>Search</legend>
+						<input type="text" id="saerch_input" name="term_all" autocomplete="off" value='' placeholder="Keyword, Title, Abstract, or Author" class="_placeholder" title="search"/> 
+						<span class="search"><input class="opacity0" type="submit" value="Search"/></span> 
+					</fieldset>
+				</form>
+				
+				<div class="goSearch">
+					<a href="/articles/search.php">Advanced Search</a>
+				</div> 
+			</dd>
+		</dl>
+
+		<div class="mobile_menu_wrap">
+			<a href="javascript:;" class="mobile_btn"><span></span>mobile menu button</a>
+		</div>
+
+	</div>
+
+	<div class="mobile_menu_mask"></div>
+	<ul class="mobile_gnb">
+
+		<li>
+			<a href="/about/">ABOUT</a> 
+			<ul>
+				<li><a href="/about/index.php">Aims and scope</a></li>
+<li><a href="/about/about.php">About the journal</a></li>
+<li><a href="/about/editorial.php">Editorial board</a></li>
+<li><a href="/about/management.php">Management team</a></li>
+<li><a href="/about/best_practice.php">Best practice</a></li>
+<li><a href="/about/contact.php">Contact us	</a></li>
+ 
+			</ul> 
+		</li> 
+
+		<li>
+			<a href="/articles/archive.php">BROWSE ARTICLES</a>
+			<ul>
+				<li><a href="/articles/archive.php">All issues</a></li>
+<li><a href="/articles/print.php">Ahead of print articles</a></li>
+<li><a href="/articles/current.php">Current issue</a></li>
+<li><a href="/articles/mostread.php">Most read articles</a></li>
+<li><a href="/articles/mostcited.php">Most cited articles</a></li>
+<li><a href="/articles/category.php">Article category</a></li>
+<li><a href="/articles/search.php">Res Vestib Sci search</a></li>
+<li><a href="/articles/author_index.php">Author index</a></li>
+<li><a href="/articles/metrics.php">Metrics</a></li>
+			</ul>
+		</li>
+		
+		<li>
+			<a href="/policy/ethics.php">PUBLICATION ETHICS</a>
+			<ul>
+				<li><a href="/policy/ethics.php" >Research & publication ethics</a></li>
+<li><a href="/policy/review.php" >Peer review policy</a></li>
+<li><a href="/policy/access.php" >Copyright & OA policy</a></li>
+<li><a href="/policy/article_sharing.php" >Article sharing policy</a></li>
+<li><a href="/policy/data_archiving.php" >Archiving policy</a></li>
+<li><a href="/policy/data_sharing.php" >Data sharing policy</a></li>
+<li><a href="/policy/preprint.php" >Preprint policy</a></li>
+<li><a href="/policy/advertising.php" >Advertising policy</a></li>
+			</ul>
+		</li>
+
+		<li>
+			<a href="/authors/authors.php">FOR CONTRIBUTORS</a>
+			<ul>
+				<li><a href="/authors/authors.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For authors</font></a></li>
+<li><a href="/authors/authors.php" >Instructions for authors</a></li>
+<li><a href="/authors/checklist.php" >Author checklist</a></li>
+<li><a href="/authors/copyright_transfer_agreement.php" >Copyright transfer agreement</a></li>
+<li><a href="/authors/conflict_of_interest.php" >Conflict of interest statement</a></li>
+<li><a href="/authors/processing_charge.php" >Article processing charge</a></li>
+<li><a href="https://submit.e-rvs.org" >e-Submission</a></li>
+<li><a href="/authors/reviewer.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For reviewers</font></a></li>
+<li><a href="/authors/reviewer.php" >Instructions for reviewers</a></li>
+<li><a href="/authors/for_reviewers.php" >How to become a reviewer</a></li>
+<li><a href="/authors/readership.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For readers</font></a></li>
+<li><a href="/authors/readership.php" >Readership</a></li>
+<li><a href="/authors/subscription.php" >Subscription</a></li>
+<li><a href="/authors/TOCAlerts.php" >TOC alerts</a></li>
+			</ul>
+		</li>
+
+		
+	</ul>
+	<script>
+		$(document).ready(function(){
+			$( ".mobile_btn").click(function() {
+				$(this).toggleClass("active");
+				$(".mobile_menu_mask").toggleClass("active");
+				$(".mobile_gnb").toggleClass("active");
+				$("body").toggleClass("mobile_active");
+			});
+		})
+	</script>
+	<!-- //headerWrap -->
+	<hr />
+
+
+
+<script>
+function proof_request(number){
+if(confirm("해당 논문을 Proof에 등록하시겠습니까?"))
+	location.href="/proof/admin/proof_request.php?number="+number+"&mode=first";
+}
+</script>
+	
+<div id="container" class="article">
+	
+	
+	<div class="titArea">
+		<h2>Articles</h2>
+		<dl class="pagePath">
+			<dt>Page Path</dt>
+			<dd>
+								HOME &gt; <a href="/articles/archive.php" style="color: #000;">Res Vestib Sci</a> &gt; <a href="/articles/current.php?vol=22&no=3" style="color: #000;">Volume 22(3); 2023</a> &gt; Article
+							</dd>
+		</dl>
+	</div>
+	<!-- //titArea -->
+	
+	
+	<div class="articleBrief">
+		<dl>
+			<dt>
+				<span class="category">
+					
+Original Article<BR>				</span>
+
+			
+												<span class="tit_ko" style="padding-top:10px;">건강 보험 데이터 분석을 통한 급성 전정신경염의 유병률 측정</span>
+							</dt>
+						<dd class="writer">
+				 <a href="/articles/search_result.php?term_type=authors&amp;term=윤철영" style='margin:0px;color:#000;'>윤철영</a><sup>1</sup>, <a href="/articles/search_result.php?term_type=authors&amp;term=홍슬기" style='margin:0px;color:#000;'>홍슬기</a><sup>2</sup>, <a href="/articles/search_result.php?term_type=authors&amp;term=박지윤" style='margin:0px;color:#000;'>박지윤</a><sup>2</sup><a href="http://orcid.org/0000-0002-7595-4517" alt="http://orcid.org/0000-0002-7595-4517" title="http://orcid.org/0000-0002-7595-4517" target="_blank"><img src="/image/orcid.png" valign="middle"  alt='orcid'></a>, <a href="/articles/search_result.php?term_type=authors&amp;term=서영준" style='margin:0px;color:#000;'>서영준</a><sup>1,3</sup><a href="http://orcid.org/0000-0002-2839-4676" alt="http://orcid.org/0000-0002-2839-4676" title="http://orcid.org/0000-0002-2839-4676" target="_blank"><img src="/image/orcid.png" valign="middle"  alt='orcid'></a>			</dd>
+			
+							<dt style="margin-top:10px;">
+					<span class="tit" style='padding-top:10px;'>Quantifying the Prevalence of Acute Vestibular Neuritis through Big Data Analysis</span>
+				</dt>
+				<dd class="writer">
+					 <a href="/articles/search_result.php?term_type=authors&amp;term=Chul Young Yoon" style='margin:0px;color:#000;'>Chul Young Yoon</a><sup>1</sup>, <a href="/articles/search_result.php?term_type=authors&amp;term=Seulgi Hong" style='margin:0px;color:#000;'>Seulgi Hong</a><sup>2</sup>, <a href="/articles/search_result.php?term_type=authors&amp;term=Ji-Yun Park" style='margin:0px;color:#000;'>Ji-Yun Park</a><sup>2</sup><a href="http://orcid.org/0000-0002-7595-4517" alt="http://orcid.org/0000-0002-7595-4517" title="http://orcid.org/0000-0002-7595-4517" target="_blank"><img src="/image/orcid.png" valign="middle"  alt='orcid'></a>, <a href="/articles/search_result.php?term_type=authors&amp;term=Young Joon Seo" style='margin:0px;color:#000;'>Young Joon Seo</a><sup>1,3</sup><a href="http://orcid.org/0000-0002-2839-4676" alt="http://orcid.org/0000-0002-2839-4676" title="http://orcid.org/0000-0002-2839-4676" target="_blank"><img src="/image/orcid.png" valign="middle"  alt='orcid'></a>				</dd>
+			
+
+
+
+			<dd class="info">
+				<span>
+					Research in Vestibular Science 2023;22(3):68-76.					<br class="mOnly">
+
+										DOI: <a href="https://doi.org/10.21790/rvs.2023.22.3.68" target="_blank" rel="noopener" class="conLink">https://doi.org/10.21790/rvs.2023.22.3.68</a><br>
+					 Published online: September 15, 2023 									</span>
+				
+				<script src="https://crossmark-cdn.crossref.org/widget/v2.0/widget.js"></script>
+				<a data-target="crossmark">
+				<div style="width:150px;" class="crossmark">
+					<img src="https://crossmark-cdn.crossref.org/widget/v2.0/logos/CROSSMARK_Color_horizontal.svg" style="width:100%;" alt=''/>
+				</div>
+				</a>
+			</dd>
+		</dl>
+
+		
+		<div class="tabArea">
+			<ul class="tabMenu">
+				<li><a href="#">Author information</a></li>
+				<li><a href="#">Article notes</a></li>
+				<li><a href="#">Copyright and License<span> information</span></a></li>
+			</ul>
+			<div class="tabCon">
+				<p class='ai_aff'><sup>1</sup>Research Institute of Hearing Enhancement, Yonsei University Wonju College of Medicine, Wonju, Korea</p><p class='ai_aff'><sup>2</sup>Department of Neurology, Ulsan University Hospital, Ulsan University College of Medicine, Ulsan, Korea</p><p class='ai_aff'><sup>3</sup>Department of Otorhinolaryngology, Yonsei University Wonju College of Medicine, Wonju, Korea</p>				
+				
+				<dl>
+										<dd class="PublishDate" style="padding-top:10px">
+					Corresponding Author: Ji-Yun Park Department of Neurology, Ulsan University Hospital, Ulsan University College of Medicine, 25 Daehakbyeongwon-ro, Dong-gu, Ulsan 44033, Korea Tel: +82-32-621-6475 Fax: +82-52-250-7088 E-mail: <a href="mailto:lullu21@hanmail.net">lullu21@hanmail.net</a>; <a href="mailto:bingbing@uuh.ulsan.kr">bingbing@uuh.ulsan.kr</a>					</dd>
+										<dd class="PublishDate" style="padding-top:10px">
+					Corresponding Author: Young Joon Seo Department of Otorhinolaryngology, Yonsei University Wonju College of Medicine, 20 Ilsan-ro, Wonju 26426, Korea Tel: +82-33-741-0644 Fax: +82-33-732-8287 E-mail: <a href="mailto:okas2000@yonsei.ac.kr">okas2000@yonsei.ac.kr</a>					</dd>
+					
+					<dd style='padding-top:5px;'>
+								
+					</dd>
+				</dl>
+
+				
+			</div>
+			<div class="tabCon">
+				
+				• Received: August 24, 2023&nbsp;&nbsp; • Revised: September 1, 2023&nbsp;&nbsp; • Accepted: September 1, 2023			</div>
+			<div class="tabCon">
+				<p>Copyright © 2023 by The Korean Balance Society.</p>
+				<p>This is an open access article distributed under the terms of the Creative Commons Attribution Non-Commercial License (<a href='http://creativecommons.org/licenses/by-nc/' taregt='_blnak'>http://creativecommons.org/licenses/by-nc/</a>4.0) which permits unrestricted non-commercial use, distribution, and reproduction in any medium, provided the original work is properly cited.</p>
+			</div>
+		</div>
+
+		<ul class="articleData">
+			<li>
+				<span>5,954</span>
+				Views
+			</li>
+			<li>
+				<span>
+				86				</span>
+				Download
+			</li>
+			
+			
+			
+					</ul>
+		<!-- //tabArea -->
+
+				<div class="article_paging">
+										<a class="article_paging_prev" href="./view.php?number=953">prev</a>
+										<a class="article_paging_next" href="./view.php?number=957">next</a>
+					</div>
+		
+	</div>
+	<!-- //articleBrief -->
+
+	<div class="articleMenu">
+	
+		<dl class="rwMenu" style="padding: 0 calc(50% - 625px); z-index: 99; background-color: #fff;">
+			<dt><a id='m_tab' class="trigger">Full Article</a></dt>
+			<dd>
+				<ul class="menu">
+					<li class='on'><a>Full Article</a></li>
+					<li ><a>Figure &amp; data</a></li>
+					<li ><a >Reference</a></li>
+					<li ><a>Citations</a></li>
+					<li ><a>Metrics</a></li>
+				</ul>
+				<p class="download">
+					<a onclick="journal_download('pdf','955', 'rvs-22-3-68.pdf')" style='cursor: pointer;'>Download PDF <img src="../image/icon_download.png" alt="Download PDF"></a>				</p>
+				<ul class="share" style="right: calc(50% - 625px);">
+					
+					<li><a href="http://www.facebook.com/sharer.php?u=%0Dhttp%3A%2F%2Fwww.e-rvs.org%2Fjournal%2Fview.php%3Fnumber%3D955&t=Quantifying the Prevalence of Acute Vestibular Neuritis through Big Data Analysis" onclick="window.open(this.href, 'Facebook', 'resizable,scrollbars,noopener');return false;" class="facebook">Facebook</a></li>
+					<li><a href="http://twitter.com/home?status=Quantifying+the+Prevalence+of+Acute+Vestibular+Neuritis+through+Big+Data+Analysis%0Dhttp%3A%2F%2Fwww.e-rvs.org%2Fjournal%2Fview.php%3Fnumber%3D955" onclick="window.open(this.href, 'Twitter', 'resizable,scrollbars,noopener');return false;" class="twitter">Twitter</a></li>
+					<li><a href="https://www.linkedin.com/shareArticle?mini=true&url=http://www.e-rvs.org/journal/view.php?number=955&title=Quantifying+the+Prevalence+of+Acute+Vestibular+Neuritis+through+Big+Data+Analysis" onclick="window.open(this.href, 'LinkedIn', 'resizable,scrollbars,noopener');return false;" class="linked">Linked</a></li>
+
+				</ul>
+			</dd>
+		</dl>
+
+		<ul class="conMenu">
+			<li><a href='#sec01'>Abstract</a></li><li><a href='#sec02'>INTRODUCTION</a></li><li><a href='#sec03'>MATERIALS AND METHODS</a></li><li><a href='#sec04'>RESULTS</a></li><li><a href='#sec05'>DISCUSSION</a></li><li><a href='#sec06'>ARTICLE INFORMATION</a></li><li><a href='#sec07'>SUPPLEMENTARY MATERIALS</a></li><li><a href='#sec08'>REFERENCES</a></li>		</ul>
+	</div>
+	<!-- //articleMenu -->
+
+	<div class="contents">
+
+		<div class="articleCon" style=''><div class="abstractBrief">
+<h4 class="link-target" id='sec01'>Abstract</h4>
+<ul>
+<li>
+<b>Objectives</b> <dd id="idm139970140769952">Big data analytics in healthcare research have gained momentum, offering unprecedented opportunities to investigate complex medical conditions like acute vestibular neuritis (AVN). However, an inappropriate definition can introduce bias and inaccuracies into prevalence estimation, making the results unreliable and hindering cross-study comparisons. The Health Insurance data in South Korea will be used to create a robust operational definition for AVN.</dd>
+</li>
+<li>
+<b>Methods</b> <dd id="idm139970140768400">The study utilized the National Patients Sample dataset from the Health Insurance Review and Assessment Service (HIRA) of the Republic of Korea. The operational definition of AVN was defined using the HIRA data, which includes specific codes for diagnosis, testing, and medications. The revised categorization scheme for AVN was presented as case 1 through case 5, with criteria for each category.</dd>
+</li>
+<li>
+<b>Results</b> <dd id="idm139970140766896">The optimal conditions are deemed to be those that encompass the outcomes of both case 5 and case 1-1, encompassing all conditions. The study also provided prevalence estimates for subgroups based on demographic factors (age, sex), and found a consistent pattern throughout all years, sex, and age.</dd>
+</li>
+<li>
+<b>Conclusions</b> <dd id="idm139970140765488">The study analyzed the prevalence of AVN in case 1 and case 5, which were similar to the reference prevalence of 3.5 per 100,000 people reported in other countries. The study’s results are encouraging for several reasons, including the validity of the operational definitions used, and the agreement between the study’s prevalence estimates and the reference prevalence. The operational definition in statistics, in the context of big data, serves as a precise and standardized criterion.</dd>
+</li>
+<li class="metadata-entry_k">
+<span class="generated"><b>Keywords</b>: </span><a href="/articles/search_result.php?term_type=keywords&amp;term=Vestibular%20neuritis">Vestibular neuritis</a>; <a href="/articles/search_result.php?term_type=keywords&amp;term=Prevalence">Prevalence</a>; <a href="/articles/search_result.php?term_type=keywords&amp;term=Big%20data">Big data</a>; <a href="/articles/search_result.php?term_type=keywords&amp;term=Health%20insurance">Health insurance</a>; <a href="/articles/search_result.php?term_type=keywords&amp;term=Routinely%20collected%20health%20data">Routinely collected health data</a> </li>
+<li class="metadata-entry_k">
+<span class="generated"><b>중심단어</b>: </span><a href="/articles/search_result.php?term_type=keywords&amp;term=%EC%A0%84%EC%A0%95%EC%8B%A0%EA%B2%BD%EC%97%BC">전정신경염</a>, <a href="/articles/search_result.php?term_type=keywords&amp;term=%EC%9C%A0%EB%B3%91%EB%A5%A0">유병률</a>, <a href="/articles/search_result.php?term_type=keywords&amp;term=%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0">빅데이터</a>, <a href="/articles/search_result.php?term_type=keywords&amp;term=%EA%B1%B4%EA%B0%95%20%EB%B3%B4%ED%97%98">건강 보험</a>, <a href="/articles/search_result.php?term_type=keywords&amp;term=%EB%B3%B4%EA%B1%B4%EC%9D%98%EB%A3%8C%20%EB%8D%B0%EC%9D%B4%ED%84%B0">보건의료 데이터</a> </li>
+</ul>
+</div>
+<h4 class="link-target" id='sec02'>INTRODUCTION</h4>
+<dd id="idm139970140756400">Acute vestibular neuritis (AVN) is a debilitating vestibular disorder characterized by sudden-onset vertigo, imbalance, and nausea, often accompanied by nystagmus [<a href="#b1-rvs-22-3-68" name="bibrLink" class="bibrClassb1">1</a>]. The condition is primarily caused by inflammation of the vestibular nerve, leading to disturbances in the transmission of sensory information from the inner ear to the brain. AVN significantly impacts the quality of life of affected individuals, causing disruptions in daily activities and imposing substantial healthcare burdens [<a href="#b2-rvs-22-3-68" name="bibrLink" class="bibrClassb2">2</a>].</dd>
+<dd id="idm139970140753280">The annual incidence of 3.5 cases per 100,000 population signifies the rate at which new cases of AVN are diagnosed each year [<a href="#b3-rvs-22-3-68" name="bibrLink" class="bibrClassb3">3</a>]. Meanwhile, the fact that it accounts for 7% of patients at outpatient clinics focusing on vertigo treatment highlights its significance among individuals seeking care for vertigo-related issues. It is worth noting that the prevalence of AVN might be underestimated due to misdiagnosis or underreporting, as symptoms can be mistaken for other vestibular disorders or conditions such as benign paroxysmal positional vertigo (BPPV) or Menière’s disease.</dd>
+<dd id="idm139970140751152">As medical data collection and storage systems continue to advance, the utilization of big data analytics in healthcare research has gained momentum [<a href="#b4-rvs-22-3-68" name="bibrLink" class="bibrClassb4">4</a>]. Big data offers unprecedented opportunities to investigate and comprehend complex medical conditions such as AVN [<a href="#b5-rvs-22-3-68" name="bibrLink" class="bibrClassb5">5</a>]. By aggregating and analyzing vast amounts of patient data, researchers can uncover valuable insights into the prevalence, risk factors, and clinical characteristics of AVN, facilitating more informed medical decision-making and improved patient care. However, the initial issue of analyzing the big data is “operational definition of the medical term in the big health data” [<a href="#b6-rvs-22-3-68" name="bibrLink" class="bibrClassb6">6</a>].</dd>
+<dd id="idm139970140746816">When you define ‘hypertension,’ there is no well-defined operational definition for hypertension in the big health data. Some might diagnose hypertension based on a single high blood pressure reading, while others might require multiple elevated readings over time. This lack of consistency leads to data ambiguity and introduces variability in the reported prevalence of hypertension. As a result, when conducting a prevalence study on hypertension using big data, researchers would encounter challenges in comparing data from different hospitals or time periods [<a href="#b7-rvs-22-3-68" name="bibrLink" class="bibrClassb7">7</a>]. The lack of a standardized operational definition hampers the ability to accurately estimate the prevalence and draw meaningful conclusions about the condition’s distribution and trends.</dd>
+<dd id="idm139970140744512">In the absence of a clear operational definition, the identification of AVN cases can be inconsistent and subjective. For instance, different healthcare facilities might adopt varying diagnostic criteria or terminologies for similar vestibular disorders, leading to a lack of standardized data collection. As a consequence, some cases might be misclassified, while others might be excluded altogether. This inconsistency can introduce bias and inaccuracies into the prevalence estimation, rendering the results unreliable and hindering cross-study comparisons.</dd>
+<dd id="idm139970140743488">The Health Insurance Review and Assessment Service (HIRA) data includes the entire population of South Korea, as 97% of South Koreans have health insurance. We will delve into the methodology employed to create a robust operational definition for AVN within HIRA. We will compare the prevalence of AVN according to the operational definition. By emphasizing the significance of a well-defined operational definition, we aim to underscore the crucial role it plays in enhancing the accuracy and reliability of our prevalence estimation for AVNs.</dd>
+<h4 class="link-target" id='sec03'>MATERIALS AND METHODS</h4>
+<dd id="idm139970140741216">The study was authorized by the Institutional Review Board of Ulsan University Hospital (No. UUH 2023-07-030). This study was performed in accordance with the Declaration of Helsinki and written informed consent was waived due to its retrospective nature.</dd>
+<dt class="boldTit"> 1. Study Population and Data Collection</dt>
+<dd id="idm139970140739680">The present study employed the National Patients Sample (NPS) dataset obtained from the HIRA of the Republic of Korea. HIRA is an authoritative institution responsible for overseeing the National Health Insurance program in Korea. This program provides coverage to around 98% of the country’s population. Thus, the HIRA possesses a comprehensive database that encompasses the healthcare utilization patterns of the Korean populace. The HIRA database encompasses many types of data, including personal information, health insurance prescription information, diagnosis codes based on the International Classification of Diseases, 10th Revision (ICD-10), and medication details. The NPS of the HIRA comprises a representative sample of data obtained from the HIRA database. This dataset encompasses approximately 2% of the total Korean population, equating to around 1 million individuals. The present study employed the HIRA-NPS dataset spanning the years 2009 to 2016. A chi-square test was conducted for each group, and statistical analyses were carried out using SAS ver. 9.4 (SAS Institute Inc.).</dd>
+<dt class="boldTit"> 2. Operational Definitions</dt>
+<dd id="idm139970140737136">The initiation of this study was motivated by the need to define a suitable operational definition for the retrospective examination of AVN. The HIRA data provided us with access to information pertaining to diagnosis, testing, and drugs. The ICD-10 includes specific codes for the diagnosis of AVN. These codes are H81.2, H81.8, and H81.9. Patients with this code as their main diagnosis are eligible, and no exceptions are considered. A diagnostic assessment was contemplated in cases when two or three distinct diagnoses were observed over a span of one month. Patients with AVN may undergo many diagnostic tests, such as the caloric test, bedside head impulse test (HIT), and video HIT. Patients with AVN may be prescribed several medications, such as antihistamines, benzodiazepines, antiemetics, and steroids. In instances involving tests and medications, any instance of prescription history subsequent to the initial diagnosis date was deemed eligible for inclusion. We proceeded to identify suitable patients with AVN based on each unique combination of relevant information. The revised categorization scheme for AVN is presented as case 1 through case 5, as seen in <a href="#f1-rvs-22-3-68" name="figLink" class="figClassf1">Fig. 1</a>.</dd>
+<h4 class="subsection-title"> 1) Detail the criteria for each category</h4>
+<dd id="idm139970140733568">Case 1: Diagnosis code (H81.2, H81.8, or H81.9) recorded in clinic, occurring 2 or 3 times within 1 month (case 1-1, 2 times; case 1-2, 3 times).</dd>
+<dd id="idm139970140732960">Case 2: Diagnosis code along with medication (antihistamine, antiemetic, steroids, and benzodiazepine) recorded in clinic.</dd>
+<dd id="idm139970140732368">Case 3: Diagnosis code along with evidence of vertigo test, specifically caloric test.</dd>
+<dd id="idm139970140731824">Case 4: Combination of case 2 and case 3 meeting criteria of case 1.</dd>
+<dd id="idm139970140731296">Case 5: Either case 2 or case 3 meeting criteria of case 1.</dd>
+<h4 class="link-target" id='sec04'>RESULTS</h4>
+<dt class="boldTit"> 1. Prevalence Estimates for Each Acute Vestibular Neuritis Category (Cases 1 to 5)</dt>
+<dd id="idm139970140728320">
+<a href="#t1-rvs-22-3-68" name="tableLink" class="tableClasst1">Table 1</a> displays the prevalence rates per 100,000 individuals per year for each respective case. The analysis focused on determining the frequency of AVN by utilizing the newly established classifications of case 1 to case 5. The process of diagnosis is a universally applied criterion in all circumstances. This study aims to compare the diagnostic considerations of case 1 with those of other cases. In case 1, the incidence of AVN diagnosis consistently increased, irrespective of whether it occurred two or three times during 1 month. In case 2, the administration of medication was reported by over 90% of patients in all years. In case 3, the caloric test was utilized as a criterion, with a prescription being issued to less than 10% of patients throughout all years. Case 4 represents the convergence of case 2 and case 3, displaying a comparable pattern to case 3 as a result of inadequate calibration of the caloric test. In contrast, case 5, comprising the combination of case 2 and case 3, exhibits a comparable trend to case 2, mostly attributable to the administration of medication at a rate exceeding 90%. In the year 2016, the prevalence estimates for avascular necrosis (AVN) in case 1 and case 5 were determined to be 3.422 and 2.949 per 100,000 individuals, respectively.</dd>
+<dd id="idm139970140725648">We conducted an analysis on cases 1-1 and 1-2, with the objective of including patients who received a diagnosis on two occasions, as well as those who received a diagnosis three times within a single month. In contrast, case 1-2 has a higher rate of patient exclusion when compared to case 1-1. This statement is applicable to cases 2 through 5. While the impact of the caloric test may be modest, it does have a favorable outcome in terms of identifying patients with confirmed AVN. Moreover, despite the significant impact of medicine, there exist individuals who are not prescribed pharmaceutical interventions. Hence, the optimal conditions are deemed to be those that encompass the outcomes of both case 5 and case 1-1, thereby encompassing all conditions. As a result of the frequency test between case 1-1 and case 5, there was a statistically significant difference in the patient frequency in each year (<i>p</i>＜0.0001).</dd>
+<dt class="boldTit"> 2. Subgroup Analysis</dt>
+<dd id="idm139970140722832">We provide prevalence estimates for subgroups (case 1 and case 5) based on demographic factors (age, sex). We conducted a comparative analysis of the patient populations in case 1 and case 5, focusing on the distribution of individuals across different sex and age groups. There was a statistically significant difference observed between case 1 and case 5 in males. This assertion is true for female as well. The age groups range from individuals under 19 years old to those over 80 years old, with each group spanning a 10-year interval. A disparity in patient numbers was seen between the groups when comparing case 1 and case 5. In addition, there were statistically significant variations seen across the following age groups: under 19 years, 30–39 years, 40–49 years, and 50–59 years. Significant statistical differences were seen among the young age groups, with the exception of the 20–29 age group, as indicated in <a href="#t2-rvs-22-3-68" name="tableLink" class="tableClasst2">Table 2</a>.</dd>
+<dd id="idm139970140720352">
+<a href="#f2-rvs-22-3-68" name="figLink" class="figClassf2">Fig. 2</a> depicts a graphical representation of the data presented in <a href="#t2-rvs-22-3-68" name="tableLink" class="tableClasst2">Table 2</a>. The number of female patients exceeds that of male patients, with a more pronounced increase. However, the upward trend from 2009 to 2012 and maintained thereafter shows the same trend. Case 1 exhibits consistently greater magnitudes overall years compared to case 5, as depicted in <a href="#f2-rvs-22-3-68" name="figLink" class="figClassf2">Fig. 2A</a>. With the exception of the over-80-year age group, all other older age groups (namely, those over 50 years old) reported a consistent upward trend in their respective numbers. In contrast, it has been verified that a particular age group of relatively young individuals exhibited a consistent numerical value (<a href="#f2-rvs-22-3-68" name="figLink" class="figClassf2">Fig. 2B</a>). When comparing case 1 and case 5, it is observed that the disparity between the two groups exhibits a consistent pattern throughout all years, sex, and age.</dd>
+<dd id="idm139970140714928">We present prevalence estimates for each medication. Our investigation encompasses four medications: namely histamine, steroid, antiemetic, and benzodiazepine. In case 2, it was found that over 90% of patients diagnosed with AVN were administered one of the four medications (<a href="#t3-rvs-22-3-68" name="tableLink" class="tableClasst3">Table 3</a>).</dd>
+<dd id="idm139970140713104">The calculation of AVN patients was performed using the operational definition outlined in case 1-1. A limited number of individuals were prescribed antiemetics. Approximately 70% of patients were provided histamine and benzodiazepine. The prescription rate for steroids is approximately 50%.</dd>
+<dd id="idm139970140712352">Case 2 was substantiated by the categorization of four medications across all classifications, resulting in a prescription rate of 90%. Histamine is consistently prescribed at a rate over 80% throughout all years, indicating a stable pattern of usage. The utilization of benzodiazepine prescriptions has exhibited a decline from an initial rate of 70% to a subsequent rate of 65%, thereby substantiating a reduction in overall usage. Specifically, in the context of steroid usage, it is noteworthy that half of the participants were administered steroids while the remaining participants were not, thereby yielding an intriguing outcome.</dd>
+<h4 class="link-target" id='sec05'>DISCUSSION</h4>
+<dd id="idm139970140710128">In the realm of statistics and big data analysis, an operational definition is pivotal for maintaining consistency, reliability, and accuracy in identifying and categorizing variables or conditions. The prevalence estimates obtained from the analysis of AVN in case 1 and case 5 are of particular interest due to their similarity to the reference prevalence of 3.5 per 100,000 people reported in reliable analyses from other countries [<a href="#b3-rvs-22-3-68" name="bibrLink" class="bibrClassb3">3</a>]. This resemblance suggests that the operational definitions employed in this study effectively captured cases of AVN, leading to prevalence estimates that align with existing data.</dd>
+<dd id="idm139970140707984">The establishment of a well-defined operational definition is of paramount significance when analyzing the prevalence of AVN within the HIRA dataset. In this study, AVN is operationally defined as individuals aged 18 to 65 years with at least one medical claim or diagnosis code for AVN (ICD-10 codes H81.2, H81.8, H81.9) recorded in outpatient clinics or hospitals during the calendar year 2016. To ensure diagnostic consistency, a temporal criterion mandates the presence of a minimum of two claims or diagnoses related to AVN within a 30-day period [<a href="#b5-rvs-22-3-68" name="bibrLink" class="bibrClassb5">5</a>]. Additionally, cases with concurrent diagnoses of Menière’s disease or BPPV are excluded to ensure specificity to AVN. This carefully constructed operational definition serves as the cornerstone of our study, guiding the accurate identification and categorization of AVN cases within the HIRA data [<a href="#b6-rvs-22-3-68" name="bibrLink" class="bibrClassb6">6</a>]. By providing a standardized framework for case identification, the operational definition reduces the risk of misclassification, enhances data integrity, and enables cross-study comparisons. Furthermore, it ensures that the identified cases closely align with the clinical characteristics of AVN, bolstering the clinical relevance of our findings for healthcare practitioners and policymakers.</dd>
+<dd id="idm139970140704112">The fact that both case 1 and case 5 prevalence estimates closely mirror the reference prevalence is encouraging for several reasons. Firstly, it speaks to the consistency and validity of the operational definitions used in this study. By requiring multiple diagnoses within a short timeframe (case 1) or allowing either a diagnosis or a positive vertigo test (case 5), the definitions ensure that identified cases are consistent with the condition’s clinical profile. Secondly, the agreement between the study’s prevalence estimates and the reference [<a href="#b3-rvs-22-3-68" name="bibrLink" class="bibrClassb3">3</a>] prevalence from other countries emphasizes the robustness of the data used in the analysis. Despite potential variations in healthcare practices, diagnostic criteria, and data recording, the similarity in prevalence estimates indicates that the big data source used in this study captures a representative sample of AVN cases.</dd>
+<dd id="idm139970140701680">Conversely, our data source has several problems. In our results, for example, there were more female AVN patients each year. These results held across all age groups (<a href="#SD1-rvs-22-3-68" name="supplementary-materialLink" class="supplementary-materialClassSD1">Supplementary Table 1</a>). Past studies have shown no sex differences in AVN [<a href="#b8-rvs-22-3-68" name="bibrLink" class="bibrClassb8">8</a>]. We suspect a diagnostic error, such as some other diseases such as vestibular migraine being diagnosed as AVN. Alternatively, it may reflect the characteristics of South Korea, where access to medical care differs depending on sex. Medical use in Korea is increasing every year, especially due to rapid aging. The increasing number of patients with AVN is thought to be influenced by these reasons. This is a limitation of HIRA data, which uses information from each physician’s already diagnosed diagnosis. If the health insurance data had additional information such as the patient’s symptoms and duration, issues such as diagnostic errors could be ruled out. However, there is no such information in health insurance data, which is retrospective data. These errors suggest that the AVN patients in our study may have been overestimated or underestimated.</dd>
+<dd id="idm139970140697984">Considering this, with a meticulously crafted operational definition, researchers can establish a standardized set of criteria for identifying AVN cases within big data [<a href="#b9-rvs-22-3-68" name="bibrLink" class="bibrClassb9">9</a>]. For instance, the operational definition could specify the required clinical symptoms, diagnostic tests, and duration of symptoms needed for a case to be classified as AVN. This clarity ensures that all cases meeting the predefined criteria are consistently identified, regardless of the healthcare facility or data source. As a result, the prevalence estimation becomes more robust, and the findings become more trustworthy and generalizable.</dd>
+<dd id="idm139970140695824">The operational definition in statistics, especially in the context of big data, serves as a precise and standardized criterion for identifying and categorizing specific phenomena, variables, or conditions [<a href="#b10-rvs-22-3-68" name="bibrLink" class="bibrClassb10">10</a>]. It is of paramount importance because it ensures consistency, replicability, and accuracy in data analysis, allowing researchers to draw meaningful and reliable conclusions [<a href="#b11-rvs-22-3-68" name="bibrLink" class="bibrClassb11">11</a>]. An operational definition provides a clear framework for data collection, ensuring that the same criteria are applied uniformly across various sources, settings, and time periods [<a href="#b12-rvs-22-3-68" name="bibrLink" class="bibrClassb12">12</a>,<a href="#b13-rvs-22-3-68" name="bibrLink" class="bibrClassb13">13</a>].</dd>
+<dd id="idm139970140690480">The findings of this study provide valuable insights into the prevalence of AVN using big data analysis. The close agreement between prevalence estimates in case 1 and case 5 with the reference prevalence reinforces the significance of welldefined operational definitions and emphasizes the reliability of the analysis. These results contribute to the broader understanding of AVN’s prevalence and underscore the potential of big data in healthcare research.</dd>
+<dl class="txt">
+<h4 class="link-target" id='sec06'>ARTICLE INFORMATION</h4>
+<dd>
+<a id="idm139970140688592"><!-- named anchor --></a><p id="idm139970140688128"><sup></sup><b>CONFLICT OF INTEREST</b></p>
+<p id="idm139970140687648">Ji-Yun Park is the Editor-in-Chief and Young Jun Seo is the Associate Editor of <i>Research in Vestibular Science</i>. They were not involved in the review process of this article. All authors have no other conflicts of interest to declare.</p>
+</dd>
+<dd>
+<a id="idm139970140686496"><!-- named anchor --></a><p id="idm139970140686032"><sup></sup><b>FUNDING/SUPPORT</b></p>
+<p id="idm139970140685552">This work was supported by the Ulsan University Hospital Research Grant (UUH-2023-08).</p>
+</dd>
+<dd>
+<a id="idm139970140685008"><!-- named anchor --></a><p id="idm139970140684528"><sup></sup><b>AUTHOR CONTRIBUTIONS</b></p>
+<p id="idm139970140684048">Conceptualization, Funding acquisition: YJS, JYP; Data curation, Formal analysis, Investigation, Project administration, Resources, Software, Supervision, Validation, Visualization: CYY, SGH; Methodology, Writing–Original Draft: CYY, YJS; Writing–Review &amp; Editing: all authors.</p>
+<p id="idm139970140683296">All authors read and approved the final manuscript.</p>
+</dd>
+</dl>
+<h4 class="link-target" id='sec07'>SUPPLEMENTARY MATERIALS</h4>
+<dd id="idm139970140681520">Supplementary Table 1 can be found via <a target="_blank" href="https://doi.org/10.21790/rvs.2023.22.3.68" id="idm139970140681184">https://doi.org/10.21790/rvs.2023.22.3.68</a>/</dd>
+<div class="panel">
+<a id="SD1-rvs-22-3-68"><!-- named anchor --></a><div>
+<h4 class="subsection-title"> Supplementary Table 1.</h4>
+<dd id="idm139970140678464">Distribution of acute vestibular neuritis by age and sex</dd>
+</div>
+<a id="idm139970140677936" href="/upload/media/rvs-22-3-68-Supplementary-Table-1.pdf">rvs-22-3-68-Supplementary-Table-1.pdf</a>
+</div>
+<div class="fig panel">
+<b>Fig. 1.</b><a id="f1-rvs-22-3-68"><!-- named anchor --></a><div><dd class="first" id="idm139970140539680">Operational definition of acute vestibular neuritis in each case.</dd></div>
+<img alt="rvs-22-3-68f1.jpg" width="100%" style="cursor:pointer" src="/upload//thumbnails/rvs-22-3-68f1.jpg">
+</div>
+<div class="fig panel">
+<b>Fig. 2.</b><a id="f2-rvs-22-3-68"><!-- named anchor --></a><div><dd class="first" id="idm139970140536960">Number of AVN patients according to demographic factors. (A) Number of AVN patients by sex for each case. (B) Number of AVN patients by age for each case. AVN, acute vestibular neuritis.</dd></div>
+<img alt="rvs-22-3-68f2.jpg" width="100%" style="cursor:pointer" src="/upload//thumbnails/rvs-22-3-68f2.jpg">
+</div>
+<div class="table-wrap panel">
+<b>Table 1.</b><a id="t1-rvs-22-3-68"><!-- named anchor --></a><div><dd class="first" id="idm139970140533952">Distribution of patients/100,000 with acute vestibular neuritis by each case</dd></div>
+<table rules="groups" frame="hsides">
+<a id="idm139970140533408"><!-- named anchor --></a><thead>
+<a id="idm139970140532480"><!-- named anchor --></a><tr>
+<a id="idm139970140532320"><!-- named anchor --></a><th align="center" valign="middle" rowspan="2" colspan="3">
+<a id="idm139970140532000"><!-- named anchor --></a>Case</th>
+<th align="center" valign="middle" colspan="8">
+<a id="idm139970140530304"><!-- named anchor --></a>Year<hr class="hr">
+</th>
+</tr>
+<tr>
+<a id="idm139970140528752"><!-- named anchor --></a><th align="center" valign="middle">
+<a id="idm139970140528432"><!-- named anchor --></a>2009</th>
+<th align="center" valign="middle">
+<a id="idm139970140527344"><!-- named anchor --></a>2010</th>
+<th align="center" valign="middle">
+<a id="idm139970140526256"><!-- named anchor --></a>2011</th>
+<th align="center" valign="middle">
+<a id="idm139970140525168"><!-- named anchor --></a>2012</th>
+<th align="center" valign="middle">
+<a id="idm139970140524080"><!-- named anchor --></a>2013</th>
+<th align="center" valign="middle">
+<a id="idm139970140522992"><!-- named anchor --></a>2014</th>
+<th align="center" valign="middle">
+<a id="idm139970140521904"><!-- named anchor --></a>2015</th>
+<th align="center" valign="middle">
+<a id="idm139970140520816"><!-- named anchor --></a>2016</th>
+</tr>
+</thead>
+<tbody>
+<a id="idm139970140519568"><!-- named anchor --></a><tr>
+<a id="idm139970140519248"><!-- named anchor --></a><td valign="top" align="left" colspan="3">
+<a id="idm139970140518928"><!-- named anchor --></a>Case 1-1</td>
+<td valign="top" align="center"><a id="idm139970140517536"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140516608"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140515680"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140514752"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140513824"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140512896"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140511968"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140511040"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140509952"><!-- named anchor --></a><td valign="top" align="left"><a id="idm139970140509632"><!-- named anchor --></a></td>
+<td valign="top" align="left">
+<a id="idm139970140508704"><!-- named anchor --></a>Case 1</td>
+<td valign="top" align="left">
+<a id="idm139970140507616"><!-- named anchor --></a>Diagnosis</td>
+<td valign="top" align="center">
+<a id="idm139970140506528"><!-- named anchor --></a>2.277</td>
+<td valign="top" align="center">
+<a id="idm139970140505440"><!-- named anchor --></a>2.609</td>
+<td valign="top" align="center">
+<a id="idm139970140504352"><!-- named anchor --></a>2.847</td>
+<td valign="top" align="center">
+<a id="idm139970140503264"><!-- named anchor --></a>3.32</td>
+<td valign="top" align="center">
+<a id="idm139970140502176"><!-- named anchor --></a>3.392</td>
+<td valign="top" align="center">
+<a id="idm139970140501088"><!-- named anchor --></a>3.373</td>
+<td valign="top" align="center">
+<a id="idm139970140500000"><!-- named anchor --></a>3.452</td>
+<td valign="top" align="center">
+<a id="idm139970140498912"><!-- named anchor --></a>3.422</td>
+</tr>
+<tr>
+<a id="idm139970140497664"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140497344"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140496112"><!-- named anchor --></a>Case 2</td>
+<td valign="top" align="left">
+<a id="idm139970140494720"><!-- named anchor --></a>Medicine</td>
+<td valign="top" align="center">
+<a id="idm139970140493632"><!-- named anchor --></a>2.180</td>
+<td valign="top" align="center">
+<a id="idm139970140492544"><!-- named anchor --></a>2.492</td>
+<td valign="top" align="center">
+<a id="idm139970140491456"><!-- named anchor --></a>2.699</td>
+<td valign="top" align="center">
+<a id="idm139970140490368"><!-- named anchor --></a>3.153</td>
+<td valign="top" align="center">
+<a id="idm139970140489280"><!-- named anchor --></a>3.080</td>
+<td valign="top" align="center">
+<a id="idm139970140488192"><!-- named anchor --></a>3.192</td>
+<td valign="top" align="center">
+<a id="idm139970140487104"><!-- named anchor --></a>3.274</td>
+<td valign="top" align="center">
+<a id="idm139970140486016"><!-- named anchor --></a>3.251</td>
+</tr>
+<tr>
+<a id="idm139970140484768"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140484448"><!-- named anchor --></a>%</td>
+<td valign="top" align="center">
+<a id="idm139970140483360"><!-- named anchor --></a>95.74</td>
+<td valign="top" align="center">
+<a id="idm139970140482272"><!-- named anchor --></a>95.52</td>
+<td valign="top" align="center">
+<a id="idm139970140481184"><!-- named anchor --></a>94.80</td>
+<td valign="top" align="center">
+<a id="idm139970140480096"><!-- named anchor --></a>94.97</td>
+<td valign="top" align="center">
+<a id="idm139970140479008"><!-- named anchor --></a>90.79</td>
+<td valign="top" align="center">
+<a id="idm139970140477920"><!-- named anchor --></a>94.63</td>
+<td valign="top" align="center">
+<a id="idm139970140476832"><!-- named anchor --></a>94.84</td>
+<td valign="top" align="center">
+<a id="idm139970140475744"><!-- named anchor --></a>95.00</td>
+</tr>
+<tr>
+<a id="idm139970140474496"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140474176"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140472944"><!-- named anchor --></a>Case 3</td>
+<td valign="top" align="left">
+<a id="idm139970140471552"><!-- named anchor --></a>Caloric test</td>
+<td valign="top" align="center">
+<a id="idm139970140470464"><!-- named anchor --></a>0.224</td>
+<td valign="top" align="center">
+<a id="idm139970140469376"><!-- named anchor --></a>0.216</td>
+<td valign="top" align="center">
+<a id="idm139970140468288"><!-- named anchor --></a>0.190</td>
+<td valign="top" align="center">
+<a id="idm139970140467200"><!-- named anchor --></a>0.263</td>
+<td valign="top" align="center">
+<a id="idm139970140466112"><!-- named anchor --></a>0.255</td>
+<td valign="top" align="center">
+<a id="idm139970140465024"><!-- named anchor --></a>0.298</td>
+<td valign="top" align="center">
+<a id="idm139970140463936"><!-- named anchor --></a>0.267</td>
+<td valign="top" align="center">
+<a id="idm139970140462848"><!-- named anchor --></a>0.295</td>
+</tr>
+<tr>
+<a id="idm139970140461600"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140461280"><!-- named anchor --></a>%</td>
+<td valign="top" align="center">
+<a id="idm139970140460192"><!-- named anchor --></a>9.84</td>
+<td valign="top" align="center">
+<a id="idm139970140459104"><!-- named anchor --></a>8.28</td>
+<td valign="top" align="center">
+<a id="idm139970140458016"><!-- named anchor --></a>6.67</td>
+<td valign="top" align="center">
+<a id="idm139970140456928"><!-- named anchor --></a>7.92</td>
+<td valign="top" align="center">
+<a id="idm139970140455840"><!-- named anchor --></a>7.50</td>
+<td valign="top" align="center">
+<a id="idm139970140454752"><!-- named anchor --></a>8.83</td>
+<td valign="top" align="center">
+<a id="idm139970140453664"><!-- named anchor --></a>7.73</td>
+<td valign="top" align="center">
+<a id="idm139970140452576"><!-- named anchor --></a>8.62</td>
+</tr>
+<tr>
+<a id="idm139970140451328"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140451008"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140449776"><!-- named anchor --></a>Case 4</td>
+<td valign="top" align="left">
+<a id="idm139970140448384"><!-- named anchor --></a>Medicine and caloric test</td>
+<td valign="top" align="center">
+<a id="idm139970140447280"><!-- named anchor --></a>0.214</td>
+<td valign="top" align="center">
+<a id="idm139970140446192"><!-- named anchor --></a>0.210</td>
+<td valign="top" align="center">
+<a id="idm139970140445104"><!-- named anchor --></a>0.182</td>
+<td valign="top" align="center">
+<a id="idm139970140444016"><!-- named anchor --></a>0.251</td>
+<td valign="top" align="center">
+<a id="idm139970140442928"><!-- named anchor --></a>0.241</td>
+<td valign="top" align="center">
+<a id="idm139970140441840"><!-- named anchor --></a>0.282</td>
+<td valign="top" align="center">
+<a id="idm139970140440752"><!-- named anchor --></a>0.248</td>
+<td valign="top" align="center">
+<a id="idm139970140439664"><!-- named anchor --></a>0.282</td>
+</tr>
+<tr>
+<a id="idm139970140438416"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140438096"><!-- named anchor --></a>%</td>
+<td valign="top" align="center">
+<a id="idm139970140437008"><!-- named anchor --></a>9.40</td>
+<td valign="top" align="center">
+<a id="idm139970140435920"><!-- named anchor --></a>8.05</td>
+<td valign="top" align="center">
+<a id="idm139970140434832"><!-- named anchor --></a>6.39</td>
+<td valign="top" align="center">
+<a id="idm139970140433744"><!-- named anchor --></a>7.56</td>
+<td valign="top" align="center">
+<a id="idm139970140432656"><!-- named anchor --></a>7.10</td>
+<td valign="top" align="center">
+<a id="idm139970140431568"><!-- named anchor --></a>8.36</td>
+<td valign="top" align="center">
+<a id="idm139970140430480"><!-- named anchor --></a>7.18</td>
+<td valign="top" align="center">
+<a id="idm139970140429392"><!-- named anchor --></a>8.24</td>
+</tr>
+<tr>
+<a id="idm139970140428144"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140427824"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140426592"><!-- named anchor --></a>Case 5</td>
+<td valign="top" align="left">
+<a id="idm139970140425200"><!-- named anchor --></a>Medicine or caloric test</td>
+<td valign="top" align="center">
+<a id="idm139970140424096"><!-- named anchor --></a>2.180</td>
+<td valign="top" align="center">
+<a id="idm139970140423008"><!-- named anchor --></a>2.492</td>
+<td valign="top" align="center">
+<a id="idm139970140421920"><!-- named anchor --></a>2.699</td>
+<td valign="top" align="center">
+<a id="idm139970140420832"><!-- named anchor --></a>3.153</td>
+<td valign="top" align="center">
+<a id="idm139970140419744"><!-- named anchor --></a>3.080</td>
+<td valign="top" align="center">
+<a id="idm139970140418656"><!-- named anchor --></a>3.192</td>
+<td valign="top" align="center">
+<a id="idm139970140417568"><!-- named anchor --></a>3.274</td>
+<td valign="top" align="center">
+<a id="idm139970140416480"><!-- named anchor --></a>3.251</td>
+</tr>
+<tr>
+<a id="idm139970140415232"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140414912"><!-- named anchor --></a>%</td>
+<td valign="top" align="center">
+<a id="idm139970140413824"><!-- named anchor --></a>95.74</td>
+<td valign="top" align="center">
+<a id="idm139970140412736"><!-- named anchor --></a>95.52</td>
+<td valign="top" align="center">
+<a id="idm139970140411648"><!-- named anchor --></a>94.80</td>
+<td valign="top" align="center">
+<a id="idm139970140410560"><!-- named anchor --></a>94.97</td>
+<td valign="top" align="center">
+<a id="idm139970140409472"><!-- named anchor --></a>90.79</td>
+<td valign="top" align="center">
+<a id="idm139970140408384"><!-- named anchor --></a>94.63</td>
+<td valign="top" align="center">
+<a id="idm139970140407296"><!-- named anchor --></a>94.84</td>
+<td valign="top" align="center">
+<a id="idm139970140406208"><!-- named anchor --></a>95.00</td>
+</tr>
+<tr>
+<a id="idm139970140404960"><!-- named anchor --></a><td valign="top" align="left" colspan="3">
+<a id="idm139970140404640"><!-- named anchor --></a>Case 1-2</td>
+<td valign="top" align="center"><a id="idm139970140403248"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140402320"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140401392"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140400464"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140399536"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140398608"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140397680"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140396752"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140395664"><!-- named anchor --></a><td valign="top" align="left"><a id="idm139970140395344"><!-- named anchor --></a></td>
+<td valign="top" align="left">
+<a id="idm139970140394416"><!-- named anchor --></a>Case 1</td>
+<td valign="top" align="left">
+<a id="idm139970140393328"><!-- named anchor --></a>Diagnosis</td>
+<td valign="top" align="center">
+<a id="idm139970140392240"><!-- named anchor --></a>0.915</td>
+<td valign="top" align="center">
+<a id="idm139970140391152"><!-- named anchor --></a>0.978</td>
+<td valign="top" align="center">
+<a id="idm139970140390064"><!-- named anchor --></a>1.113</td>
+<td valign="top" align="center">
+<a id="idm139970140388976"><!-- named anchor --></a>1.315</td>
+<td valign="top" align="center">
+<a id="idm139970140387888"><!-- named anchor --></a>1.303</td>
+<td valign="top" align="center">
+<a id="idm139970140386800"><!-- named anchor --></a>1.256</td>
+<td valign="top" align="center">
+<a id="idm139970140385712"><!-- named anchor --></a>1.350</td>
+<td valign="top" align="center">
+<a id="idm139970140384624"><!-- named anchor --></a>1.261</td>
+</tr>
+<tr>
+<a id="idm139970140383376"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140383056"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140381824"><!-- named anchor --></a>Case 2</td>
+<td valign="top" align="left">
+<a id="idm139970140380432"><!-- named anchor --></a>Medicine</td>
+<td valign="top" align="center">
+<a id="idm139970140379344"><!-- named anchor --></a>0.892</td>
+<td valign="top" align="center">
+<a id="idm139970140378256"><!-- named anchor --></a>0.929</td>
+<td valign="top" align="center">
+<a id="idm139970140377168"><!-- named anchor --></a>1.066</td>
+<td valign="top" align="center">
+<a id="idm139970140376080"><!-- named anchor --></a>1.251</td>
+<td valign="top" align="center">
+<a id="idm139970140374992"><!-- named anchor --></a>1.202</td>
+<td valign="top" align="center">
+<a id="idm139970140373904"><!-- named anchor --></a>1.200</td>
+<td valign="top" align="center">
+<a id="idm139970140372816"><!-- named anchor --></a>1.293</td>
+<td valign="top" align="center">
+<a id="idm139970140371728"><!-- named anchor --></a>1.199</td>
+</tr>
+<tr>
+<a id="idm139970140370480"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140370160"><!-- named anchor --></a>%</td>
+<td valign="top" align="center">
+<a id="idm139970140369072"><!-- named anchor --></a>97.49</td>
+<td valign="top" align="center">
+<a id="idm139970140367984"><!-- named anchor --></a>94.99</td>
+<td valign="top" align="center">
+<a id="idm139970140366896"><!-- named anchor --></a>95.78</td>
+<td valign="top" align="center">
+<a id="idm139970140365808"><!-- named anchor --></a>95.13</td>
+<td valign="top" align="center">
+<a id="idm139970140364720"><!-- named anchor --></a>92.29</td>
+<td valign="top" align="center">
+<a id="idm139970140363632"><!-- named anchor --></a>95.54</td>
+<td valign="top" align="center">
+<a id="idm139970140362544"><!-- named anchor --></a>95.78</td>
+<td valign="top" align="center">
+<a id="idm139970140361456"><!-- named anchor --></a>95.08</td>
+</tr>
+<tr>
+<a id="idm139970140360208"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140359888"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140358656"><!-- named anchor --></a>Case 3</td>
+<td valign="top" align="left">
+<a id="idm139970140357264"><!-- named anchor --></a>Caloric test</td>
+<td valign="top" align="center">
+<a id="idm139970140356176"><!-- named anchor --></a>0.109</td>
+<td valign="top" align="center">
+<a id="idm139970140355088"><!-- named anchor --></a>0.096</td>
+<td valign="top" align="center">
+<a id="idm139970140354000"><!-- named anchor --></a>0.080</td>
+<td valign="top" align="center">
+<a id="idm139970140352912"><!-- named anchor --></a>0.123</td>
+<td valign="top" align="center">
+<a id="idm139970140351824"><!-- named anchor --></a>0.119</td>
+<td valign="top" align="center">
+<a id="idm139970140350736"><!-- named anchor --></a>0.136</td>
+<td valign="top" align="center">
+<a id="idm139970140349648"><!-- named anchor --></a>0.136</td>
+<td valign="top" align="center">
+<a id="idm139970140348560"><!-- named anchor --></a>0.150</td>
+</tr>
+<tr>
+<a id="idm139970140347312"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140346992"><!-- named anchor --></a>%</td>
+<td valign="top" align="center">
+<a id="idm139970140345904"><!-- named anchor --></a>11.91</td>
+<td valign="top" align="center">
+<a id="idm139970140344816"><!-- named anchor --></a>9.82</td>
+<td valign="top" align="center">
+<a id="idm139970140343728"><!-- named anchor --></a>7.19</td>
+<td valign="top" align="center">
+<a id="idm139970140342640"><!-- named anchor --></a>9.35</td>
+<td valign="top" align="center">
+<a id="idm139970140341552"><!-- named anchor --></a>9.11</td>
+<td valign="top" align="center">
+<a id="idm139970140340464"><!-- named anchor --></a>10.83</td>
+<td valign="top" align="center">
+<a id="idm139970140339376"><!-- named anchor --></a>10.07</td>
+<td valign="top" align="center">
+<a id="idm139970140338288"><!-- named anchor --></a>11.90</td>
+</tr>
+<tr>
+<a id="idm139970140337040"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140336720"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140335488"><!-- named anchor --></a>Case 4</td>
+<td valign="top" align="left">
+<a id="idm139970140334096"><!-- named anchor --></a>Medicine and caloric test</td>
+<td valign="top" align="center">
+<a id="idm139970140332992"><!-- named anchor --></a>0.106</td>
+<td valign="top" align="center">
+<a id="idm139970140331904"><!-- named anchor --></a>0.093</td>
+<td valign="top" align="center">
+<a id="idm139970140330816"><!-- named anchor --></a>0.078</td>
+<td valign="top" align="center">
+<a id="idm139970140329728"><!-- named anchor --></a>0.118</td>
+<td valign="top" align="center">
+<a id="idm139970140328640"><!-- named anchor --></a>0.115</td>
+<td valign="top" align="center">
+<a id="idm139970140327552"><!-- named anchor --></a>0.133</td>
+<td valign="top" align="center">
+<a id="idm139970140326464"><!-- named anchor --></a>0.129</td>
+<td valign="top" align="center">
+<a id="idm139970140325376"><!-- named anchor --></a>0.142</td>
+</tr>
+<tr>
+<a id="idm139970140324128"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140323808"><!-- named anchor --></a>%</td>
+<td valign="top" align="center">
+<a id="idm139970140322720"><!-- named anchor --></a>11.58</td>
+<td valign="top" align="center">
+<a id="idm139970140321632"><!-- named anchor --></a>9.51</td>
+<td valign="top" align="center">
+<a id="idm139970140320544"><!-- named anchor --></a>7.01</td>
+<td valign="top" align="center">
+<a id="idm139970140319456"><!-- named anchor --></a>8.97</td>
+<td valign="top" align="center">
+<a id="idm139970140318368"><!-- named anchor --></a>8.79</td>
+<td valign="top" align="center">
+<a id="idm139970140317280"><!-- named anchor --></a>10.59</td>
+<td valign="top" align="center">
+<a id="idm139970140316192"><!-- named anchor --></a>9.56</td>
+<td valign="top" align="center">
+<a id="idm139970140315104"><!-- named anchor --></a>11.26</td>
+</tr>
+<tr>
+<a id="idm139970140313856"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140313536"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140312304"><!-- named anchor --></a>Case 5</td>
+<td valign="top" align="left">
+<a id="idm139970140310912"><!-- named anchor --></a>Medicine or caloric test</td>
+<td valign="top" align="center">
+<a id="idm139970140309808"><!-- named anchor --></a>0.892</td>
+<td valign="top" align="center">
+<a id="idm139970140308720"><!-- named anchor --></a>0.929</td>
+<td valign="top" align="center">
+<a id="idm139970140307632"><!-- named anchor --></a>1.066</td>
+<td valign="top" align="center">
+<a id="idm139970140306544"><!-- named anchor --></a>1.251</td>
+<td valign="top" align="center">
+<a id="idm139970140305456"><!-- named anchor --></a>1.202</td>
+<td valign="top" align="center">
+<a id="idm139970140304368"><!-- named anchor --></a>1.200</td>
+<td valign="top" align="center">
+<a id="idm139970140303280"><!-- named anchor --></a>1.293</td>
+<td valign="top" align="center">
+<a id="idm139970140302192"><!-- named anchor --></a>1.199</td>
+</tr>
+<tr>
+<a id="idm139970140300944"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140300624"><!-- named anchor --></a>%</td>
+<td valign="top" align="center">
+<a id="idm139970140299536"><!-- named anchor --></a>97.49</td>
+<td valign="top" align="center">
+<a id="idm139970140298448"><!-- named anchor --></a>94.99</td>
+<td valign="top" align="center">
+<a id="idm139970140297360"><!-- named anchor --></a>95.78</td>
+<td valign="top" align="center">
+<a id="idm139970140296272"><!-- named anchor --></a>95.13</td>
+<td valign="top" align="center">
+<a id="idm139970140295184"><!-- named anchor --></a>92.29</td>
+<td valign="top" align="center">
+<a id="idm139970140294096"><!-- named anchor --></a>95.54</td>
+<td valign="top" align="center">
+<a id="idm139970140293008"><!-- named anchor --></a>95.78</td>
+<td valign="top" align="center">
+<a id="idm139970140291920"><!-- named anchor --></a>95.08</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap panel">
+<b>Table 2.</b><a id="t2-rvs-22-3-68"><!-- named anchor --></a><div><dd class="first" id="idm139970140288784">Demographic information on acute vestibular neuritis patients by case from 2009 to 2016 in Korea</dd></div>
+<table rules="groups" frame="hsides">
+<a id="idm139970140288224"><!-- named anchor --></a><thead>
+<a id="idm139970140287296"><!-- named anchor --></a><tr>
+<a id="idm139970140287136"><!-- named anchor --></a><th align="center" valign="middle" rowspan="2" colspan="3">
+<a id="idm139970140286816"><!-- named anchor --></a>Case</th>
+<th align="center" valign="middle" colspan="10">
+<a id="idm139970140285120"><!-- named anchor --></a>Year<hr class="hr">
+</th>
+</tr>
+<tr>
+<a id="idm139970140283568"><!-- named anchor --></a><th align="center" valign="middle">
+<a id="idm139970140283248"><!-- named anchor --></a>2009</th>
+<th align="center" valign="middle">
+<a id="idm139970140282160"><!-- named anchor --></a>2010</th>
+<th align="center" valign="middle">
+<a id="idm139970140281072"><!-- named anchor --></a>2011</th>
+<th align="center" valign="middle">
+<a id="idm139970140279984"><!-- named anchor --></a>2012</th>
+<th align="center" valign="middle">
+<a id="idm139970140278896"><!-- named anchor --></a>2013</th>
+<th align="center" valign="middle">
+<a id="idm139970140277808"><!-- named anchor --></a>2014</th>
+<th align="center" valign="middle">
+<a id="idm139970140276720"><!-- named anchor --></a>2015</th>
+<th align="center" valign="middle">
+<a id="idm139970140275632"><!-- named anchor --></a>2016</th>
+<th align="center" valign="middle">
+<a id="idm139970140274544"><!-- named anchor --></a>Total</th>
+<th align="center" valign="middle">
+<a id="idm139970140273456"><!-- named anchor --></a>p-value</th>
+</tr>
+</thead>
+<tbody>
+<a id="idm139970140272208"><!-- named anchor --></a><tr>
+<a id="idm139970140271888"><!-- named anchor --></a><td valign="top" align="left" colspan="3">
+<a id="idm139970140271568"><!-- named anchor --></a>Sex</td>
+<td valign="top" align="center"><a id="idm139970140270176"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140269248"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140268320"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140267392"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140266464"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140265536"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140264608"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140263680"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140262752"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140261824"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140260736"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140260416"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140259184"><!-- named anchor --></a>Male</td>
+<td valign="top" align="center">
+<a id="idm139970140257792"><!-- named anchor --></a>1</td>
+<td valign="top" align="center">
+<a id="idm139970140256704"><!-- named anchor --></a>665 (2.69)</td>
+<td valign="top" align="center">
+<a id="idm139970140255616"><!-- named anchor --></a>759 (3.07)</td>
+<td valign="top" align="center">
+<a id="idm139970140254528"><!-- named anchor --></a>868 (3.52)</td>
+<td valign="top" align="center">
+<a id="idm139970140253440"><!-- named anchor --></a>1,007 (4.08)</td>
+<td valign="top" align="center">
+<a id="idm139970140252352"><!-- named anchor --></a>1,042 (4.22)</td>
+<td valign="top" align="center">
+<a id="idm139970140251264"><!-- named anchor --></a>1,025 (4.15)</td>
+<td valign="top" align="center">
+<a id="idm139970140250176"><!-- named anchor --></a>1,054 (4.27)</td>
+<td valign="top" align="center">
+<a id="idm139970140249088"><!-- named anchor --></a>1,077 (4.36)</td>
+<td valign="top" align="center">
+<a id="idm139970140248000"><!-- named anchor --></a>7,497 (30.36)</td>
+<td valign="top" align="center">
+<a id="idm139970140246912"><!-- named anchor --></a>＜0.001</td>
+</tr>
+<tr>
+<a id="idm139970140245664"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970140245344"><!-- named anchor --></a>5</td>
+<td valign="top" align="center">
+<a id="idm139970140244256"><!-- named anchor --></a>632 (2.79)</td>
+<td valign="top" align="center">
+<a id="idm139970140243168"><!-- named anchor --></a>719 (3.17)</td>
+<td valign="top" align="center">
+<a id="idm139970140242080"><!-- named anchor --></a>813 (3.58)</td>
+<td valign="top" align="center">
+<a id="idm139970140240992"><!-- named anchor --></a>956 (4.21)</td>
+<td valign="top" align="center">
+<a id="idm139970140239904"><!-- named anchor --></a>929 (4.09)</td>
+<td valign="top" align="center">
+<a id="idm139970140238816"><!-- named anchor --></a>959 (4.23)</td>
+<td valign="top" align="center">
+<a id="idm139970140237728"><!-- named anchor --></a>986 (4.35)</td>
+<td valign="top" align="center">
+<a id="idm139970140236640"><!-- named anchor --></a>1,014 (4.47)</td>
+<td valign="top" align="center">
+<a id="idm139970140235552"><!-- named anchor --></a>6,840 (30.16)</td>
+<td valign="top" align="center"><a id="idm139970140234464"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140233376"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140233056"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140231824"><!-- named anchor --></a>Female</td>
+<td valign="top" align="center">
+<a id="idm139970140230432"><!-- named anchor --></a>1</td>
+<td valign="top" align="center">
+<a id="idm139970140229344"><!-- named anchor --></a>1,612 (6.53)</td>
+<td valign="top" align="center">
+<a id="idm139970140228256"><!-- named anchor --></a>1,850 (7.49)</td>
+<td valign="top" align="center">
+<a id="idm139970140227168"><!-- named anchor --></a>1,979 (8.01)</td>
+<td valign="top" align="center">
+<a id="idm139970140226080"><!-- named anchor --></a>2,313 (9.37)</td>
+<td valign="top" align="center">
+<a id="idm139970140224992"><!-- named anchor --></a>2,350 (9.52)</td>
+<td valign="top" align="center">
+<a id="idm139970140223904"><!-- named anchor --></a>2,348 (9.51)</td>
+<td valign="top" align="center">
+<a id="idm139970140222816"><!-- named anchor --></a>2,398 (9.71)</td>
+<td valign="top" align="center">
+<a id="idm139970140221728"><!-- named anchor --></a>2,345 (9.50)</td>
+<td valign="top" align="center">
+<a id="idm139970140220640"><!-- named anchor --></a>17,195 (69.64)</td>
+<td valign="top" align="center">
+<a id="idm139970140219552"><!-- named anchor --></a>＜0.001</td>
+</tr>
+<tr>
+<a id="idm139970140218304"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970140217984"><!-- named anchor --></a>5</td>
+<td valign="top" align="center">
+<a id="idm139970140216896"><!-- named anchor --></a>1,548 (6.83)</td>
+<td valign="top" align="center">
+<a id="idm139970140215808"><!-- named anchor --></a>1,773 (7.82)</td>
+<td valign="top" align="center">
+<a id="idm139970140214720"><!-- named anchor --></a>1,886 (8.32)</td>
+<td valign="top" align="center">
+<a id="idm139970140213632"><!-- named anchor --></a>2,197 (9.69)</td>
+<td valign="top" align="center">
+<a id="idm139970140212544"><!-- named anchor --></a>2,151 (9.48)</td>
+<td valign="top" align="center">
+<a id="idm139970140211456"><!-- named anchor --></a>2,233 (9.85)</td>
+<td valign="top" align="center">
+<a id="idm139970140210368"><!-- named anchor --></a>2,288 (10.09)</td>
+<td valign="top" align="center">
+<a id="idm139970140209280"><!-- named anchor --></a>2,237 (9.86)</td>
+<td valign="top" align="center">
+<a id="idm139970140208192"><!-- named anchor --></a>15,841 (69.84)</td>
+<td valign="top" align="center"><a id="idm139970140207104"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140206016"><!-- named anchor --></a><td valign="top" align="left" colspan="3">
+<a id="idm139970140205696"><!-- named anchor --></a>Age (yr)</td>
+<td valign="top" align="center"><a id="idm139970140204304"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140203376"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140202448"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140201520"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140200592"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140199664"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140198736"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140197808"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140196880"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140195952"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140194864"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140194544"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140193312"><!-- named anchor --></a>Under 19</td>
+<td valign="top" align="center">
+<a id="idm139970140191920"><!-- named anchor --></a>1</td>
+<td valign="top" align="center">
+<a id="idm139970140190832"><!-- named anchor --></a>76(0.31)</td>
+<td valign="top" align="center">
+<a id="idm139970140189744"><!-- named anchor --></a>87 (0.35)</td>
+<td valign="top" align="center">
+<a id="idm139970140188656"><!-- named anchor --></a>94 (0.38)</td>
+<td valign="top" align="center">
+<a id="idm139970140187568"><!-- named anchor --></a>91 (0.37)</td>
+<td valign="top" align="center">
+<a id="idm139970140186480"><!-- named anchor --></a>94 (0.38)</td>
+<td valign="top" align="center">
+<a id="idm139970140185392"><!-- named anchor --></a>93 (0.38)</td>
+<td valign="top" align="center">
+<a id="idm139970140184304"><!-- named anchor --></a>80 (0.32)</td>
+<td valign="top" align="center">
+<a id="idm139970140183216"><!-- named anchor --></a>114 (0.46)</td>
+<td valign="top" align="center">
+<a id="idm139970140182128"><!-- named anchor --></a>729 (2.95)</td>
+<td valign="top" align="center">
+<a id="idm139970140181040"><!-- named anchor --></a>＜0.001</td>
+</tr>
+<tr>
+<a id="idm139970140179792"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970140179472"><!-- named anchor --></a>5</td>
+<td valign="top" align="center">
+<a id="idm139970140178384"><!-- named anchor --></a>66 (0.29)</td>
+<td valign="top" align="center">
+<a id="idm139970140177296"><!-- named anchor --></a>85 (0.37)</td>
+<td valign="top" align="center">
+<a id="idm139970140176208"><!-- named anchor --></a>83 (0.37)</td>
+<td valign="top" align="center">
+<a id="idm139970140175120"><!-- named anchor --></a>86 (0.38)</td>
+<td valign="top" align="center">
+<a id="idm139970140174032"><!-- named anchor --></a>81(0.36)</td>
+<td valign="top" align="center">
+<a id="idm139970140172944"><!-- named anchor --></a>88 (0.39)</td>
+<td valign="top" align="center">
+<a id="idm139970140171856"><!-- named anchor --></a>67 (0.30)</td>
+<td valign="top" align="center">
+<a id="idm139970140170768"><!-- named anchor --></a>110 (0.48)</td>
+<td valign="top" align="center">
+<a id="idm139970140169680"><!-- named anchor --></a>617 (2.72)</td>
+<td valign="top" align="center"><a id="idm139970140168592"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140167504"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140167184"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140165952"><!-- named anchor --></a>20–29</td>
+<td valign="top" align="center">
+<a id="idm139970140164560"><!-- named anchor --></a>1</td>
+<td valign="top" align="center">
+<a id="idm139970140163472"><!-- named anchor --></a>95 (0.38)</td>
+<td valign="top" align="center">
+<a id="idm139970140162384"><!-- named anchor --></a>105 (0.43)</td>
+<td valign="top" align="center">
+<a id="idm139970140161296"><!-- named anchor --></a>117 (0.47)</td>
+<td valign="top" align="center">
+<a id="idm139970140160208"><!-- named anchor --></a>127 (0.51)</td>
+<td valign="top" align="center">
+<a id="idm139970140159120"><!-- named anchor --></a>139 (0.56)</td>
+<td valign="top" align="center">
+<a id="idm139970140158032"><!-- named anchor --></a>126 (0.51)</td>
+<td valign="top" align="center">
+<a id="idm139970140156944"><!-- named anchor --></a>132 (0.53)</td>
+<td valign="top" align="center">
+<a id="idm139970140155856"><!-- named anchor --></a>145 (0.59)</td>
+<td valign="top" align="center">
+<a id="idm139970140154768"><!-- named anchor --></a>986 (3.99)</td>
+<td valign="top" align="center">
+<a id="idm139970140153680"><!-- named anchor --></a>0.123</td>
+</tr>
+<tr>
+<a id="idm139970140152432"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970140152112"><!-- named anchor --></a>5</td>
+<td valign="top" align="center">
+<a id="idm139970140151024"><!-- named anchor --></a>87 (0.38)</td>
+<td valign="top" align="center">
+<a id="idm139970140149936"><!-- named anchor --></a>94 (0.41)</td>
+<td valign="top" align="center">
+<a id="idm139970140148848"><!-- named anchor --></a>106 (0.47)</td>
+<td valign="top" align="center">
+<a id="idm139970140147760"><!-- named anchor --></a>120 (0.53)</td>
+<td valign="top" align="center">
+<a id="idm139970140146672"><!-- named anchor --></a>115.5 (0.51)</td>
+<td valign="top" align="center">
+<a id="idm139970140145584"><!-- named anchor --></a>116 (0.51)</td>
+<td valign="top" align="center">
+<a id="idm139970140144496"><!-- named anchor --></a>120 (0.53)</td>
+<td valign="top" align="center">
+<a id="idm139970140143408"><!-- named anchor --></a>132 (0.58)</td>
+<td valign="top" align="center">
+<a id="idm139970140142320"><!-- named anchor --></a>852 (3.76)</td>
+<td valign="top" align="center"><a id="idm139970140141232"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140140144"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140139824"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140138592"><!-- named anchor --></a>30–39</td>
+<td valign="top" align="center">
+<a id="idm139970140137200"><!-- named anchor --></a>1</td>
+<td valign="top" align="center">
+<a id="idm139970140136112"><!-- named anchor --></a>220 (0.89)</td>
+<td valign="top" align="center">
+<a id="idm139970140135024"><!-- named anchor --></a>240 (0.97)</td>
+<td valign="top" align="center">
+<a id="idm139970140133936"><!-- named anchor --></a>262 (1.06)</td>
+<td valign="top" align="center">
+<a id="idm139970140132848"><!-- named anchor --></a>339 (1.37)</td>
+<td valign="top" align="center">
+<a id="idm139970140131760"><!-- named anchor --></a>309 (1.25)</td>
+<td valign="top" align="center">
+<a id="idm139970140130672"><!-- named anchor --></a>330 (1.34)</td>
+<td valign="top" align="center">
+<a id="idm139970140129584"><!-- named anchor --></a>270 (1.09)</td>
+<td valign="top" align="center">
+<a id="idm139970140128496"><!-- named anchor --></a>278 (1.13)</td>
+<td valign="top" align="center">
+<a id="idm139970140127408"><!-- named anchor --></a>2,248 (9.10)</td>
+<td valign="top" align="center">
+<a id="idm139970140126320"><!-- named anchor --></a>0.015</td>
+</tr>
+<tr>
+<a id="idm139970140125072"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970140124752"><!-- named anchor --></a>5</td>
+<td valign="top" align="center">
+<a id="idm139970140123664"><!-- named anchor --></a>208 (0.92)</td>
+<td valign="top" align="center">
+<a id="idm139970140122576"><!-- named anchor --></a>231 (1.02)</td>
+<td valign="top" align="center">
+<a id="idm139970140121488"><!-- named anchor --></a>247 (1.09)</td>
+<td valign="top" align="center">
+<a id="idm139970140120400"><!-- named anchor --></a>311 (1.37)</td>
+<td valign="top" align="center">
+<a id="idm139970140119312"><!-- named anchor --></a>278 (1.23)</td>
+<td valign="top" align="center">
+<a id="idm139970140118224"><!-- named anchor --></a>304 (1.34)</td>
+<td valign="top" align="center">
+<a id="idm139970140117136"><!-- named anchor --></a>250 (1.10)</td>
+<td valign="top" align="center">
+<a id="idm139970140116048"><!-- named anchor --></a>259 (1.14)</td>
+<td valign="top" align="center">
+<a id="idm139970140114960"><!-- named anchor --></a>2,003 (8.83)</td>
+<td valign="top" align="center"><a id="idm139970140113872"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140112784"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140112464"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140111232"><!-- named anchor --></a>40–49</td>
+<td valign="top" align="center">
+<a id="idm139970140109840"><!-- named anchor --></a>1</td>
+<td valign="top" align="center">
+<a id="idm139970140108752"><!-- named anchor --></a>364 (1.47)</td>
+<td valign="top" align="center">
+<a id="idm139970140107664"><!-- named anchor --></a>423 (1.71)</td>
+<td valign="top" align="center">
+<a id="idm139970140106576"><!-- named anchor --></a>457 (1.85)</td>
+<td valign="top" align="center">
+<a id="idm139970140105488"><!-- named anchor --></a>464 (1.88)</td>
+<td valign="top" align="center">
+<a id="idm139970140104400"><!-- named anchor --></a>512 (2.07)</td>
+<td valign="top" align="center">
+<a id="idm139970140103312"><!-- named anchor --></a>516 (2.09)</td>
+<td valign="top" align="center">
+<a id="idm139970140102224"><!-- named anchor --></a>465 (1.88)</td>
+<td valign="top" align="center">
+<a id="idm139970140101136"><!-- named anchor --></a>489 (1.98)</td>
+<td valign="top" align="center">
+<a id="idm139970140100048"><!-- named anchor --></a>3,690 (14.94)</td>
+<td valign="top" align="center">
+<a id="idm139970140098960"><!-- named anchor --></a>0.001</td>
+</tr>
+<tr>
+<a id="idm139970140097712"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970140097392"><!-- named anchor --></a>5</td>
+<td valign="top" align="center">
+<a id="idm139970140096304"><!-- named anchor --></a>344 (1.52)</td>
+<td valign="top" align="center">
+<a id="idm139970140095216"><!-- named anchor --></a>403 (1.78)</td>
+<td valign="top" align="center">
+<a id="idm139970140094128"><!-- named anchor --></a>431 (1.90)</td>
+<td valign="top" align="center">
+<a id="idm139970140093040"><!-- named anchor --></a>436 (1.92)</td>
+<td valign="top" align="center">
+<a id="idm139970140091952"><!-- named anchor --></a>447 (1.97)</td>
+<td valign="top" align="center">
+<a id="idm139970140090864"><!-- named anchor --></a>479 (2.11)</td>
+<td valign="top" align="center">
+<a id="idm139970140089776"><!-- named anchor --></a>442 (1.95)</td>
+<td valign="top" align="center">
+<a id="idm139970140088688"><!-- named anchor --></a>459 (2.02)</td>
+<td valign="top" align="center">
+<a id="idm139970140087600"><!-- named anchor --></a>3,329 (14.68)</td>
+<td valign="top" align="center"><a id="idm139970140086512"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140085424"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140085104"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140083872"><!-- named anchor --></a>50–59</td>
+<td valign="top" align="center">
+<a id="idm139970140082480"><!-- named anchor --></a>1</td>
+<td valign="top" align="center">
+<a id="idm139970140081392"><!-- named anchor --></a>436 (1.77)</td>
+<td valign="top" align="center">
+<a id="idm139970140080304"><!-- named anchor --></a>507 (2.05)</td>
+<td valign="top" align="center">
+<a id="idm139970140079216"><!-- named anchor --></a>554 (2.24)</td>
+<td valign="top" align="center">
+<a id="idm139970140078128"><!-- named anchor --></a>729 (2.95)</td>
+<td valign="top" align="center">
+<a id="idm139970140077040"><!-- named anchor --></a>717 (2.90)</td>
+<td valign="top" align="center">
+<a id="idm139970140075952"><!-- named anchor --></a>686 (2.78)</td>
+<td valign="top" align="center">
+<a id="idm139970140074864"><!-- named anchor --></a>816 (3.30)</td>
+<td valign="top" align="center">
+<a id="idm139970140073776"><!-- named anchor --></a>745 (3.02)</td>
+<td valign="top" align="center">
+<a id="idm139970140072688"><!-- named anchor --></a>5,190 (21.02)</td>
+<td valign="top" align="center">
+<a id="idm139970140071600"><!-- named anchor --></a>0.022</td>
+</tr>
+<tr>
+<a id="idm139970140070352"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970140070032"><!-- named anchor --></a>5</td>
+<td valign="top" align="center">
+<a id="idm139970140068944"><!-- named anchor --></a>422 (1.86)</td>
+<td valign="top" align="center">
+<a id="idm139970140067856"><!-- named anchor --></a>486 (2.14)</td>
+<td valign="top" align="center">
+<a id="idm139970140066768"><!-- named anchor --></a>522 (2.30)</td>
+<td valign="top" align="center">
+<a id="idm139970140065680"><!-- named anchor --></a>688 (3.03)</td>
+<td valign="top" align="center">
+<a id="idm139970140064592"><!-- named anchor --></a>656 (2.89)</td>
+<td valign="top" align="center">
+<a id="idm139970140063504"><!-- named anchor --></a>643 (2.83)</td>
+<td valign="top" align="center">
+<a id="idm139970140062416"><!-- named anchor --></a>771 (3.40)</td>
+<td valign="top" align="center">
+<a id="idm139970140061328"><!-- named anchor --></a>709 (3.13)</td>
+<td valign="top" align="center">
+<a id="idm139970140060240"><!-- named anchor --></a>4,773 (21.04)</td>
+<td valign="top" align="center"><a id="idm139970140059152"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140058064"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140057744"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140056512"><!-- named anchor --></a>60–69</td>
+<td valign="top" align="center">
+<a id="idm139970140055120"><!-- named anchor --></a>1</td>
+<td valign="top" align="center">
+<a id="idm139970140054032"><!-- named anchor --></a>517 (2.09)</td>
+<td valign="top" align="center">
+<a id="idm139970140052944"><!-- named anchor --></a>558 (2.26)</td>
+<td valign="top" align="center">
+<a id="idm139970140051856"><!-- named anchor --></a>611 (2.47)</td>
+<td valign="top" align="center">
+<a id="idm139970140050768"><!-- named anchor --></a>713 (2.89)</td>
+<td valign="top" align="center">
+<a id="idm139970140049680"><!-- named anchor --></a>705 (2.86)</td>
+<td valign="top" align="center">
+<a id="idm139970140048592"><!-- named anchor --></a>693 (2.81)</td>
+<td valign="top" align="center">
+<a id="idm139970140047504"><!-- named anchor --></a>711 (2.88)</td>
+<td valign="top" align="center">
+<a id="idm139970140046416"><!-- named anchor --></a>753 (3.05)</td>
+<td valign="top" align="center">
+<a id="idm139970140045328"><!-- named anchor --></a>5,261 (21.31)</td>
+<td valign="top" align="center">
+<a id="idm139970140044240"><!-- named anchor --></a>0.107</td>
+</tr>
+<tr>
+<a id="idm139970140042992"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970140042672"><!-- named anchor --></a>5</td>
+<td valign="top" align="center">
+<a id="idm139970140041584"><!-- named anchor --></a>509 (2.24)</td>
+<td valign="top" align="center">
+<a id="idm139970140040496"><!-- named anchor --></a>531 (2.34)</td>
+<td valign="top" align="center">
+<a id="idm139970140039408"><!-- named anchor --></a>586 (2.58)</td>
+<td valign="top" align="center">
+<a id="idm139970140038320"><!-- named anchor --></a>685 (3.02)</td>
+<td valign="top" align="center">
+<a id="idm139970140037232"><!-- named anchor --></a>653.5 (2.88)</td>
+<td valign="top" align="center">
+<a id="idm139970140036144"><!-- named anchor --></a>666 (2.94)</td>
+<td valign="top" align="center">
+<a id="idm139970140035056"><!-- named anchor --></a>677 (2.98)</td>
+<td valign="top" align="center">
+<a id="idm139970140033968"><!-- named anchor --></a>714 (3.15)</td>
+<td valign="top" align="center">
+<a id="idm139970140032880"><!-- named anchor --></a>4,918 (21.68)</td>
+<td valign="top" align="center"><a id="idm139970140031792"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140030704"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140030384"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140029152"><!-- named anchor --></a>70–79</td>
+<td valign="top" align="center">
+<a id="idm139970140027760"><!-- named anchor --></a>1</td>
+<td valign="top" align="center">
+<a id="idm139970140026672"><!-- named anchor --></a>448 (1.81)</td>
+<td valign="top" align="center">
+<a id="idm139970140025584"><!-- named anchor --></a>543 (2.2)</td>
+<td valign="top" align="center">
+<a id="idm139970140024496"><!-- named anchor --></a>606 (2.45)</td>
+<td valign="top" align="center">
+<a id="idm139970140023408"><!-- named anchor --></a>661 (2.68)</td>
+<td valign="top" align="center">
+<a id="idm139970140022320"><!-- named anchor --></a>691 (2.80)</td>
+<td valign="top" align="center">
+<a id="idm139970140021232"><!-- named anchor --></a>726 (2.94)</td>
+<td valign="top" align="center">
+<a id="idm139970140020144"><!-- named anchor --></a>725 (2.94)</td>
+<td valign="top" align="center">
+<a id="idm139970140019056"><!-- named anchor --></a>656 (2.66)</td>
+<td valign="top" align="center">
+<a id="idm139970140017968"><!-- named anchor --></a>5,056 (20.48)</td>
+<td valign="top" align="center">
+<a id="idm139970140016880"><!-- named anchor --></a>0.236</td>
+</tr>
+<tr>
+<a id="idm139970140015632"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970140015312"><!-- named anchor --></a>5</td>
+<td valign="top" align="center">
+<a id="idm139970140014224"><!-- named anchor --></a>433 (1.91)</td>
+<td valign="top" align="center">
+<a id="idm139970140013136"><!-- named anchor --></a>520 (2.29)</td>
+<td valign="top" align="center">
+<a id="idm139970140012048"><!-- named anchor --></a>589 (2.60)</td>
+<td valign="top" align="center">
+<a id="idm139970140010960"><!-- named anchor --></a>640 (2.82)</td>
+<td valign="top" align="center">
+<a id="idm139970140009872"><!-- named anchor --></a>657.25 (2.90)</td>
+<td valign="top" align="center">
+<a id="idm139970140008784"><!-- named anchor --></a>698 (3.08)</td>
+<td valign="top" align="center">
+<a id="idm139970140007696"><!-- named anchor --></a>702 (3.10)</td>
+<td valign="top" align="center">
+<a id="idm139970140006608"><!-- named anchor --></a>635 (2.80)</td>
+<td valign="top" align="center">
+<a id="idm139970140005520"><!-- named anchor --></a>4,772 (21.04)</td>
+<td valign="top" align="center"><a id="idm139970140004432"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140003344"><!-- named anchor --></a><td valign="top" align="left" rowspan="2"><a id="idm139970140003024"><!-- named anchor --></a></td>
+<td valign="top" align="left" rowspan="2">
+<a id="idm139970140001792"><!-- named anchor --></a>Over 80</td>
+<td valign="top" align="center">
+<a id="idm139970140000400"><!-- named anchor --></a>1</td>
+<td valign="top" align="center">
+<a id="idm139970139999312"><!-- named anchor --></a>121 (0.49)</td>
+<td valign="top" align="center">
+<a id="idm139970139998224"><!-- named anchor --></a>146 (0.59)</td>
+<td valign="top" align="center">
+<a id="idm139970139997136"><!-- named anchor --></a>146 (0.59)</td>
+<td valign="top" align="center">
+<a id="idm139970139996048"><!-- named anchor --></a>196 (0.79)</td>
+<td valign="top" align="center">
+<a id="idm139970139994960"><!-- named anchor --></a>225 (0.91)</td>
+<td valign="top" align="center">
+<a id="idm139970139993872"><!-- named anchor --></a>203 (0.82)</td>
+<td valign="top" align="center">
+<a id="idm139970139992784"><!-- named anchor --></a>253 (1.02)</td>
+<td valign="top" align="center">
+<a id="idm139970139991696"><!-- named anchor --></a>242 (0.98)</td>
+<td valign="top" align="center">
+<a id="idm139970139990608"><!-- named anchor --></a>1,532 (6.20)</td>
+<td valign="top" align="center">
+<a id="idm139970139989520"><!-- named anchor --></a>0.560</td>
+</tr>
+<tr>
+<a id="idm139970139988272"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970139987952"><!-- named anchor --></a>5</td>
+<td valign="top" align="center">
+<a id="idm139970139986864"><!-- named anchor --></a>111 (0.49)</td>
+<td valign="top" align="center">
+<a id="idm139970139985776"><!-- named anchor --></a>142 (0.63)</td>
+<td valign="top" align="center">
+<a id="idm139970139984688"><!-- named anchor --></a>135 (0.60)</td>
+<td valign="top" align="center">
+<a id="idm139970139983600"><!-- named anchor --></a>187 (0.82)</td>
+<td valign="top" align="center">
+<a id="idm139970139982512"><!-- named anchor --></a>191.25 (0.84)</td>
+<td valign="top" align="center">
+<a id="idm139970139981424"><!-- named anchor --></a>198 (0.87)</td>
+<td valign="top" align="center">
+<a id="idm139970139980336"><!-- named anchor --></a>245 (1.08)</td>
+<td valign="top" align="center">
+<a id="idm139970139979248"><!-- named anchor --></a>233 (1.03)</td>
+<td valign="top" align="center">
+<a id="idm139970139978160"><!-- named anchor --></a>1,417 (6.25)</td>
+<td valign="top" align="center"><a id="idm139970139977072"><!-- named anchor --></a></td>
+</tr>
+</tbody>
+</table>
+<div class="table-wrap-foot">
+<a id=""></a><dd>
+<a id="idm139970139975504"><!-- named anchor --></a><p id="idm139970139975344"><sup><span class="generated"></span></sup>Values are presented as number (%).</p>
+</dd>
+</div>
+</div>
+<div class="table-wrap panel">
+<b>Table 3.</b><a id="t3-rvs-22-3-68"><!-- named anchor --></a><div><dd class="first" id="idm139970139972960">Distribution of patients/100,000 prescribed at least once since initial diagnosis of each medicine</dd></div>
+<table rules="groups" frame="hsides">
+<a id="idm139970139972400"><!-- named anchor --></a><thead>
+<a id="idm139970139971472"><!-- named anchor --></a><tr>
+<a id="idm139970139971312"><!-- named anchor --></a><th align="center" valign="middle">
+<a id="idm139970139970992"><!-- named anchor --></a>Year</th>
+<th align="center" valign="middle">
+<a id="idm139970139969904"><!-- named anchor --></a>Histamine</th>
+<th align="center" valign="middle">
+<a id="idm139970139968816"><!-- named anchor --></a>Steroid</th>
+<th align="center" valign="middle">
+<a id="idm139970139967728"><!-- named anchor --></a>Antiemetic</th>
+<th align="center" valign="middle">
+<a id="idm139970139966640"><!-- named anchor --></a>Benzodiazepine</th>
+<th align="center" valign="middle">
+<a id="idm139970139965552"><!-- named anchor --></a>All types</th>
+<th align="center" valign="middle">
+<a id="idm139970139964464"><!-- named anchor --></a>Case 1-1</th>
+</tr>
+</thead>
+<tbody>
+<a id="idm139970139963216"><!-- named anchor --></a><tr>
+<a id="idm139970139962896"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970139962576"><!-- named anchor --></a>2009</td>
+<td valign="top" align="center">
+<a id="idm139970139961488"><!-- named anchor --></a>1.982 (87.04)</td>
+<td valign="top" align="center">
+<a id="idm139970139960400"><!-- named anchor --></a>0.897 (39.39)</td>
+<td valign="top" align="center">
+<a id="idm139970139959312"><!-- named anchor --></a>0.003 (0.13)</td>
+<td valign="top" align="center">
+<a id="idm139970139958224"><!-- named anchor --></a>1.619 (71.10)</td>
+<td valign="top" align="center">
+<a id="idm139970139957136"><!-- named anchor --></a>2.180 (95.74)</td>
+<td valign="top" align="center">
+<a id="idm139970139956048"><!-- named anchor --></a>2.277</td>
+</tr>
+<tr>
+<a id="idm139970139954800"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970139954480"><!-- named anchor --></a>2010</td>
+<td valign="top" align="center">
+<a id="idm139970139953392"><!-- named anchor --></a>2.242 (85.93)</td>
+<td valign="top" align="center">
+<a id="idm139970139952304"><!-- named anchor --></a>1.065 (40.82)</td>
+<td valign="top" align="center">
+<a id="idm139970139951216"><!-- named anchor --></a>0.009 (0.34)</td>
+<td valign="top" align="center">
+<a id="idm139970139950128"><!-- named anchor --></a>1.842 (70.60)</td>
+<td valign="top" align="center">
+<a id="idm139970139949040"><!-- named anchor --></a>2.492 (95.52)</td>
+<td valign="top" align="center">
+<a id="idm139970139947952"><!-- named anchor --></a>2.609</td>
+</tr>
+<tr>
+<a id="idm139970139946704"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970139946384"><!-- named anchor --></a>2011</td>
+<td valign="top" align="center">
+<a id="idm139970139945296"><!-- named anchor --></a>2.423 (85.11)</td>
+<td valign="top" align="center">
+<a id="idm139970139944208"><!-- named anchor --></a>1.188 (41.73)</td>
+<td valign="top" align="center">
+<a id="idm139970139943120"><!-- named anchor --></a>0.006 (0.21)</td>
+<td valign="top" align="center">
+<a id="idm139970139942032"><!-- named anchor --></a>2.009 (70.57)</td>
+<td valign="top" align="center">
+<a id="idm139970139940944"><!-- named anchor --></a>2.699 (94.80)</td>
+<td valign="top" align="center">
+<a id="idm139970139939856"><!-- named anchor --></a>2.847</td>
+</tr>
+<tr>
+<a id="idm139970139938608"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970139938288"><!-- named anchor --></a>2012</td>
+<td valign="top" align="center">
+<a id="idm139970139937200"><!-- named anchor --></a>2.800 (84.34)</td>
+<td valign="top" align="center">
+<a id="idm139970139936112"><!-- named anchor --></a>1.435 (43.22)</td>
+<td valign="top" align="center">
+<a id="idm139970139935024"><!-- named anchor --></a>0.019 (0.57)</td>
+<td valign="top" align="center">
+<a id="idm139970139933936"><!-- named anchor --></a>2.324 (70.00)</td>
+<td valign="top" align="center">
+<a id="idm139970139932848"><!-- named anchor --></a>3.153 (94.97)</td>
+<td valign="top" align="center">
+<a id="idm139970139931760"><!-- named anchor --></a>3.320</td>
+</tr>
+<tr>
+<a id="idm139970139930512"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970139930192"><!-- named anchor --></a>2013</td>
+<td valign="top" align="center">
+<a id="idm139970139929104"><!-- named anchor --></a>2.770 (81.66)</td>
+<td valign="top" align="center">
+<a id="idm139970139928016"><!-- named anchor --></a>1.483 (43.72)</td>
+<td valign="top" align="center">
+<a id="idm139970139926928"><!-- named anchor --></a>0.021 (0.62)</td>
+<td valign="top" align="center">
+<a id="idm139970139925840"><!-- named anchor --></a>2.233 (65.83)</td>
+<td valign="top" align="center">
+<a id="idm139970139924752"><!-- named anchor --></a>3.080 (90.80)</td>
+<td valign="top" align="center">
+<a id="idm139970139923664"><!-- named anchor --></a>3.392</td>
+</tr>
+<tr>
+<a id="idm139970139922416"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970139922096"><!-- named anchor --></a>2014</td>
+<td valign="top" align="center">
+<a id="idm139970139921008"><!-- named anchor --></a>2.890 (85.68)</td>
+<td valign="top" align="center">
+<a id="idm139970139919920"><!-- named anchor --></a>1.627 (48.24)</td>
+<td valign="top" align="center">
+<a id="idm139970139918832"><!-- named anchor --></a>0.023 (0.68)</td>
+<td valign="top" align="center">
+<a id="idm139970139917744"><!-- named anchor --></a>2.275 (67.45)</td>
+<td valign="top" align="center">
+<a id="idm139970139916656"><!-- named anchor --></a>3.192 (94.63)</td>
+<td valign="top" align="center">
+<a id="idm139970139915568"><!-- named anchor --></a>3.373</td>
+</tr>
+<tr>
+<a id="idm139970139914320"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970139914000"><!-- named anchor --></a>2015</td>
+<td valign="top" align="center">
+<a id="idm139970139912912"><!-- named anchor --></a>2.968 (85.98)</td>
+<td valign="top" align="center">
+<a id="idm139970139911824"><!-- named anchor --></a>1.680 (48.67)</td>
+<td valign="top" align="center">
+<a id="idm139970139910736"><!-- named anchor --></a>0.036 (1.04)</td>
+<td valign="top" align="center">
+<a id="idm139970139909648"><!-- named anchor --></a>2.324 (67.32)</td>
+<td valign="top" align="center">
+<a id="idm139970139908560"><!-- named anchor --></a>3.274 (94.84)</td>
+<td valign="top" align="center">
+<a id="idm139970139907472"><!-- named anchor --></a>3.452</td>
+</tr>
+<tr>
+<a id="idm139970139906224"><!-- named anchor --></a><td valign="top" align="center">
+<a id="idm139970139905904"><!-- named anchor --></a>2016</td>
+<td valign="top" align="center">
+<a id="idm139970139904816"><!-- named anchor --></a>2.949 (86.18)</td>
+<td valign="top" align="center">
+<a id="idm139970139903728"><!-- named anchor --></a>1.485 (43.40)</td>
+<td valign="top" align="center">
+<a id="idm139970139902640"><!-- named anchor --></a>0.011 (0.32)</td>
+<td valign="top" align="center">
+<a id="idm139970139901552"><!-- named anchor --></a>2.230 (65.17)</td>
+<td valign="top" align="center">
+<a id="idm139970139900464"><!-- named anchor --></a>3.251 (95.00)</td>
+<td valign="top" align="center">
+<a id="idm139970139899376"><!-- named anchor --></a>3.422</td>
+</tr>
+</tbody>
+</table>
+<div class="table-wrap-foot">
+<a id=""></a><dd>
+<a id="idm139970139897648"><!-- named anchor --></a><p id="idm139970139897488"><sup><span class="generated"></span></sup>Values are presented as number (%).</p>
+<p id="idm139970139896992">Case 1-1: diagnosis code (H81.2, H81.8, and H81.9) occurring 2 times within 1 month.</p>
+</dd>
+</div>
+</div>
+<dl class="txt">
+<h4 class="link-target" id='sec08'>REFERENCES</h4>
+<ul class="reference">
+<li id="b1-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>1. Ahn SH, Shin JE, Kim CH. Final diagnosis of patients with clinically suspected vestibular neuritis showing normal caloric response. J Clin Neurosci 2017;41:107–10.</span><a href='https://doi.org/10.1016/j.jocn.2017.02.064' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/28416082' target='_blank'>PubMed</a></li>
+<li id="b2-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>2. Choi JW, Kang SI, Rhee JH, Choi BY, Kim JS, Koo JW. Clinical implication of ocular torsion in peripheral vestibulopathy. Eur Arch Otorhinolaryngol 2015;272:1613–7.</span><a href='https://doi.org/10.1007/s00405-014-2952-3' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/24609644' target='_blank'>PubMed</a><a href='http://link.springer.com/content/pdf/10.1007/s00405-014-2952-3.pdf' target='_blank'>PDF</a></li>
+<li id="b3-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>3. Strupp M, Brandt T. Vestibular neuritis. Semin Neurol 2009;29:509–19.</span><a href='https://doi.org/10.1055/s-0029-1241040' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/19834862' target='_blank'>PubMed</a></li>
+<li id="b4-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>4. Lee HJ, Lee J, Yoon C, Park Y, Joo YH, Park JO, et al. Association of dietary factors with noise-induced hearing loss in Korean population: a 3-year national cohort study. PLoS One 2022;17:e0279884. </span><a href='https://doi.org/10.1371/journal.pone.0279884' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/36584228' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/9803270' target='_blank'>PMC</a></li>
+<li id="b5-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>5. Yoon CY, Kong TH, Lee J, Seo YJ, Ahn JJ. Epidemiology of idiopathic sudden sensorineural hearing loss in the era of big data. Eur Arch Otorhinolaryngol 2023;280:2181–90.</span><a href='https://doi.org/10.1007/s00405-022-07693-0' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/36239782' target='_blank'>PubMed</a><a href='https://link.springer.com/content/pdf/10.1007/s00405-022-07693-0.pdf' target='_blank'>PDF</a></li>
+<li id="b6-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>6. Lee J, Lee JH, Yoon C, Kwak C, Ahn JJ, Kong TH, et al. Relationship between Nutrient Intake and Hearing Loss According to the Income Level of Working-Aged Adults: A Korean National Health and Nutrition Survey. Nutrients 2022;14:1655. </span><a href='https://doi.org/10.3390/nu14081655' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/35458218' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/9024649' target='_blank'>PMC</a></li>
+<li id="b7-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>7. Seo YJ, Park YA, Kong TH, Bae MR, Kim SH. Head position and increased head velocity to optimize video head impulse test sensitivity. Eur Arch Otorhinolaryngol 2016;273:3595–602.</span><a href='https://doi.org/10.1007/s00405-016-3979-4' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/26980338' target='_blank'>PubMed</a><a href='http://link.springer.com/content/pdf/10.1007/s00405-016-3979-4.pdf' target='_blank'>PDF</a></li>
+<li id="b8-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>8. Haeussler SM, Zabaneh SI, Stegemann M, Olze H, Böttcher A, Stölzel K. Is vestibular neuropathy rather a neuritis? Cureus 2022;14:e29959. </span><a href='https://doi.org/10.7759/cureus.29959' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/36381739' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/9635860' target='_blank'>PMC</a></li>
+<li id="b9-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>9. Kim CH, Shin JE, Yoo MH, Park HJ. Direction-changing and direction-fixed positional nystagmus in patients with vestibular neuritis and Meniere disease. Clin Exp Otorhinolaryngol 2019;12:255–60.</span><a href='https://doi.org/10.21053/ceo.2018.00038' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/30509014' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/6635705' target='_blank'>PMC</a><a href='http://e-ceo.org/upload/pdf/ceo-2018-00038.pdf' target='_blank'>PDF</a></li>
+<li id="b10-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>10. Pogson JM, Taylor RL, Young AS, McGarvie LA, Flanagan S, Halmagyi GM, et al. Vertigo with sudden hearing loss: audio-vestibular characteristics. J Neurol 2016;263:2086–96.</span><a href='https://doi.org/10.1007/s00415-016-8214-0' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/27435969' target='_blank'>PubMed</a><a href='http://link.springer.com/content/pdf/10.1007/s00415-016-8214-0.pdf' target='_blank'>PDF</a></li>
+<li id="b11-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>11. Strupp M, Bisdorff A, Furman J, Hornibrook J, Jahn K, Maire R, et al. Acute unilateral vestibulopathy/vestibular neuritis: diagnostic criteria. J Vestib Res 2022;32:389–406.</span><a href='https://doi.org/10.3233/ves-220201' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/35723133' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/9661346' target='_blank'>PMC</a></li>
+<li id="b12-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>12. Uffer DS, Hegemann SC. About the pathophysiology of acute unilateral vestibular deficit: vestibular neuritis (VN) or peripheral vestibulopathy (PVP)? J Vestib Res 2016;26:311–7.</span><a href='https://doi.org/10.3233/ves-160581' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/27392835' target='_blank'>PubMed</a></li>
+<li id="b13-rvs-22-3-68" name="jats-ref-pub" class="ref_layer"><span>13. Yang YJ, Choi JE, Kim MT, Kim SH, Lee MY, Yoo DS, et al. Measurement of horizontal ocular deviation on magnetic resonance imaging in various disease with acute vertigo. PLoS One 2019;14:e0224605. </span><a href='https://doi.org/10.1371/journal.pone.0224605' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/31671145' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/6822736' target='_blank'>PMC</a></li>
+</ul>
+</dl>
+</div>
+		
+		<div class="articleCon" id='a_data' style='height:0; overflow:hidden;'>
+			<h4>Figure & Data</h4>
+		</div>
+
+		<div class="articleCon" id='a_references' style='height:0; overflow:hidden;'>
+			<h4>References</h4>
+			<ul class="reference"></ul>
+		</div>
+
+		<div class="articleCon" id='a_citations' style='height:0; overflow:hidden;'>
+			<h4>Citations</h4>
+			<div style="font-size:11pt;color:#647BBD;padding-top:3px;padding-bottom:10px">Citations to this article as recorded by&nbsp;&nbsp;<img src="https://assets.crossref.org/logo/crossref-logo-landscape-200.svg"  alt='' style="height:34px;" align="bottom" alt="Crossref logo"></div>
+			
+			<ul class='citations'></ul>		</div>
+
+		<div class="articleCon" id='a_metrics' style='height:0; overflow:hidden;'>
+		
+  <script type="text/javascript">
+	var chartmetrics1 = null;
+	var chartmetrics2 = null;
+	var chartmetrics3 = null;
+
+  window.onload = function () {
+    chartmetrics1 = new CanvasJS.Chart("metrics1",
+    {      
+        title:{
+            text: "Hits and Downloads"
+        },
+        animationEnabled: true,
+        axisY :{
+            includeZero: false,
+            prefix: ""
+        },
+        toolTip: {
+            shared: true,
+            content: "<span style='\"'color: {color};'\"'><strong>{name}</strong></span> <span style='\"'color: dimgrey;'\"'>{y}</span> "
+        },
+        legend: {
+            fontSize: 13
+        },
+        data: [
+        {    
+            type: "splineArea", 
+            showInLegend: true,
+            name: "Hits",
+			color: "rgba(54, 158, 173,.9)",
+            dataPoints: [
+				{ x: new Date(2026, 7), y: 99 },
+{ x: new Date(2026, 6), y: 548 },
+{ x: new Date(2026, 5), y: 350 },
+{ x: new Date(2026, 4), y: 225 },
+{ x: new Date(2026, 3), y: 168 },
+{ x: new Date(2026, 2), y: 145 },
+{ x: new Date(2026, 1), y: 134 },
+{ x: new Date(2026, 0), y: 182 },
+{ x: new Date(2025, 11), y: 204 },
+{ x: new Date(2025, 10), y: 227 },
+{ x: new Date(2025, 9), y: 142 },
+{ x: new Date(2025, 8), y: 346 }
+				]
+			},
+			{        
+  
+				type: "splineArea", 
+				showInLegend: true,
+				name: "Downloads",        
+				color: "rgba(169, 105, 106,.9)",
+				dataPoints: [
+				{ x: new Date(2026, 7), y: 3 },
+{ x: new Date(2026, 5), y: 1 },
+{ x: new Date(2026, 4), y: 2 },
+{ x: new Date(2026, 2), y: 1 },
+{ x: new Date(2026, 0), y: 1 },
+{ x: new Date(2025, 11), y: 3 },
+{ x: new Date(2025, 9), y: 3 },
+{ x: new Date(2025, 8), y: 1 },
+{ x: new Date(2025, 7), y: 1 },
+{ x: new Date(2025, 6), y: 2 },
+{ x: new Date(2025, 4), y: 2 },
+{ x: new Date(2025, 3), y: 2 }
+
+				]
+			}
+
+        ]
+    });
+
+	chartmetrics1.render();
+	chartmetrics1 ={};
+
+	
+		
+}
+
+</script>
+
+<script type="text/javascript" src="/script/canvasjs.min.js"></script>
+
+<table border="0" width="100%" cellpadding="0" cellspacing="0" align="center" style="padding-left:0px">
+<tr>
+	<td valign="top" style="padding:10px 20px 10px 20px;"><div id="metrics1" style="height: 250px; width: 100%;"></div></td>
+</tr>
+
+
+</table>
+
+<br/>
+
+		</div>
+		<!-- //articleCon -->
+
+		<div class="articleAside view_aside_content ">
+			<ul class="moreInfo">		
+				<li><a href="view.php?viewtype=pubreader&number=955"><img src="/image/pubreader.png" alt="PubReader" border="0"/> PubReader</a></li><li><a style='cursor: pointer;' onclick='journal_download("epub", "955", "path=L2hvbWUvdmlydHVhbC9lLXJ2cy9qb3VybmFsL3VwbG9hZC9wZGYvLi4vZXB1Yi9ydnMtOTU1LmVwdWI=&filename=cnZzLTk1NS5lcHVi")'><img src="/image/ePub.png" alt="ePub Link" border="0"/>ePub Link</a></li>
+				<li class="cited_view">	
+					<a href="#" target="_blank"><img src="../image/cited.png" alt="">Cite</a>	
+					<dl class="popupWrap popupCite">
+						<dt><b>Cite</b></dt>
+						<dd>
+							<div id='cited_text' class="popupCon"></div>
+							<div class="btn">
+								<form id="cited_btn" name="cited_btn" action="" method="post">
+									<fieldset>
+										<input type='hidden' name='number' value='955'>
+										<input id="clip_target" type="text" style="position:absolute;top:-9999em;"/>
+										<legend>export</legend>
+										<a href="#" class="btnPoint">Copy</a>
+
+										<a href="#" class="btnPoint_down">Download</a>
+
+										<label>Format</label>
+										<select style='border: 1px solid #C1C1C1;padding-left:2px;'>
+											<option value="NLM">NLM</option><option value="AMA">AMA</option><option value="APA">APA</option><option value="MLA">MLA</option>										</select>
+									</fieldset>
+								</form>
+							</div>
+						</dd>
+						<dd class="close"><a href="#">Close</a></dd>
+					</dl>
+
+					<style>
+						div.div_dc_back .dc_info {
+							border:1px solid #EAEAEA;
+							background:#F5F5F5;
+							padding:20px 15px 15px 22px;
+							margin-bottom:36px;
+
+						}
+						div.div_dc_back .btn_download {
+							 background-color: #69ADDE;
+							font-size: 14px;
+							color: #FFFFFF;
+							border: 0;
+							cursor: pointer;
+							padding: 12px 50px 12px 50px;
+
+						}
+						div.div_dc_back ul li{
+							text-indent: -23px;
+							padding-left: 23px;
+							padding-top:10px;
+						}
+						div.div_dc_back div.div_dc_dc{
+							max-width:780px;
+							padding-right:28px;
+							padding-left:28px;
+						}
+						div.div_dc_back div.div_dc a{ width:100px;  height: 20px; vertical-align: revert; color:#0056af;  }
+						div.div_dc_back .popupWrap.popupCite {
+								width: calc(100% - 60px);
+								max-width: 780px;
+								position: absolute;
+								left: 50%;
+								top: 50%;
+								transform: translate(-50%, -50%);
+								background-color: #fff;
+								box-sizing: border-box;
+								padding:0px;
+								}
+						
+						div.div_dc_back {
+							display: none;
+							z-index: 100;
+							position: fixed;
+							left: 0;
+							top: 0;
+							width: 100%;
+							height: 100%;
+							background-color: rgba(0,0,0,.5);								
+							}
+						div.div_dc_back .popupWrap.popupCite:before {
+						
+							display: none;
+							width: 0px;
+							height: 0px;
+							background-color: #fff;
+							content: " ";
+							transform: rotate(45deg);
+						}
+						div.div_dc_back .table_dc {
+							border:0px;
+						}
+						div.div_dc_back .table_dc td{ border:0px;}
+						
+						element.style {
+						}
+						div.div_dc_back table input[type=radio], div.div_dc_back table input[type=checkbox] {
+							vertical-align: top;
+							margin: 7px 10px 0 0px;
+						}
+					</style>
+
+					<div class="div_dc_back">
+						<dl class="popupWrap popupCite" >
+							<dt style="text-align:center;font-size:20pt;padding:19px 0px;background: #69ADDE; color: #fff;">Download Citation</dt>
+							<dd>
+								<form name="myform" action="/journal/view.php?number=955" method="post" target="_self">
+								<input type="hidden" name="mode" value="citation_download">
+								<input type="hidden" name="number" value="955">
+
+								<div class="div_dc_dc">
+									<table border="1" width="100%" cellpadding="0" cellspacing="0" align="center"  class="table_dc">				
+										<tr>
+											<td style="padding:30px 0px 20px 0px; line-height:155%;text-align: center;font-size:1.05em;">
+												Download a citation file in RIS format that can be imported by all major citation management software, including EndNote, ProCite, RefWorks, and Reference Manager.</p>
+											</td>
+										</tr>
+
+										<tr>
+											<td style="padding-left:20px;line-height:120%;text-align: justify;"><B>Format:</B><br/>
+												<ul>
+													<li><input type="radio" name="file_format" id="ris" value="ris" checked="checked" style='margin-top:3px;'>RIS &mdash; For EndNote, ProCite, RefWorks, and most other reference management software</li>
+													<li><input type="radio" name="file_format" id="bib" value="bib" style='margin-top:3px;'>BibTeX &mdash; For JabRef, BibDesk, and other BibTeX-specific software</li>
+												</ul>
+											</td>
+										</tr>
+
+										<tr>
+											<td style="padding-left:20px;padding-top:30px;line-height:120%;text-align: justify;"><B>Include:</B><br/>
+											<ul>
+												<li><input type='radio' name='ab_include' value='cit' id='cit' checked='checked' style='margin-top:3px;'>Citation for the content below</li>
+												<li><label for='abs'><input type='radio' name='ab_include' value='abs' id='abs' style='margin-top:3px;'>Citation and abstract for the content below</li>
+											</ul>
+											</td>
+										</tr>
+
+										<tr>
+											<td style="padding:25px 20px 30px 20px;line-height:120%;text-align:center;">
+												<input type='submit'value='Download Citation(s)' class="btn_download" style='font-weight:bold;'>
+											</td>
+										</tr>
+						
+										<tr>
+											<td>
+
+											<div class="dc_info">
+
+												<div style="font-size: 15px;line-height: 1.2em;text-align: justify;">Quantifying the Prevalence of Acute Vestibular Neuritis through Big Data Analysis</div>
+												<div>
+												<em>Res Vestib Sci.</em> 2023;22(3):68-76. &nbsp;&nbsp;Published online September 15, 2023													<div class="div_dc"><span style="font-size: 15px;">DOI: <a href="https://doi.org/10.21790/rvs.2023.22.3.68"  class="doi_link" style="width;0px;text-decoration:none;" target="_blank">https://doi.org/10.21790/rvs.2023.22.3.68</a></span>													</div>
+												</div>
+											</div>
+
+											</td>
+										</tr>
+									</table>
+								</div>
+								</form>	
+							</dd>
+							<dd class="close_ic"><a href="#">Close</a></dd>
+						</dl>
+					</div>
+				</li>
+
+									<script>
+						function goPage(doi) {
+							var f = document.paging;
+							f.doi.value = doi;
+							f.action = "./scholar_xmls.php";
+							f.method = "post"
+							f.submit();
+						};
+					</script>
+
+					<form name="paging">
+						<input type="hidden" name="doi"/>
+					</form>	
+
+					<li><a href="javascript:goPage('10.21790/rvs.2023.22.3.68');"><img src="/image/icon/icon_xml.gif" alt="XML Download" border="0"/>XML Download</a></li>
+							</ul>
+
+						<script>
+			//altmetric-embed 새창연결
+			function blank_action(){
+				$(".altmetric-embed").find('a').attr('target','_blank');
+			}
+			</script>
+
+			<ul style='border-left:1px solid #ddd;border-right:1px solid #ddd;border-bottom:1px solid #ddd;'>
+				<li style='padding:12px 0px 0px;text-align:center;'>
+					<script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
+					<div data-badge-details="right" data-badge-type="donut" data-doi="10.21790/rvs.2023.22.3.68" onclick="blank_action()" data-condensed="true" data-hide-no-mentions="true" class="altmetric-embed" style='display:inline-block;'></div>
+				</li>
+			</ul>
+			
+						<dl class="figure">
+				<dt>Figure</dt>
+				<dd style='position:static;'>
+					<ul class='figure_slide'>
+													<li><img src="../upload/thumbnails/rvs-22-3-68f1.jpg" alt="0" style="cursor:pointer"></li>
+													<li><img src="../upload/thumbnails/rvs-22-3-68f2.jpg" alt="1" style="cursor:pointer"></li>
+							
+					</ul>
+					<div class="slider_playt_a">
+						<button class="pasue">pasue</button>
+						<button class="play">play</button>
+					</div>
+
+										<link rel="stylesheet" href="/css/slick.css">
+					<script src="/script/slick.js"></script>
+					<script>
+					$('.figure_slide').slick({
+						dots: true,
+						arrows:false,
+						infinite: true,
+						speed: 300,
+						autoplay: true,
+						pauseOnDotsHover:false,
+						slidesToShow: 1,
+						adaptiveHeight: false
+					});
+					$('.slider_playt_a button').on('click', function() {
+						$(this).removeClass('active');
+						$(this).addClass('nactive');
+						$(this).siblings('button').addClass('active');
+						$(this).siblings('button').removeClass('nactive');
+					});
+					$('.pasue').on('click', function() {
+						$('.hot_list').slick('slickPause')
+					});
+					$('.play').on('click', function() {
+						$('.hot_list').slick('slickPlay')
+					});
+					</script>
+									</dd>
+	
+			</dl>
+			
+			<dl>
+	<dt>Related articles</dt>
+	<dd>
+		<ul class="relArticles">
+						<li><a href="/journal/view.php?number=285">
+							<span></span>
+							Subjective Visual Vertical during Eccentric Rotation in Acute Vestibular Neuritis Patients							</a>
+						</li>
+								</ul>
+	</dd>
+</dl>
+		</div>
+		<!-- //articleAside -->
+
+
+	</div>
+	<!-- //contents -->
+	
+		<script type="text/javascript" src="https://www.m2-pi.com/script/figure_viewer.js?t=20260810173141"></script>
+	<link rel="stylesheet" href="https://www.m2-pi.com/css/image-figure.css?t=20260810173141">
+	<div class="image_figure_wrap">
+		<div class="image_figure_progress_wrap dp_flex jc_sb">
+			<div class="dp_flex_wauto">
+				<div class="image_figure_progress dp_flex al_c jc_c">
+					<div class="dp_flex_wauto al_c">
+						<button id="zoom-out" class="btn btn-secondary">축소</button>
+						<div class="progress" id="progress">
+							<div class="progress-bar" id="progress-bar"></div>
+						</div>
+						<button id="zoom-in" class="btn btn-primary">확대</button>
+					</div>
+				</div>
+				<div class="figure_top_title">Quantifying the Prevalence of Acute Vestibular Neuritis through Big Data Analysis</div>
+			</div>
+			<div class="figure_close_btn dp_flex_wato">
+				<button type="button" class="close"></button>
+			</div>
+		</div>
+		<div class="dp_flex jc_sb h100p">
+			<div class="figure-image-container-wrap">
+				<div id="figure-image-container" class="dp_flex_wauto al_c jc_c">
+
+					<!--img id="image" src="/image/test_img.jpg" alt="Image"-->
+
+											<img id="" src="../upload/thumbnails/rvs-22-3-68f1.jpg" alt="Image">
+											<img id="" src="../upload/thumbnails/rvs-22-3-68f2.jpg" alt="Image">
+									</div>
+				<div class="figure_arrow">
+					<button type="button" class="prev"></button>
+					<button type="button" class="next"></button>
+				</div>
+			</div>
+			<div class="figure_content">
+							<div>
+					<strong>Fig. 1.</strong> Operational definition of acute vestibular neuritis in each case.				</div>
+							<div>
+					<strong>Fig. 2.</strong> Number of AVN patients according to demographic factors. (A) Number of AVN patients by sex for each case. (B) Number of AVN patients by age for each case. AVN, acute vestibular neuritis.				</div>
+							<button type="button" class="info"></button>
+			</div>
+		</div>
+		<div class="figure_bottom_gallery">
+			<div class="figure_gallery_wrap">
+				<div class="dp_flex">
+										<!--div>
+						<h3>Fig. 1.</h3>
+						<button type="button" class="figure_gallery_button"><img src="../upload/thumbnails/rvs-22-3-68f1.jpg" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+										<!--div>
+						<h3>Fig. 2.</h3>
+						<button type="button" class="figure_gallery_button"><img src="../upload/thumbnails/rvs-22-3-68f2.jpg" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+																	<div>
+								<h3>Fig. 1.</h3>
+								<button type="button" class="figure_gallery_button" data-index="0">
+									<img src="../upload/thumbnails/rvs-22-3-68f1.jpg" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+													<div>
+								<h3>Fig. 2.</h3>
+								<button type="button" class="figure_gallery_button" data-index="1">
+									<img src="../upload/thumbnails/rvs-22-3-68f2.jpg" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+										</div>
+			</div>
+			<button type="button" class="figure_toggle_btn">ALL FIGURES</button>
+		</div>
+	</div>
+
+
+
+
+
+	<script>
+
+	function error_change(obj) {	
+		var src = obj.getAttribute('src');
+		var _fileLenth = src.length;
+		var _lastDot = src.lastIndexOf('.');
+
+		var ext = src.substring(_lastDot, _fileLenth);
+		var ext = ext.substring(1);
+
+		var file_name = src.substring(0, _lastDot);
+
+		switch(ext) {
+			case "png":
+				obj.setAttribute('src', file_name + ".PNG");
+				break;
+			case "PNG":
+				obj.setAttribute('src', file_name + ".gif");
+				break;
+			case "gif":
+				obj.setAttribute('src', file_name + ".GIF");
+				break;
+			case "GIF":
+				obj.setAttribute('src', file_name + ".jpg");
+				break;
+			case "jpg":
+				obj.setAttribute('src', file_name + ".JPG");
+				break;
+			case "JPG":
+				obj.setAttribute('src', file_name + ".jpeg");
+				break;
+			case "jpeg":
+				obj.setAttribute('src', file_name + ".JPEG");
+				break;
+			case "JPEG":
+				break;
+			default:
+				obj.setAttribute('src', file_name + ".png");
+		}
+
+	}
+
+	</script>
+
+	<script type="text/javascript" src="https://www.m2-pi.com/script/table_viewer.js?t=20260810173141"></script>
+	<link rel="stylesheet" href="https://www.m2-pi.com/css/image-table.css?t=20260810173141">
+	<style>
+
+		#table-image-container table thead tr {background:#CDE4F8;}
+		#table-image-container table tbody tr {background:#ffffff;}
+		#table-image-container table th,table table td { padding:5px; word-break:keep-all; }
+
+	</style>
+
+	<div class="image_table_wrap">
+		<div class="image_table_progress_wrap dp_flex jc_sb">
+			<div class="dp_flex_wauto">
+				<!--div class="image_table_progress dp_flex al_c jc_c">
+					<div class="dp_flex_wauto al_c">
+						<button id="zoom-out" class="btn btn-secondary">축소</button>
+						<div class="progress" id="progress">
+							<div class="progress-bar" id="progress-bar"></div>
+						</div>
+						<button id="zoom-in" class="btn btn-primary">확대</button>
+					</div>
+				</div-->
+				<div class="table_top_title">Quantifying the Prevalence of Acute Vestibular Neuritis through Big Data Analysis</div>
+			</div>
+			<div class="table_close_btn dp_flex_wato">
+				<button type="button" class="close"></button>
+			</div>
+		</div>
+		<div class="dp_flex jc_sb h100p">
+			<div class="table-image-container-wrap">
+				<div id="table-image-container" class="dp_flex_wauto al_c jc_c">
+
+					<div>
+					<table rules="groups" frame="hsides">
+<thead><tr>
+<th align="center" valign="middle" rowspan="2" colspan="3">Case</th>
+<th align="center" valign="middle" colspan="8">Year<hr/></th>
+</tr><tr>
+<th align="center" valign="middle">2009</th>
+<th align="center" valign="middle">2010</th>
+<th align="center" valign="middle">2011</th>
+<th align="center" valign="middle">2012</th>
+<th align="center" valign="middle">2013</th>
+<th align="center" valign="middle">2014</th>
+<th align="center" valign="middle">2015</th>
+<th align="center" valign="middle">2016</th>
+</tr></thead>
+<tbody>
+<tr>
+<td valign="top" align="left" colspan="3">Case 1-1</td>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left"/>
+<td valign="top" align="left">Case 1</td>
+<td valign="top" align="left">Diagnosis</td>
+<td valign="top" align="center">2.277</td>
+<td valign="top" align="center">2.609</td>
+<td valign="top" align="center">2.847</td>
+<td valign="top" align="center">3.32</td>
+<td valign="top" align="center">3.392</td>
+<td valign="top" align="center">3.373</td>
+<td valign="top" align="center">3.452</td>
+<td valign="top" align="center">3.422</td>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Case 2</td>
+<td valign="top" align="left">Medicine</td>
+<td valign="top" align="center">2.180</td>
+<td valign="top" align="center">2.492</td>
+<td valign="top" align="center">2.699</td>
+<td valign="top" align="center">3.153</td>
+<td valign="top" align="center">3.080</td>
+<td valign="top" align="center">3.192</td>
+<td valign="top" align="center">3.274</td>
+<td valign="top" align="center">3.251</td>
+</tr>
+<tr>
+<td valign="top" align="left">%</td>
+<td valign="top" align="center">95.74</td>
+<td valign="top" align="center">95.52</td>
+<td valign="top" align="center">94.80</td>
+<td valign="top" align="center">94.97</td>
+<td valign="top" align="center">90.79</td>
+<td valign="top" align="center">94.63</td>
+<td valign="top" align="center">94.84</td>
+<td valign="top" align="center">95.00</td>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Case 3</td>
+<td valign="top" align="left">Caloric test</td>
+<td valign="top" align="center">0.224</td>
+<td valign="top" align="center">0.216</td>
+<td valign="top" align="center">0.190</td>
+<td valign="top" align="center">0.263</td>
+<td valign="top" align="center">0.255</td>
+<td valign="top" align="center">0.298</td>
+<td valign="top" align="center">0.267</td>
+<td valign="top" align="center">0.295</td>
+</tr>
+<tr>
+<td valign="top" align="left">%</td>
+<td valign="top" align="center">9.84</td>
+<td valign="top" align="center">8.28</td>
+<td valign="top" align="center">6.67</td>
+<td valign="top" align="center">7.92</td>
+<td valign="top" align="center">7.50</td>
+<td valign="top" align="center">8.83</td>
+<td valign="top" align="center">7.73</td>
+<td valign="top" align="center">8.62</td>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Case 4</td>
+<td valign="top" align="left">Medicine and caloric test</td>
+<td valign="top" align="center">0.214</td>
+<td valign="top" align="center">0.210</td>
+<td valign="top" align="center">0.182</td>
+<td valign="top" align="center">0.251</td>
+<td valign="top" align="center">0.241</td>
+<td valign="top" align="center">0.282</td>
+<td valign="top" align="center">0.248</td>
+<td valign="top" align="center">0.282</td>
+</tr>
+<tr>
+<td valign="top" align="left">%</td>
+<td valign="top" align="center">9.40</td>
+<td valign="top" align="center">8.05</td>
+<td valign="top" align="center">6.39</td>
+<td valign="top" align="center">7.56</td>
+<td valign="top" align="center">7.10</td>
+<td valign="top" align="center">8.36</td>
+<td valign="top" align="center">7.18</td>
+<td valign="top" align="center">8.24</td>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Case 5</td>
+<td valign="top" align="left">Medicine or caloric test</td>
+<td valign="top" align="center">2.180</td>
+<td valign="top" align="center">2.492</td>
+<td valign="top" align="center">2.699</td>
+<td valign="top" align="center">3.153</td>
+<td valign="top" align="center">3.080</td>
+<td valign="top" align="center">3.192</td>
+<td valign="top" align="center">3.274</td>
+<td valign="top" align="center">3.251</td>
+</tr>
+<tr>
+<td valign="top" align="left">%</td>
+<td valign="top" align="center">95.74</td>
+<td valign="top" align="center">95.52</td>
+<td valign="top" align="center">94.80</td>
+<td valign="top" align="center">94.97</td>
+<td valign="top" align="center">90.79</td>
+<td valign="top" align="center">94.63</td>
+<td valign="top" align="center">94.84</td>
+<td valign="top" align="center">95.00</td>
+</tr>
+<tr>
+<td valign="top" align="left" colspan="3">Case 1-2</td>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left"/>
+<td valign="top" align="left">Case 1</td>
+<td valign="top" align="left">Diagnosis</td>
+<td valign="top" align="center">0.915</td>
+<td valign="top" align="center">0.978</td>
+<td valign="top" align="center">1.113</td>
+<td valign="top" align="center">1.315</td>
+<td valign="top" align="center">1.303</td>
+<td valign="top" align="center">1.256</td>
+<td valign="top" align="center">1.350</td>
+<td valign="top" align="center">1.261</td>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Case 2</td>
+<td valign="top" align="left">Medicine</td>
+<td valign="top" align="center">0.892</td>
+<td valign="top" align="center">0.929</td>
+<td valign="top" align="center">1.066</td>
+<td valign="top" align="center">1.251</td>
+<td valign="top" align="center">1.202</td>
+<td valign="top" align="center">1.200</td>
+<td valign="top" align="center">1.293</td>
+<td valign="top" align="center">1.199</td>
+</tr>
+<tr>
+<td valign="top" align="left">%</td>
+<td valign="top" align="center">97.49</td>
+<td valign="top" align="center">94.99</td>
+<td valign="top" align="center">95.78</td>
+<td valign="top" align="center">95.13</td>
+<td valign="top" align="center">92.29</td>
+<td valign="top" align="center">95.54</td>
+<td valign="top" align="center">95.78</td>
+<td valign="top" align="center">95.08</td>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Case 3</td>
+<td valign="top" align="left">Caloric test</td>
+<td valign="top" align="center">0.109</td>
+<td valign="top" align="center">0.096</td>
+<td valign="top" align="center">0.080</td>
+<td valign="top" align="center">0.123</td>
+<td valign="top" align="center">0.119</td>
+<td valign="top" align="center">0.136</td>
+<td valign="top" align="center">0.136</td>
+<td valign="top" align="center">0.150</td>
+</tr>
+<tr>
+<td valign="top" align="left">%</td>
+<td valign="top" align="center">11.91</td>
+<td valign="top" align="center">9.82</td>
+<td valign="top" align="center">7.19</td>
+<td valign="top" align="center">9.35</td>
+<td valign="top" align="center">9.11</td>
+<td valign="top" align="center">10.83</td>
+<td valign="top" align="center">10.07</td>
+<td valign="top" align="center">11.90</td>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Case 4</td>
+<td valign="top" align="left">Medicine and caloric test</td>
+<td valign="top" align="center">0.106</td>
+<td valign="top" align="center">0.093</td>
+<td valign="top" align="center">0.078</td>
+<td valign="top" align="center">0.118</td>
+<td valign="top" align="center">0.115</td>
+<td valign="top" align="center">0.133</td>
+<td valign="top" align="center">0.129</td>
+<td valign="top" align="center">0.142</td>
+</tr>
+<tr>
+<td valign="top" align="left">%</td>
+<td valign="top" align="center">11.58</td>
+<td valign="top" align="center">9.51</td>
+<td valign="top" align="center">7.01</td>
+<td valign="top" align="center">8.97</td>
+<td valign="top" align="center">8.79</td>
+<td valign="top" align="center">10.59</td>
+<td valign="top" align="center">9.56</td>
+<td valign="top" align="center">11.26</td>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Case 5</td>
+<td valign="top" align="left">Medicine or caloric test</td>
+<td valign="top" align="center">0.892</td>
+<td valign="top" align="center">0.929</td>
+<td valign="top" align="center">1.066</td>
+<td valign="top" align="center">1.251</td>
+<td valign="top" align="center">1.202</td>
+<td valign="top" align="center">1.200</td>
+<td valign="top" align="center">1.293</td>
+<td valign="top" align="center">1.199</td>
+</tr>
+<tr>
+<td valign="top" align="left">%</td>
+<td valign="top" align="center">97.49</td>
+<td valign="top" align="center">94.99</td>
+<td valign="top" align="center">95.78</td>
+<td valign="top" align="center">95.13</td>
+<td valign="top" align="center">92.29</td>
+<td valign="top" align="center">95.54</td>
+<td valign="top" align="center">95.78</td>
+<td valign="top" align="center">95.08</td>
+</tr>
+</tbody></table><table rules="groups" frame="hsides">
+<thead><tr>
+<th align="center" valign="middle" rowspan="2" colspan="3">Case</th>
+<th align="center" valign="middle" colspan="10">Year<hr/></th>
+</tr><tr>
+<th align="center" valign="middle">2009</th>
+<th align="center" valign="middle">2010</th>
+<th align="center" valign="middle">2011</th>
+<th align="center" valign="middle">2012</th>
+<th align="center" valign="middle">2013</th>
+<th align="center" valign="middle">2014</th>
+<th align="center" valign="middle">2015</th>
+<th align="center" valign="middle">2016</th>
+<th align="center" valign="middle">Total</th>
+<th align="center" valign="middle">p-value</th>
+</tr></thead>
+<tbody>
+<tr>
+<td valign="top" align="left" colspan="3">Sex</td>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Male</td>
+<td valign="top" align="center">1</td>
+<td valign="top" align="center">665 (2.69)</td>
+<td valign="top" align="center">759 (3.07)</td>
+<td valign="top" align="center">868 (3.52)</td>
+<td valign="top" align="center">1,007 (4.08)</td>
+<td valign="top" align="center">1,042 (4.22)</td>
+<td valign="top" align="center">1,025 (4.15)</td>
+<td valign="top" align="center">1,054 (4.27)</td>
+<td valign="top" align="center">1,077 (4.36)</td>
+<td valign="top" align="center">7,497 (30.36)</td>
+<td valign="top" align="center">＜0.001</td>
+</tr>
+<tr>
+<td valign="top" align="center">5</td>
+<td valign="top" align="center">632 (2.79)</td>
+<td valign="top" align="center">719 (3.17)</td>
+<td valign="top" align="center">813 (3.58)</td>
+<td valign="top" align="center">956 (4.21)</td>
+<td valign="top" align="center">929 (4.09)</td>
+<td valign="top" align="center">959 (4.23)</td>
+<td valign="top" align="center">986 (4.35)</td>
+<td valign="top" align="center">1,014 (4.47)</td>
+<td valign="top" align="center">6,840 (30.16)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Female</td>
+<td valign="top" align="center">1</td>
+<td valign="top" align="center">1,612 (6.53)</td>
+<td valign="top" align="center">1,850 (7.49)</td>
+<td valign="top" align="center">1,979 (8.01)</td>
+<td valign="top" align="center">2,313 (9.37)</td>
+<td valign="top" align="center">2,350 (9.52)</td>
+<td valign="top" align="center">2,348 (9.51)</td>
+<td valign="top" align="center">2,398 (9.71)</td>
+<td valign="top" align="center">2,345 (9.50)</td>
+<td valign="top" align="center">17,195 (69.64)</td>
+<td valign="top" align="center">＜0.001</td>
+</tr>
+<tr>
+<td valign="top" align="center">5</td>
+<td valign="top" align="center">1,548 (6.83)</td>
+<td valign="top" align="center">1,773 (7.82)</td>
+<td valign="top" align="center">1,886 (8.32)</td>
+<td valign="top" align="center">2,197 (9.69)</td>
+<td valign="top" align="center">2,151 (9.48)</td>
+<td valign="top" align="center">2,233 (9.85)</td>
+<td valign="top" align="center">2,288 (10.09)</td>
+<td valign="top" align="center">2,237 (9.86)</td>
+<td valign="top" align="center">15,841 (69.84)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left" colspan="3">Age (yr)</td>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Under 19</td>
+<td valign="top" align="center">1</td>
+<td valign="top" align="center">76(0.31)</td>
+<td valign="top" align="center">87 (0.35)</td>
+<td valign="top" align="center">94 (0.38)</td>
+<td valign="top" align="center">91 (0.37)</td>
+<td valign="top" align="center">94 (0.38)</td>
+<td valign="top" align="center">93 (0.38)</td>
+<td valign="top" align="center">80 (0.32)</td>
+<td valign="top" align="center">114 (0.46)</td>
+<td valign="top" align="center">729 (2.95)</td>
+<td valign="top" align="center">＜0.001</td>
+</tr>
+<tr>
+<td valign="top" align="center">5</td>
+<td valign="top" align="center">66 (0.29)</td>
+<td valign="top" align="center">85 (0.37)</td>
+<td valign="top" align="center">83 (0.37)</td>
+<td valign="top" align="center">86 (0.38)</td>
+<td valign="top" align="center">81(0.36)</td>
+<td valign="top" align="center">88 (0.39)</td>
+<td valign="top" align="center">67 (0.30)</td>
+<td valign="top" align="center">110 (0.48)</td>
+<td valign="top" align="center">617 (2.72)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">20–29</td>
+<td valign="top" align="center">1</td>
+<td valign="top" align="center">95 (0.38)</td>
+<td valign="top" align="center">105 (0.43)</td>
+<td valign="top" align="center">117 (0.47)</td>
+<td valign="top" align="center">127 (0.51)</td>
+<td valign="top" align="center">139 (0.56)</td>
+<td valign="top" align="center">126 (0.51)</td>
+<td valign="top" align="center">132 (0.53)</td>
+<td valign="top" align="center">145 (0.59)</td>
+<td valign="top" align="center">986 (3.99)</td>
+<td valign="top" align="center">0.123</td>
+</tr>
+<tr>
+<td valign="top" align="center">5</td>
+<td valign="top" align="center">87 (0.38)</td>
+<td valign="top" align="center">94 (0.41)</td>
+<td valign="top" align="center">106 (0.47)</td>
+<td valign="top" align="center">120 (0.53)</td>
+<td valign="top" align="center">115.5 (0.51)</td>
+<td valign="top" align="center">116 (0.51)</td>
+<td valign="top" align="center">120 (0.53)</td>
+<td valign="top" align="center">132 (0.58)</td>
+<td valign="top" align="center">852 (3.76)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">30–39</td>
+<td valign="top" align="center">1</td>
+<td valign="top" align="center">220 (0.89)</td>
+<td valign="top" align="center">240 (0.97)</td>
+<td valign="top" align="center">262 (1.06)</td>
+<td valign="top" align="center">339 (1.37)</td>
+<td valign="top" align="center">309 (1.25)</td>
+<td valign="top" align="center">330 (1.34)</td>
+<td valign="top" align="center">270 (1.09)</td>
+<td valign="top" align="center">278 (1.13)</td>
+<td valign="top" align="center">2,248 (9.10)</td>
+<td valign="top" align="center">0.015</td>
+</tr>
+<tr>
+<td valign="top" align="center">5</td>
+<td valign="top" align="center">208 (0.92)</td>
+<td valign="top" align="center">231 (1.02)</td>
+<td valign="top" align="center">247 (1.09)</td>
+<td valign="top" align="center">311 (1.37)</td>
+<td valign="top" align="center">278 (1.23)</td>
+<td valign="top" align="center">304 (1.34)</td>
+<td valign="top" align="center">250 (1.10)</td>
+<td valign="top" align="center">259 (1.14)</td>
+<td valign="top" align="center">2,003 (8.83)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">40–49</td>
+<td valign="top" align="center">1</td>
+<td valign="top" align="center">364 (1.47)</td>
+<td valign="top" align="center">423 (1.71)</td>
+<td valign="top" align="center">457 (1.85)</td>
+<td valign="top" align="center">464 (1.88)</td>
+<td valign="top" align="center">512 (2.07)</td>
+<td valign="top" align="center">516 (2.09)</td>
+<td valign="top" align="center">465 (1.88)</td>
+<td valign="top" align="center">489 (1.98)</td>
+<td valign="top" align="center">3,690 (14.94)</td>
+<td valign="top" align="center">0.001</td>
+</tr>
+<tr>
+<td valign="top" align="center">5</td>
+<td valign="top" align="center">344 (1.52)</td>
+<td valign="top" align="center">403 (1.78)</td>
+<td valign="top" align="center">431 (1.90)</td>
+<td valign="top" align="center">436 (1.92)</td>
+<td valign="top" align="center">447 (1.97)</td>
+<td valign="top" align="center">479 (2.11)</td>
+<td valign="top" align="center">442 (1.95)</td>
+<td valign="top" align="center">459 (2.02)</td>
+<td valign="top" align="center">3,329 (14.68)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">50–59</td>
+<td valign="top" align="center">1</td>
+<td valign="top" align="center">436 (1.77)</td>
+<td valign="top" align="center">507 (2.05)</td>
+<td valign="top" align="center">554 (2.24)</td>
+<td valign="top" align="center">729 (2.95)</td>
+<td valign="top" align="center">717 (2.90)</td>
+<td valign="top" align="center">686 (2.78)</td>
+<td valign="top" align="center">816 (3.30)</td>
+<td valign="top" align="center">745 (3.02)</td>
+<td valign="top" align="center">5,190 (21.02)</td>
+<td valign="top" align="center">0.022</td>
+</tr>
+<tr>
+<td valign="top" align="center">5</td>
+<td valign="top" align="center">422 (1.86)</td>
+<td valign="top" align="center">486 (2.14)</td>
+<td valign="top" align="center">522 (2.30)</td>
+<td valign="top" align="center">688 (3.03)</td>
+<td valign="top" align="center">656 (2.89)</td>
+<td valign="top" align="center">643 (2.83)</td>
+<td valign="top" align="center">771 (3.40)</td>
+<td valign="top" align="center">709 (3.13)</td>
+<td valign="top" align="center">4,773 (21.04)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">60–69</td>
+<td valign="top" align="center">1</td>
+<td valign="top" align="center">517 (2.09)</td>
+<td valign="top" align="center">558 (2.26)</td>
+<td valign="top" align="center">611 (2.47)</td>
+<td valign="top" align="center">713 (2.89)</td>
+<td valign="top" align="center">705 (2.86)</td>
+<td valign="top" align="center">693 (2.81)</td>
+<td valign="top" align="center">711 (2.88)</td>
+<td valign="top" align="center">753 (3.05)</td>
+<td valign="top" align="center">5,261 (21.31)</td>
+<td valign="top" align="center">0.107</td>
+</tr>
+<tr>
+<td valign="top" align="center">5</td>
+<td valign="top" align="center">509 (2.24)</td>
+<td valign="top" align="center">531 (2.34)</td>
+<td valign="top" align="center">586 (2.58)</td>
+<td valign="top" align="center">685 (3.02)</td>
+<td valign="top" align="center">653.5 (2.88)</td>
+<td valign="top" align="center">666 (2.94)</td>
+<td valign="top" align="center">677 (2.98)</td>
+<td valign="top" align="center">714 (3.15)</td>
+<td valign="top" align="center">4,918 (21.68)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">70–79</td>
+<td valign="top" align="center">1</td>
+<td valign="top" align="center">448 (1.81)</td>
+<td valign="top" align="center">543 (2.2)</td>
+<td valign="top" align="center">606 (2.45)</td>
+<td valign="top" align="center">661 (2.68)</td>
+<td valign="top" align="center">691 (2.80)</td>
+<td valign="top" align="center">726 (2.94)</td>
+<td valign="top" align="center">725 (2.94)</td>
+<td valign="top" align="center">656 (2.66)</td>
+<td valign="top" align="center">5,056 (20.48)</td>
+<td valign="top" align="center">0.236</td>
+</tr>
+<tr>
+<td valign="top" align="center">5</td>
+<td valign="top" align="center">433 (1.91)</td>
+<td valign="top" align="center">520 (2.29)</td>
+<td valign="top" align="center">589 (2.60)</td>
+<td valign="top" align="center">640 (2.82)</td>
+<td valign="top" align="center">657.25 (2.90)</td>
+<td valign="top" align="center">698 (3.08)</td>
+<td valign="top" align="center">702 (3.10)</td>
+<td valign="top" align="center">635 (2.80)</td>
+<td valign="top" align="center">4,772 (21.04)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="2"/>
+<td valign="top" align="left" rowspan="2">Over 80</td>
+<td valign="top" align="center">1</td>
+<td valign="top" align="center">121 (0.49)</td>
+<td valign="top" align="center">146 (0.59)</td>
+<td valign="top" align="center">146 (0.59)</td>
+<td valign="top" align="center">196 (0.79)</td>
+<td valign="top" align="center">225 (0.91)</td>
+<td valign="top" align="center">203 (0.82)</td>
+<td valign="top" align="center">253 (1.02)</td>
+<td valign="top" align="center">242 (0.98)</td>
+<td valign="top" align="center">1,532 (6.20)</td>
+<td valign="top" align="center">0.560</td>
+</tr>
+<tr>
+<td valign="top" align="center">5</td>
+<td valign="top" align="center">111 (0.49)</td>
+<td valign="top" align="center">142 (0.63)</td>
+<td valign="top" align="center">135 (0.60)</td>
+<td valign="top" align="center">187 (0.82)</td>
+<td valign="top" align="center">191.25 (0.84)</td>
+<td valign="top" align="center">198 (0.87)</td>
+<td valign="top" align="center">245 (1.08)</td>
+<td valign="top" align="center">233 (1.03)</td>
+<td valign="top" align="center">1,417 (6.25)</td>
+<td valign="top" align="center"/>
+</tr>
+</tbody></table><table rules="groups" frame="hsides">
+<thead><tr>
+<th align="center" valign="middle">Year</th>
+<th align="center" valign="middle">Histamine</th>
+<th align="center" valign="middle">Steroid</th>
+<th align="center" valign="middle">Antiemetic</th>
+<th align="center" valign="middle">Benzodiazepine</th>
+<th align="center" valign="middle">All types</th>
+<th align="center" valign="middle">Case 1-1</th>
+</tr></thead>
+<tbody>
+<tr>
+<td valign="top" align="center">2009</td>
+<td valign="top" align="center">1.982 (87.04)</td>
+<td valign="top" align="center">0.897 (39.39)</td>
+<td valign="top" align="center">0.003 (0.13)</td>
+<td valign="top" align="center">1.619 (71.10)</td>
+<td valign="top" align="center">2.180 (95.74)</td>
+<td valign="top" align="center">2.277</td>
+</tr>
+<tr>
+<td valign="top" align="center">2010</td>
+<td valign="top" align="center">2.242 (85.93)</td>
+<td valign="top" align="center">1.065 (40.82)</td>
+<td valign="top" align="center">0.009 (0.34)</td>
+<td valign="top" align="center">1.842 (70.60)</td>
+<td valign="top" align="center">2.492 (95.52)</td>
+<td valign="top" align="center">2.609</td>
+</tr>
+<tr>
+<td valign="top" align="center">2011</td>
+<td valign="top" align="center">2.423 (85.11)</td>
+<td valign="top" align="center">1.188 (41.73)</td>
+<td valign="top" align="center">0.006 (0.21)</td>
+<td valign="top" align="center">2.009 (70.57)</td>
+<td valign="top" align="center">2.699 (94.80)</td>
+<td valign="top" align="center">2.847</td>
+</tr>
+<tr>
+<td valign="top" align="center">2012</td>
+<td valign="top" align="center">2.800 (84.34)</td>
+<td valign="top" align="center">1.435 (43.22)</td>
+<td valign="top" align="center">0.019 (0.57)</td>
+<td valign="top" align="center">2.324 (70.00)</td>
+<td valign="top" align="center">3.153 (94.97)</td>
+<td valign="top" align="center">3.320</td>
+</tr>
+<tr>
+<td valign="top" align="center">2013</td>
+<td valign="top" align="center">2.770 (81.66)</td>
+<td valign="top" align="center">1.483 (43.72)</td>
+<td valign="top" align="center">0.021 (0.62)</td>
+<td valign="top" align="center">2.233 (65.83)</td>
+<td valign="top" align="center">3.080 (90.80)</td>
+<td valign="top" align="center">3.392</td>
+</tr>
+<tr>
+<td valign="top" align="center">2014</td>
+<td valign="top" align="center">2.890 (85.68)</td>
+<td valign="top" align="center">1.627 (48.24)</td>
+<td valign="top" align="center">0.023 (0.68)</td>
+<td valign="top" align="center">2.275 (67.45)</td>
+<td valign="top" align="center">3.192 (94.63)</td>
+<td valign="top" align="center">3.373</td>
+</tr>
+<tr>
+<td valign="top" align="center">2015</td>
+<td valign="top" align="center">2.968 (85.98)</td>
+<td valign="top" align="center">1.680 (48.67)</td>
+<td valign="top" align="center">0.036 (1.04)</td>
+<td valign="top" align="center">2.324 (67.32)</td>
+<td valign="top" align="center">3.274 (94.84)</td>
+<td valign="top" align="center">3.452</td>
+</tr>
+<tr>
+<td valign="top" align="center">2016</td>
+<td valign="top" align="center">2.949 (86.18)</td>
+<td valign="top" align="center">1.485 (43.40)</td>
+<td valign="top" align="center">0.011 (0.32)</td>
+<td valign="top" align="center">2.230 (65.17)</td>
+<td valign="top" align="center">3.251 (95.00)</td>
+<td valign="top" align="center">3.422</td>
+</tr>
+</tbody></table>					</div>
+
+
+				</div>
+
+				<div class="table_arrow">
+					<button type="button" class="prev"></button>
+					<button type="button" class="next"></button>
+				</div>
+			</div>
+			<div class="table_content">
+							<div>
+					<strong>Table 1.</strong> Distribution of patients/100,000 with acute vestibular neuritis by each case
+
+					<p style="margin-top:20px;">
+											</p>
+
+				</div>
+							<div>
+					<strong>Table 2.</strong> Demographic information on acute vestibular neuritis patients by case from 2009 to 2016 in Korea
+
+					<p style="margin-top:20px;">
+						<fn xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="ko"><p>Values are presented as number (%).</p></fn>					</p>
+
+				</div>
+							<div>
+					<strong>Table 3.</strong> Distribution of patients/100,000 prescribed at least once since initial diagnosis of each medicine
+
+					<p style="margin-top:20px;">
+						<fn xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="ko"><p>Values are presented as number (%).</p>
+<p>Case 1-1: diagnosis code (H81.2, H81.8, and H81.9) occurring 2 times within 1 month.</p></fn>					</p>
+
+				</div>
+							<button type="button" class="info"></button>
+			</div>
+		</div>
+		<div class="table_bottom_gallery">
+			<div class="table_gallery_wrap">
+				<div class="dp_flex">
+										<!--div>
+						<h3>Table 1.</h3>
+						<button type="button" class="table_gallery_button"><img src="../upload/thumbnails/t1-rvs-22-3-68" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+										<!--div>
+						<h3>Table 2.</h3>
+						<button type="button" class="table_gallery_button"><img src="../upload/thumbnails/t2-rvs-22-3-68" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+										<!--div>
+						<h3>Table 3.</h3>
+						<button type="button" class="table_gallery_button"><img src="../upload/thumbnails/t3-rvs-22-3-68" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+																	<div>
+								<h3>Table 1.</h3>
+								<button type="button" class="table_gallery_button" data-index="0">
+									<img src="../upload/thumbnails/t1-rvs-22-3-68.png" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+													<div>
+								<h3>Table 2.</h3>
+								<button type="button" class="table_gallery_button" data-index="1">
+									<img src="../upload/thumbnails/t2-rvs-22-3-68.png" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+													<div>
+								<h3>Table 3.</h3>
+								<button type="button" class="table_gallery_button" data-index="2">
+									<img src="../upload/thumbnails/t3-rvs-22-3-68.png" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+										</div>
+			</div>
+			<button type="button" class="table_toggle_btn">ALL TABLES</button>
+		</div>
+	</div>
+
+
+	<script type="text/javascript">
+	
+	jQuery(function($) {
+		
+		var useragt = navigator.userAgent.toLowerCase();
+		var target_url = location.href;
+
+		var fig_ck = new Array();
+		$("a[name='figLink']").each(function() {
+			var figName = $(this)[0].hash;
+			
+			//처음 1회 실행
+			if(!fig_ck[figName]) {
+				
+				fig_ck[figName] = true;
+			
+				//Fig Panel 레이아웃 수정
+				var figPanel = $(figName).parent();
+				var figPanel_ch = figPanel.children();
+
+				figPanel.append("<span></span>");
+
+				figPanel_ch.each(function(){
+					if($(this)[0].nodeName=="A") {
+						figPanel.prepend($(this));
+					} else if($(this)[0].nodeName=="IMG") {
+						//figPanel.eq(1)($(this));
+					} else if($(this)[0].nodeName=="B") {
+						figPanel.children().last().prepend($(this));
+					} else if($(this)[0].nodeName=="DIV") {
+						figPanel.children().last().append('&nbsp;' + $(this)[0].innerHTML);
+						$(this).remove();
+					}  else {
+						figPanel.children().last().append($(this));
+					}
+				});
+
+				figPanel.append("<a href=\"./Figure.php?xn=rvs-22-3-68.xml&article_dir=&id="+figName.replace('#','')+"&mode=export\" class='download'>Download Figure <img src='../image/icon_download.png' alt='Download Figure'></a>");
+
+				//Fig Panel 위치 이동
+				$(this)[0].parentNode.append($(figName)[0].parentNode);
+			}
+		});
+
+		var table_ck = new Array();
+		$("a[name='tableLink']").each(function() {
+			var tableName = $(this)[0].hash;
+
+			//처음 1회 실행
+			if(!table_ck[tableName]) {
+
+				table_ck[tableName] = true;
+
+				//Table Panel 레이아웃 수정
+				var tablePanel = $(tableName).parent();
+				var tablePanel_ch = tablePanel.children();
+
+				tablePanel_ch.each(function(){
+					if($(this)[0].nodeName=="TABLE") {
+						$(this).wrap("<div class='table' style='cursor:pointer;'></div>");
+					}
+				});
+
+				tablePanel.append("<a href=\"./Table.php?xn=rvs-22-3-68.xml&article_dir=&id="+tableName.replace('#','')+"&mode=export\" class='download'>Download Table <img src='../image/icon_download.png' alt='Download Table'></a>");
+				
+				//Table Panel 위치 이동
+				$(this)[0].parentNode.append($(tableName)[0].parentNode);
+			
+			}
+		});
+
+		//Article tab clcik
+		$(".articleMenu ul.menu").on("click", 'li', function(){
+
+			$("#m_tab")[0].innerHTML = $(this)[0].innerHTML;
+
+			if($(this).index()==0) $("ul.conMenu").css({"display": ""});
+			else $("ul.conMenu").css({"display": "none"});
+
+			$(this).siblings().removeClass("on");
+			$(this).addClass("on");
+				
+			$(".articleCon").css({"height": "0","overflow":"hidden"});
+			$(".articleCon")[$(this).index()].style.height="";
+			
+			if($(this).index()==4) {
+				//chartmetrics1.render();
+				//chartmetrics1 ={};
+				
+				//chartmetrics2.render();
+				//chartmetrics2 ={};
+				
+				//chartmetrics3.render();
+				//chartmetrics3 ={};
+			}
+			
+
+			
+
+		});
+
+		//Figure & Data
+		var fig_array = new Array();
+		$(".panel").each(function() {
+			const $data = $(this).clone();
+
+			if($data[0].className=="fig panel"){
+				
+				$data.children().each(function() {
+					if($(this)[0].nodeName=="A") {
+					} else if($(this)[0].nodeName=="IMG") {
+						$("dl.figure dd ul").append("<li></li>"); 
+					} else if($(this)[0].nodeName=="B") {
+					} else if($(this)[0].nodeName=="DIV") {
+					}  else {
+					}
+				});
+			}
+
+			if($data[0].className=="fig panel" || $data[0].className=="table-wrap panel" || $data[0].className=="panel") {
+				$(".articleCon")[1].append($data[0]);
+			}
+
+		});
+		
+		//References
+		$("li[name='jats-ref-pub']").each(function() {
+			const $reference = $(this).clone();
+			$("div#a_references ul.reference").append($reference[0]); 
+		});
+
+
+
+		$('.fig.panel img').on('click', function() {
+			window.name = "0531_955";
+			var fid = $(this).prev('a').attr('id');
+			var viewer_fid_array = fid.split('-');
+			var viewer_fid = viewer_fid_array[0];
+			var viewer_data_index_value = (viewer_fid.match(/\d+/)[0]-1);
+
+			if(useragt.match(/kakaotalk/i)){
+
+				$('.image_figure_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}else{
+
+				$('.image_figure_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}
+		});
+
+		$('.figure_slide img').on('click', function() {
+			var viewer_data_index_value = $(this).attr('alt');
+			$('.image_figure_wrap').addClass('on');
+			const buttonToClick = document.querySelector('button.figure_gallery_button[data-index="'+viewer_data_index_value+'"]');
+			if (buttonToClick) {
+				buttonToClick.click();
+			}
+		});
+
+		$('.table-wrap.panel .table').on('click', function() {
+
+			var tid = $(this).closest('.table-wrap.panel').find('a').first().attr('id');
+			var viewer_tid_array = tid.split('-');
+			var viewer_tid = viewer_tid_array[0];
+			var viewer_data_index_value = (viewer_tid.match(/\d+/)[0]-1);
+
+			if(useragt.match(/kakaotalk/i)){
+
+				$('.image_table_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button.figure_gallery_button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}else{
+
+				$('.image_table_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button.table_gallery_button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}
+
+		});
+
+
+	});
+
+	function article_email(num) {
+		$("#article_mail").show();
+	}
+
+	function aa_test() {
+		aa_test.render();
+		aa_test ={};
+	}
+
+
+	
+	</script></div>
+<!-- container -->
+
+
+
+<hr />	
+
+<div id="footerWrap">
+	<dl class="allMenu">
+		<dt>
+			<img src="/image/footer_logo.png" alt="Res Vestib Sci : Research in Vestibular Science">
+		</dt>
+		<dd>
+			<ul>
+				<li><a href="/about/" title="About">About</a>
+					<ul>
+					<li><a href="/about/index.php" title="Aims and scope">Aims and scope</a></li>
+<li><a href="/about/about.php" title="About the journal">About the journal</a></li>
+<li><a href="/about/editorial.php" title="Editorial board">Editorial board</a></li>
+<li><a href="/about/management.php" title="Management team">Management team</a></li>
+<li><a href="/about/best_practice.php" title="Best practice">Best practice</a></li>
+<li><a href="/about/contact.php" title="Contact us	">Contact us	</a></li>
+					</ul>
+				</li>
+
+				<li><a href="/articles/archive.php" title="Browse articles">Browse articles&#160;</a>
+					<ul>
+					<li><a href="/articles/archive.php" title="All issues">All issues</a></li>
+<li><a href="/articles/print.php" title="Ahead of print articles">Ahead of print articles</a></li>
+<li><a href="/articles/current.php" title="Current issue">Current issue</a></li>
+<li><a href="/articles/mostread.php" title="Most read articles">Most read articles</a></li>
+<li><a href="/articles/mostcited.php" title="Most cited articles">Most cited articles</a></li>
+<li><a href="/articles/category.php" title="Article category">Article category</a></li>
+<li><a href="/articles/search.php" title="Res Vestib Sci search">Res Vestib Sci search</a></li>
+<li><a href="/articles/author_index.php" title="Author index">Author index</a></li>
+<li><a href="/articles/metrics.php" title="Metrics">Metrics</a></li>
+					</ul>
+				</li>
+
+				<li>
+					<a href="/policy/research_policy.php" title='Publication ethics'>Publication ethics</a>
+					<ul>
+						<li><a href="/policy/ethics.php" >Research & publication ethics</a></li>
+<li><a href="/policy/review.php" >Peer review policy</a></li>
+<li><a href="/policy/access.php" >Copyright & OA policy</a></li>
+<li><a href="/policy/article_sharing.php" >Article sharing policy</a></li>
+<li><a href="/policy/data_archiving.php" >Archiving policy</a></li>
+<li><a href="/policy/data_sharing.php" >Data sharing policy</a></li>
+<li><a href="/policy/preprint.php" >Preprint policy</a></li>
+<li><a href="/policy/advertising.php" >Advertising policy</a></li>
+					</ul>
+				</li>
+				
+				<li><a href="/authors/authors.php" title="For contributors">For contributors&#160;</a>
+					<ul>
+						<li><a href="/authors/authors.php" title="<font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For authors</font>"><font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For authors</font></a></li>
+<li><a href="/authors/authors.php" title="Instructions for authors">Instructions for authors</a></li>
+<li><a href="/authors/checklist.php" title="Author checklist">Author checklist</a></li>
+<li><a href="/authors/copyright_transfer_agreement.php" title="Copyright transfer agreement">Copyright transfer agreement</a></li>
+<li><a href="/authors/conflict_of_interest.php" title="Conflict of interest statement">Conflict of interest statement</a></li>
+<li><a href="/authors/processing_charge.php" title="Article processing charge">Article processing charge</a></li>
+<li><a href="https://submit.e-rvs.org" title="e-Submission">e-Submission</a></li>
+<li><a href="/authors/reviewer.php" title="<font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For reviewers</font>"><font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For reviewers</font></a></li>
+<li><a href="/authors/reviewer.php" title="Instructions for reviewers">Instructions for reviewers</a></li>
+<li><a href="/authors/for_reviewers.php" title="How to become a reviewer">How to become a reviewer</a></li>
+<li><a href="/authors/readership.php" title="<font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For readers</font>"><font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For readers</font></a></li>
+<li><a href="/authors/readership.php" title="Readership">Readership</a></li>
+<li><a href="/authors/subscription.php" title="Subscription">Subscription</a></li>
+<li><a href="/authors/TOCAlerts.php" title="TOC alerts">TOC alerts</a></li>
+					</ul>
+				</li>
+
+			
+			</ul>
+		</dd>
+		<dd class="qrcode"><img src="/image/qrcode.png" alt=""></dd>
+	</dl>
+
+	
+	<div class="footer">&copy; <a href="https://www.vertigo.or.kr/html/?pmode=English"  style="color:#a2a2a2;text-decoration:none;" target="_blank" rel="noopener">Korean Balance Society</a>.
+	
+	<dd class="footer_logo"><a href='https://www.m2-pi.com' target='_blank'><img src="/image/footer_m2pi.png" alt="M2PI"></a></dd>
+	</div>
+	
+	
+</div>
+<!-- //footerWrap -->
+
+</div>
+</body>
+
+<a href="javascript:;" class="top_btn">TOP</a>
+
+</html>
+

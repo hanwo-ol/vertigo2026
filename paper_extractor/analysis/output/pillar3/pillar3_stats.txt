@@ -1,0 +1,5 @@
+=== Pillar 3 요약 ===
+다기관 공동연구: 74편 / 247편 (30.0%)
+2개 이상 전공과 공저: 28편 / 247편
+
+기관 참여 논문 수 상위 5: {'Dankook University': 47, 'Jeonbuk National University': 45, 'Pusan National University Yangsan': 35, 'Konkuk University': 35, 'Chungnam National University': 34}

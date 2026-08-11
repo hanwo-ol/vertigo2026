@@ -1,0 +1,1450 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--[if IE 7]><html xmlns="http://www.w3.org/1999/xhtml" lang="eng" xml:lang="eng" class="ie7"><![endif]-->
+<!--[if IE 8]><html xmlns="http://www.w3.org/1999/xhtml" lang="eng" xml:lang="eng" class="ie8"><![endif]-->
+<!--[if IE 9]><html xmlns="http://www.w3.org/1999/xhtml" lang="eng" xml:lang="eng" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!--><html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="eng" xmlns:mml="http://www.w3.org/1998/Math/MathML"><!--<![endif]-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Optimization of velocity-storage model using human data: a computational modeling study</title>
+<META NAME="Title" CONTENT="Research in Vestibular Science">
+<META NAME="Subject" CONTENT="Research in Vestibular Science">
+<META NAME="Keywords" CONTENT="Research in Vestibular Science, Res Vestib Sci, Res Vestib Sci, Journal">
+<META NAME="Description" CONTENT="">
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, minimum-scale=1.0, user-scalable=no, target-densityDpi=medium-dpi">
+<link rel="shortcut icon" href="/image/icon/favicon.ico">
+<link type="text/css" rel="stylesheet" charset="UTF-8" href="https://translate.googleapis.com/translate_static/css/translateelement.css">
+<link type="text/css" rel="stylesheet" href="/css/rw.css">
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.9.0/jquery.js" integrity="sha512-jymc62HrooU2gWUYX3egHMUklNxdW0gwAG4sdJP+zy1Z3NilGVJFg8VgU3jNknZ2g9BxK76XRyP5K8j64hr+sA==" crossorigin="anonymous"></script>
+<script type="text/javascript" src="/script/user.js?t=20260810201131"></script>
+
+<link rel="stylesheet" href="/flowplayer/skin/minimalist.css">
+<script src="/flowplayer/flowplayer.min.js"></script>
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({ 
+	SVG: { 
+	  scale: 90, 
+	  linebreaks: {
+		automatic: true, 
+		width: "container" 
+	  } 
+	}, 
+	showProcessingMessages: false, 
+	messageStyle: "none"
+  }); 
+
+
+
+function transText(f) {
+	if(!f.term_all.value) return false;
+}
+</script>
+<script type="text/javascript" src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_SVG" integrity="sha512-fbCw+1lkTjrBjDmGo/CdY8BSo0/5CVX3rZUiC+P6GPs8w3rov7Tr9naNMcHWdtU/0hWg0rGkz/fiPwiAIpz7qA==" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RX2FF8Z20H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-RX2FF8Z20H');
+</script>
+<meta name="citation_fulltext_html_url" content="https://www.e-rvs.org/journal/view.php?number=1016"/>
+<meta name="citation_publisher" content="The Korean Balance Society"/>
+<meta name="citation_journal_title" content="Research in Vestibular Science"/>
+<meta name="citation_journal_abbrev" content="Res Vestib Sci"/>
+<meta name="citation_title" content=""/>
+<meta name="citation_author" content="Jeong‑Yoon Choi"/>
+<meta name="citation_author_institution" content=""/>
+<meta name="citation_author_email" content="saideiju@gmail.com"/>
+<meta name="citation_publication_date" content="2026/3/12"/>
+<meta name="citation_volume" content="25"/>
+<meta name="citation_issue" content="1"/>
+<meta name="citation_firstpage" content="27"/>
+<meta name="citation_lastpage" content="37"/>
+<meta name="citation_doi" content="10.21790/rvs.2025.026"/>
+<meta name="dc.identifier" content="doi:10.21790/rvs.2025.026"/>
+<meta name="citation_issn" content="2092-8882">
+<meta name="citation_issn" content="2093-5501">
+<meta name="citation_language" content="English"/>
+<meta name="citation_keywords" content="Vestibular; Velocity-storage; Vestibulo-ocular reflex"/>
+<meta name='citation_reference' content='citation_title=Velocity storage in the vestibulo-ocular reflex arc (VOR); citation_author=T Raphan; citation_author=V Matsuo; citation_author=B Cohen; citation_journal_title=Exp Brain Res; citation_volume=35; citation_issue=35; citation_pages=229-248; citation_date=1979;'/>
+<meta name='citation_reference' content='citation_title=Physiology of peripheral neurons innervating semicircular canals of the squirrel monkey. I. Resting discharge and response to constant angular accelerations; citation_author=JM Goldberg; citation_author=C Fernandez; citation_journal_title=J Neurophysiol; citation_volume=34; citation_issue=34; citation_pages=635-660; citation_date=1971;'/>
+<meta name='citation_reference' content='citation_title=Models for response dynamics of vestibular end organs: a review; citation_author=J Choi; citation_journal_title=Res Vestib Sci; citation_volume=24; citation_issue=24; citation_pages=10-19; citation_date=2025;'/>
+<meta name='citation_reference' content='citation_title=Effects of midline medullary lesions on velocity storage and the vestibulo-ocular reflex; citation_author=E Katz; citation_author=JM Vianney de Jong; citation_author=J Buettner-Ennever; citation_author=B Cohen; citation_journal_title=Exp Brain Res; citation_volume=87; citation_issue=87; citation_pages=505-520; citation_date=1991;'/>
+<meta name='citation_reference' content='citation_title=Control of spatial orientation of the angular vestibuloocular reflex by the nodulus and uvula; citation_author=S Wearne; citation_author=T Raphan; citation_author=B Cohen; citation_journal_title=J Neurophysiol; citation_volume=79; citation_issue=79; citation_pages=2690-2715; citation_date=1998;'/>
+<meta name='citation_reference' content='citation_title=Stimulation of the nodulus and uvula discharges velocity storage in the vestibulo-ocular reflex; citation_author=D Solomon; citation_author=B Cohen; citation_journal_title=Exp Brain Res; citation_volume=102; citation_issue=102; citation_pages=57-68; citation_date=1994;'/>
+<meta name='citation_reference' content='citation_title=The functional significance of velocity storage and its dependence on gravity; citation_author=J Laurens; citation_author=DE Angelaki; citation_journal_title=Exp Brain Res; citation_volume=210; citation_issue=210; citation_pages=407-422; citation_date=2011;'/>
+<meta name='citation_reference' content='citation_title=Dynamic modification of the vestibulo-ocular reflex by the nodulus and uvula; citation_author=W Waespe; citation_author=B Cohen; citation_author=T Raphan; citation_journal_title=Science; citation_volume=228; citation_issue=228; citation_pages=199-202; citation_date=1985;'/>
+<meta name='citation_reference' content='citation_title=Spatial orientation of the angular vestibulo-ocular reflex; citation_author=B Cohen; citation_author=S Wearne; citation_author=M Dai; citation_author=T Raphan; citation_journal_title=J Vestib Res; citation_volume=9; citation_issue=9; citation_pages=163-172; citation_date=1999;'/>
+<meta name='citation_reference' content='citation_title=The nodulus and uvula: source of cerebellar control of spatial orientation of the angular vestibulo-ocular reflex; citation_author=B Cohen; citation_author=P John; citation_author=SB Yakushin; citation_author=J Buettner-Ennever; citation_author=T Raphan; citation_journal_title=Ann N Y Acad Sci; citation_volume=978; citation_issue=978; citation_pages=28-45; citation_date=2002;'/>
+<meta name='citation_reference' content='citation_title=Modeling the vestibulo-ocular reflex of the squirrel monkey during eccentric rotation and roll tilt; citation_author=DM Merfeld; citation_journal_title=Exp Brain Res; citation_volume=106; citation_issue=106; citation_pages=123-134; citation_date=1995;'/>
+<meta name='citation_reference' content='citation_title=Linearity of canal-otolith interaction during eccentric rotation in humans; citation_author=SH Seidman; citation_author=GD Paige; citation_author=RD Tomlinson; citation_author=N Schmitt; citation_journal_title=Exp Brain Res; citation_volume=147; citation_issue=147; citation_pages=29-37; citation_date=2002;'/>
+<meta name='citation_reference' content='citation_title=Humans use internal models to estimate gravity and linear acceleration; citation_author=DM Merfeld; citation_author=L Zupan; citation_author=RJ Peterka; citation_journal_title=Nature; citation_volume=398; citation_issue=398; citation_pages=615-618; citation_date=1999;'/>
+<meta name='citation_reference' content='citation_title=Neurons compute internal models of the physical laws of motion; citation_author=DE Angelaki; citation_author=AG Shaikh; citation_author=AM Green; citation_author=JD Dickman; citation_journal_title=Nature; citation_volume=430; citation_issue=430; citation_pages=560-564; citation_date=2004;'/>
+<meta name='citation_reference' content='citation_title=Computational approaches to spatial orientation: from transfer functions to dynamic Bayesian inference; citation_author=PR MacNeilage; citation_author=N Ganesan; citation_author=DE Angelaki; citation_journal_title=J Neurophysiol; citation_volume=100; citation_issue=100; citation_pages=2981-2996; citation_date=2008;'/>
+<meta name='citation_reference' content='citation_title=Purkinje cells in posterior cerebellar vermis encode motion in an inertial reference frame; citation_author=TA Yakusheva; citation_author=AG Shaikh; citation_author=AM Green; citation_author=PM Blazquez; citation_author=JD Dickman; citation_author=DE Angelaki; citation_journal_title=Neuron; citation_volume=54; citation_issue=54; citation_pages=973-985; citation_date=2007;'/>
+<meta name='citation_reference' content='citation_title=Neural processing of gravitoinertial cues in humans. III. Modeling tilt and translation responses; citation_author=DM Merfeld; citation_author=LH Zupan; citation_journal_title=J Neurophysiol; citation_volume=87; citation_issue=87; citation_pages=819-833; citation_date=2002;'/>
+<meta name='citation_reference' content='citation_title=Linear vertigo in benign paroxysmal positional vertigo: prevalence and mechanism; citation_author=JY Choi; citation_author=YM Park; citation_author=SH Lee; citation_journal_title=Cerebellum; citation_volume=20; citation_issue=20; citation_pages=160-168; citation_date=2021;'/>
+<meta name='citation_reference' content='citation_title=Neural processing of gravito-inertial cues in humans. I. Influence of the semicircular canals following post-rotatory tilt; citation_author=LH Zupan; citation_author=RJ Peterka; citation_author=DM Merfeld; citation_journal_title=J Neurophysiol; citation_volume=84; citation_issue=84; citation_pages=2001-2015; citation_date=2000;'/>
+<meta name='citation_reference' content='citation_title=Neural processing of gravito-inertial cues in humans. II. Influence of the semicircular canals during eccentric rotation; citation_author=DM Merfeld; citation_author=LH Zupan; citation_author=CA Gifford; citation_journal_title=J Neurophysiol; citation_volume=85; citation_issue=85; citation_pages=1648-1660; citation_date=2001;'/>
+<meta name='citation_reference' content='citation_title=The cerebellar nodulus/uvula integrates otolith signals for the translational vestibulo-ocular reflex; citation_author=MF Walker; citation_author=J Tian; citation_author=X Shan; citation_author=RJ Tamargo; citation_author=H Ying; citation_author=DS Zee; citation_journal_title=PLoS One; citation_volume=5; citation_issue=5; citation_pages=; citation_date=2010;'/>
+<meta name='citation_reference' content='citation_title=A comparison of vestibular spatiotemporal tuning in macaque parietoinsular vestibular cortex, ventral intraparietal area, and medial superior temporal area; citation_author=A Chen; citation_author=GC DeAngelis; citation_author=DE Angelaki; citation_journal_title=J Neurosci; citation_volume=31; citation_issue=31; citation_pages=3082-3094; citation_date=2011;'/>
+<meta name='citation_reference' content='citation_title=Objective vs subjective measurements of dark vergence; citation_author=W Jaschinski; citation_author=S Jainta; citation_author=J Hoormann; citation_author=N Walper; citation_journal_title=Ophthalmic Physiol Opt; citation_volume=27; citation_issue=27; citation_pages=85-92; citation_date=2007;'/>
+<meta name='citation_reference' content='citation_title=A Bayesian model of distance perception from ocular convergence; citation_author=P Scarfe; citation_author=PB Hibbard; citation_journal_title=PLoS Comput Biol; citation_volume=21; citation_issue=21; citation_pages=; citation_date=2025;'/>
+<meta name='citation_reference' content='citation_title=Impaired tilt suppression of post-rotatory nystagmus and cross-coupled head-shaking nystagmus in cerebellar lesions: image mapping study; citation_author=SU Lee; citation_author=JY Choi; citation_author=HJ Kim; citation_author=JJ Park; citation_author=DS Zee; citation_author=JS Kim; citation_journal_title=Cerebellum; citation_volume=16; citation_issue=16; citation_pages=95-102; citation_date=2017;'/>
+<meta name='citation_reference' content='citation_title=Nystagmus responses in a group of normal humans during earth-horizontal axis rotation; citation_author=C Wall; citation_author=JM Furman; citation_journal_title=Acta Otolaryngol; citation_volume=108; citation_issue=108; citation_pages=327-335; citation_date=1989;'/>
+<meta name='citation_reference' content='citation_title=Interaction of linear and angular accelerations on vestibular receptors in man; citation_author=AJ Benson; citation_author=MA Bodin; citation_journal_title=Aerosp Med; citation_volume=37; citation_issue=37; citation_pages=144-154; citation_date=1966;'/>
+<meta name='citation_reference' content='citation_title=Three-dimensional organization of otolith-ocular reflexes in rhesus monkeys. I. Linear acceleration responses during off-vertical axis rotation; citation_author=DE Angelaki; citation_author=BJ Hess; citation_journal_title=J Neurophysiol; citation_volume=75; citation_issue=75; citation_pages=2405-2424; citation_date=1996;'/>
+<meta name='citation_reference' content='citation_title=Low-frequency otolith and semicircular canal interactions after canal inactivation; citation_author=DE Angelaki; citation_author=DM Merfeld; citation_author=BJ Hess; citation_journal_title=Exp Brain Res; citation_volume=132; citation_issue=132; citation_pages=539-549; citation_date=2000;'/>
+<meta name='citation_reference' content='citation_title=Three-dimensional organization of otolith-ocular reflexes in rhesus monkeys. III. Responses To translation; citation_author=DE Angelaki; citation_journal_title=J Neurophysiol; citation_volume=80; citation_issue=80; citation_pages=680-695; citation_date=1998;'/>
+<meta name='citation_reference' content='citation_title=Three-dimensional organization of otolith-ocular reflexes in rhesus monkeys. II. Inertial detection of angular velocity; citation_author=DE Angelaki; citation_author=BJ Hess; citation_journal_title=J Neurophysiol; citation_volume=75; citation_issue=75; citation_pages=2425-2440; citation_date=1996;'/>
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+	<div id="headerWrap">
+		
+		<dl id="skipNavi">
+			<dt>Skip Navigation</dt>
+			<dd><a href="#container">Skip to contents</a></dd>
+		</dl>
+
+		<h1><a href="/"><img src="/image/header_logo.svg" alt="Res Vestib Sci : Research in Vestibular Science"></a></h1>
+
+		<div class="header__container">
+			<ul id="gnb"> 
+				<li>
+					<a href="/about/">About</a> 
+					<ul>
+						<li><a href="/about/index.php">Aims and scope</a></li>
+<li><a href="/about/about.php">About the journal</a></li>
+<li><a href="/about/editorial.php">Editorial board</a></li>
+<li><a href="/about/management.php">Management team</a></li>
+<li><a href="/about/best_practice.php">Best practice</a></li>
+<li><a href="/about/contact.php">Contact us	</a></li>
+ 
+					</ul> 
+				</li> 
+
+				<li>
+					<a href="/articles/archive.php">Browse articles</a>
+					<ul>
+						<li><a href="/articles/archive.php">All issues</a></li>
+<li><a href="/articles/print.php">Ahead of print articles</a></li>
+<li><a href="/articles/current.php">Current issue</a></li>
+<li><a href="/articles/mostread.php">Most read articles</a></li>
+<li><a href="/articles/mostcited.php">Most cited articles</a></li>
+<li><a href="/articles/category.php">Article category</a></li>
+<li><a href="/articles/search.php">Res Vestib Sci search</a></li>
+<li><a href="/articles/author_index.php">Author index</a></li>
+<li><a href="/articles/metrics.php">Metrics</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="/policy/ethics.php">Editorial policy</a>
+					<ul>
+						<li><a href="/policy/ethics.php" >Research & publication ethics</a></li>
+<li><a href="/policy/review.php" >Peer review policy</a></li>
+<li><a href="/policy/access.php" >Copyright & OA policy</a></li>
+<li><a href="/policy/article_sharing.php" >Article sharing policy</a></li>
+<li><a href="/policy/data_archiving.php" >Archiving policy</a></li>
+<li><a href="/policy/data_sharing.php" >Data sharing policy</a></li>
+<li><a href="/policy/preprint.php" >Preprint policy</a></li>
+<li><a href="/policy/advertising.php" >Advertising policy</a></li>
+					</ul>
+				</li>
+
+				<li>
+					<a href="/authors/authors.php">For contributors</a>
+					<ul>
+						<li><a href="/authors/authors.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For authors</font></a></li>
+<li><a href="/authors/authors.php" >Instructions for authors</a></li>
+<li><a href="/authors/checklist.php" >Author checklist</a></li>
+<li><a href="/authors/copyright_transfer_agreement.php" >Copyright transfer agreement</a></li>
+<li><a href="/authors/conflict_of_interest.php" >Conflict of interest statement</a></li>
+<li><a href="/authors/processing_charge.php" >Article processing charge</a></li>
+<li><a href="https://submit.e-rvs.org" >e-Submission</a></li>
+<li><a href="/authors/reviewer.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For reviewers</font></a></li>
+<li><a href="/authors/reviewer.php" >Instructions for reviewers</a></li>
+<li><a href="/authors/for_reviewers.php" >How to become a reviewer</a></li>
+<li><a href="/authors/readership.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For readers</font></a></li>
+<li><a href="/authors/readership.php" >Readership</a></li>
+<li><a href="/authors/subscription.php" >Subscription</a></li>
+<li><a href="/authors/TOCAlerts.php" >TOC alerts</a></li>
+					</ul>
+				</li>
+
+				<a href="/">
+					<div style='position:absolute;'></div>
+				</a>
+
+			</ul>
+		</div>
+
+		<ul class="headerMenu">
+			<li><a href="https://www.vertigo.or.kr/html/?pmode=English" target='_blank' rel='noopener' ><img src="/image/logo_ic.png" style="padding-right: 5px; position: relative; top: 4px;"> KBS</a></li>
+			<li><a href="/about/contact.php">Contact us</a></li>
+			<!--li>
+				<div id="google_translate_element"></div>
+				<script type="text/javascript">
+				function googleTranslateElementInit() {
+				  new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false}, 'google_translate_element');
+				}
+				</script>
+				<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+			</li-->
+			<li class="bg"><a href="https://submit.e-rvs.org/" target='_blank' rel='noopener'  alt="Sumissioin : submit your manuscript" title="Sumissioin: submit your manuscript">E-SUBMISSION</a></li>
+		</ul>
+
+
+
+		<div class="headerBnr"><img src="/image/header_open_access.gif" alt="OPEN ACCESS" title="OPEN ACCESS"></div>
+
+		
+		<dl class="gnbSearch"> 
+			<dt><a href="#">SEARCH</a></dt> 
+			<dd> 
+				<form name="searformform" method="post" action="/articles/search_result.php" onsubmit="return transText(this);"> 
+					<fieldset> 
+						<legend>Search</legend>
+						<input type="text" id="saerch_input" name="term_all" autocomplete="off" value='' placeholder="Keyword, Title, Abstract, or Author" class="_placeholder" title="search"/> 
+						<span class="search"><input class="opacity0" type="submit" value="Search"/></span> 
+					</fieldset>
+				</form>
+				
+				<div class="goSearch">
+					<a href="/articles/search.php">Advanced Search</a>
+				</div> 
+			</dd>
+		</dl>
+
+		<div class="mobile_menu_wrap">
+			<a href="javascript:;" class="mobile_btn"><span></span>mobile menu button</a>
+		</div>
+
+	</div>
+
+	<div class="mobile_menu_mask"></div>
+	<ul class="mobile_gnb">
+
+		<li>
+			<a href="/about/">ABOUT</a> 
+			<ul>
+				<li><a href="/about/index.php">Aims and scope</a></li>
+<li><a href="/about/about.php">About the journal</a></li>
+<li><a href="/about/editorial.php">Editorial board</a></li>
+<li><a href="/about/management.php">Management team</a></li>
+<li><a href="/about/best_practice.php">Best practice</a></li>
+<li><a href="/about/contact.php">Contact us	</a></li>
+ 
+			</ul> 
+		</li> 
+
+		<li>
+			<a href="/articles/archive.php">BROWSE ARTICLES</a>
+			<ul>
+				<li><a href="/articles/archive.php">All issues</a></li>
+<li><a href="/articles/print.php">Ahead of print articles</a></li>
+<li><a href="/articles/current.php">Current issue</a></li>
+<li><a href="/articles/mostread.php">Most read articles</a></li>
+<li><a href="/articles/mostcited.php">Most cited articles</a></li>
+<li><a href="/articles/category.php">Article category</a></li>
+<li><a href="/articles/search.php">Res Vestib Sci search</a></li>
+<li><a href="/articles/author_index.php">Author index</a></li>
+<li><a href="/articles/metrics.php">Metrics</a></li>
+			</ul>
+		</li>
+		
+		<li>
+			<a href="/policy/ethics.php">PUBLICATION ETHICS</a>
+			<ul>
+				<li><a href="/policy/ethics.php" >Research & publication ethics</a></li>
+<li><a href="/policy/review.php" >Peer review policy</a></li>
+<li><a href="/policy/access.php" >Copyright & OA policy</a></li>
+<li><a href="/policy/article_sharing.php" >Article sharing policy</a></li>
+<li><a href="/policy/data_archiving.php" >Archiving policy</a></li>
+<li><a href="/policy/data_sharing.php" >Data sharing policy</a></li>
+<li><a href="/policy/preprint.php" >Preprint policy</a></li>
+<li><a href="/policy/advertising.php" >Advertising policy</a></li>
+			</ul>
+		</li>
+
+		<li>
+			<a href="/authors/authors.php">FOR CONTRIBUTORS</a>
+			<ul>
+				<li><a href="/authors/authors.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For authors</font></a></li>
+<li><a href="/authors/authors.php" >Instructions for authors</a></li>
+<li><a href="/authors/checklist.php" >Author checklist</a></li>
+<li><a href="/authors/copyright_transfer_agreement.php" >Copyright transfer agreement</a></li>
+<li><a href="/authors/conflict_of_interest.php" >Conflict of interest statement</a></li>
+<li><a href="/authors/processing_charge.php" >Article processing charge</a></li>
+<li><a href="https://submit.e-rvs.org" >e-Submission</a></li>
+<li><a href="/authors/reviewer.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For reviewers</font></a></li>
+<li><a href="/authors/reviewer.php" >Instructions for reviewers</a></li>
+<li><a href="/authors/for_reviewers.php" >How to become a reviewer</a></li>
+<li><a href="/authors/readership.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For readers</font></a></li>
+<li><a href="/authors/readership.php" >Readership</a></li>
+<li><a href="/authors/subscription.php" >Subscription</a></li>
+<li><a href="/authors/TOCAlerts.php" >TOC alerts</a></li>
+			</ul>
+		</li>
+
+		
+	</ul>
+	<script>
+		$(document).ready(function(){
+			$( ".mobile_btn").click(function() {
+				$(this).toggleClass("active");
+				$(".mobile_menu_mask").toggleClass("active");
+				$(".mobile_gnb").toggleClass("active");
+				$("body").toggleClass("mobile_active");
+			});
+		})
+	</script>
+	<!-- //headerWrap -->
+	<hr />
+
+
+
+<script>
+function proof_request(number){
+if(confirm("해당 논문을 Proof에 등록하시겠습니까?"))
+	location.href="/proof/admin/proof_request.php?number="+number+"&mode=first";
+}
+</script>
+	
+<div id="container" class="article">
+	
+	
+	<div class="titArea">
+		<h2>Articles</h2>
+		<dl class="pagePath">
+			<dt>Page Path</dt>
+			<dd>
+								HOME &gt; <a href="/articles/archive.php" style="color: #000;">Res Vestib Sci</a> &gt; <a href="/articles/current.php?vol=25&no=1" style="color: #000;">Volume 25(1); 2026</a> &gt; Article
+							</dd>
+		</dl>
+	</div>
+	<!-- //titArea -->
+	
+	
+	<div class="articleBrief">
+		<dl>
+			<dt>
+				<span class="category">
+					
+Original Article<BR>				</span>
+
+			
+											</dt>
+			
+							<dt style="margin-top:10px;">
+					<span class="tit" style='padding-top:10px;'>Optimization of velocity-storage model using human data: a computational modeling study</span>
+				</dt>
+				<dd class="writer">
+					 <a href="/articles/search_result.php?term_type=authors&amp;term=Jeong‑Yoon Choi" style='margin:0px;color:#000;'>Jeong‑Yoon Choi</a><sup>1,2</sup><a href="http://orcid.org/0000-0003-2159-9967" alt="http://orcid.org/0000-0003-2159-9967" title="http://orcid.org/0000-0003-2159-9967" target="_blank"><img src="/image/orcid.png" valign="middle"  alt='orcid'></a>				</dd>
+			
+
+
+
+			<dd class="info">
+				<span>
+					Research in Vestibular Science 2026;25(1):27-37.					<br class="mOnly">
+
+										DOI: <a href="https://doi.org/10.21790/rvs.2025.026" target="_blank" rel="noopener" class="conLink">https://doi.org/10.21790/rvs.2025.026</a><br>
+					 Published online: March 12, 2026 									</span>
+				
+				<script src="https://crossmark-cdn.crossref.org/widget/v2.0/widget.js"></script>
+				<a data-target="crossmark">
+				<div style="width:150px;" class="crossmark">
+					<img src="https://crossmark-cdn.crossref.org/widget/v2.0/logos/CROSSMARK_Color_horizontal.svg" style="width:100%;" alt=''/>
+				</div>
+				</a>
+			</dd>
+		</dl>
+
+		
+		<div class="tabArea">
+			<ul class="tabMenu">
+				<li><a href="#">Author information</a></li>
+				<li><a href="#">Article notes</a></li>
+				<li><a href="#">Copyright and License<span> information</span></a></li>
+			</ul>
+			<div class="tabCon">
+				<p class='ai_aff'><sup>
+1</sup>Dizziness Center, Clinical Neuroscience Center, and Department of Neurology, Seoul National University Bundang Hospital, Seongnam, Korea</p><p class='ai_aff'><sup>
+2</sup>Department of Neurology, Seoul National University College of Medicine, Seoul, Korea</p>				
+				
+				<dl>
+										<dd class="PublishDate" style="padding-top:10px">
+					Corresponding author: Jeong-Yoon Choi Department of Neurology, Seoul National University Bundang Hospital, 82 Gumi-ro 173 beon-gil, Bundang-gu, Seongnam 13620, Korea. E-mail: <a href="mailto:saideiju@gmail.com">saideiju@gmail.com</a>					</dd>
+					
+					<dd style='padding-top:5px;'>
+								
+					</dd>
+				</dl>
+
+				
+			</div>
+			<div class="tabCon">
+				
+				• Received: August 23, 2025&nbsp;&nbsp; • Revised: December 3, 2025&nbsp;&nbsp; • Accepted: December 8, 2025			</div>
+			<div class="tabCon">
+				<p>© 2026 Korean Balance Society</p>
+				<p>This is an open access article distributed under the terms of the Creative Commons Attribution Non-Commercial License (<a href='http://creativecommons.org/licenses/by-nc/' taregt='_blnak'>http://creativecommons.org/licenses/by-nc/</a>4.0) which permits unrestricted non-commercial use, distribution, and reproduction in any medium, provided the original work is properly cited.</p>
+			</div>
+		</div>
+
+		<ul class="articleData">
+			<li>
+				<span>1,147</span>
+				Views
+			</li>
+			<li>
+				<span>
+				19				</span>
+				Download
+			</li>
+			
+			
+			
+					</ul>
+		<!-- //tabArea -->
+
+				<div class="article_paging">
+										<a class="article_paging_prev" href="./view.php?number=1017">prev</a>
+										<a class="article_paging_next" href="./view.php?number=1020">next</a>
+					</div>
+		
+	</div>
+	<!-- //articleBrief -->
+
+	<div class="articleMenu">
+	
+		<dl class="rwMenu" style="padding: 0 calc(50% - 625px); z-index: 99; background-color: #fff;">
+			<dt><a id='m_tab' class="trigger">Full Article</a></dt>
+			<dd>
+				<ul class="menu">
+					<li class='on'><a>Full Article</a></li>
+					<li ><a>Figure &amp; data</a></li>
+					<li ><a >Reference</a></li>
+					<li ><a>Citations</a></li>
+					<li ><a>Metrics</a></li>
+				</ul>
+				<p class="download">
+					<a onclick="journal_download('pdf','1016', 'rvs-2025-026.pdf')" style='cursor: pointer;'>Download PDF <img src="../image/icon_download.png" alt="Download PDF"></a>				</p>
+				<ul class="share" style="right: calc(50% - 625px);">
+					
+					<li><a href="http://www.facebook.com/sharer.php?u=%0Dhttp%3A%2F%2Fwww.e-rvs.org%2Fjournal%2Fview.php%3Fnumber%3D1016&t=Optimization of velocity-storage model using human data: a computational modeling study" onclick="window.open(this.href, 'Facebook', 'resizable,scrollbars,noopener');return false;" class="facebook">Facebook</a></li>
+					<li><a href="http://twitter.com/home?status=Optimization+of+velocity-storage+model+using+human+data%3A+a+computational+modeling+study%0Dhttp%3A%2F%2Fwww.e-rvs.org%2Fjournal%2Fview.php%3Fnumber%3D1016" onclick="window.open(this.href, 'Twitter', 'resizable,scrollbars,noopener');return false;" class="twitter">Twitter</a></li>
+					<li><a href="https://www.linkedin.com/shareArticle?mini=true&url=http://www.e-rvs.org/journal/view.php?number=1016&title=Optimization+of+velocity-storage+model+using+human+data%3A+a+computational+modeling+study" onclick="window.open(this.href, 'LinkedIn', 'resizable,scrollbars,noopener');return false;" class="linked">Linked</a></li>
+
+				</ul>
+			</dd>
+		</dl>
+
+		<ul class="conMenu">
+			<li><a href='#sec01'>Abstract</a></li><li><a href='#sec02'>INTRODUCTION</a></li><li><a href='#sec03'>METHODS</a></li><li><a href='#sec04'>RESULTS</a></li><li><a href='#sec05'>DISCUSSION</a></li><li><a href='#sec06'>ARTICLE INFORMATION</a></li><li><a href='#sec07'>REFERENCES</a></li>		</ul>
+	</div>
+	<!-- //articleMenu -->
+
+	<div class="contents">
+
+		<div class="articleCon" style=''><div class="abstractBrief">
+<h4 class="link-target" id='sec01'>Abstract</h4>
+<ul>
+<li>
+<b>Objectives</b> <dd id="idm139970145792624">The present study attempted to refine the velocity-storage (VS) model by tuning its parameters to match published human clinical data on vestibulo-ocular reflex (VOR) responses elicited by rotational and tilt paradigms.</dd>
+</li>
+<li>
+<b>Methods</b> <dd id="idm139970145791536">Based on the known VS framework, we stepwise tuned the parameters related to (1) the velocity-storage integrator, (2) rotational and somatogravic feedback, and (3) the linear-velocity integrator. Targets for optimization were defined as the temporal course of the VOR after earth-vertical axis rotation, with or without post-rotatory tilt, and during eccentric (“barbecue-spit”) rotation. Parameter fitting in MATLAB (MathWorks) minimized discrepancies between simulated vestibular signals and published human VOR responses.</dd>
+</li>
+<li>
+<b>Results</b> <dd id="idm139970145790448">Optimization yielded a velocity-storage feedforward gain of 0.12 and a leak of 0.092 per second (time constant 10.9 seconds). Rotational and somatogravic feedback gains were optimized to 0.16 and 0.76, respectively. With a fixation distance of 1 m, linear-velocity integrator optimization produced an overall gain of 0.60 and a leak of 12.5 per second (time constant 0.08 seconds). The refined model reproduced human VOR responses in the post-rotatory tilt paradigm, yielding decay time constants of 5.4 seconds in nose-down and 3.7 seconds in right-ear-down tilts, where angular VOR and translational VOR act antagonistically, and 7.2 seconds in nose-up and 5.9 seconds in left-ear-down tilts, where they act synergistically. In earth-horizontal “barbecue-spit” rotation, simulations showed sinusoidal modulation plus a steady bias larger than typical human values.</dd>
+</li>
+<li>
+<b>Conclusions</b> <dd id="idm139970145788480">The tuned model may be applied to predict human vestibular responses during everyday movements, and it can be extended to characterize certain pathologic manifestations.</dd>
+</li>
+<li class="metadata-entry_k">
+<span class="generated"><b>Keywords</b>: </span><a href="/articles/search_result.php?term_type=keywords&amp;term=Vestibular">Vestibular</a>; <a href="/articles/search_result.php?term_type=keywords&amp;term=Velocity-storage">Velocity-storage</a>; <a href="/articles/search_result.php?term_type=keywords&amp;term=Vestibulo-ocular%20reflex">Vestibulo-ocular reflex</a> </li>
+</ul>
+</div>
+<h4 class="link-target" id='sec02'>INTRODUCTION</h4>
+<dd id="idm139970145784176">The velocity-storage mechanism was originally described as a phenomenon that extends semicircular canal signals during low-frequency head rotations [<a href="#b1-rvs-2025-026" name="bibrLink" class="bibrClassb1">1</a>]. This interpretation arose from experimental observations showing that eye movements in response to sustained visual motion or constant-velocity whole-body rotation persist significantly longer than would be expected based on the decay of peripheral signals [<a href="#b2-rvs-2025-026" name="bibrLink" class="bibrClassb2">2</a>]. Specifically, the time constant of optokinetic after-nystagmus and post-rotatory nystagmus often exceeds 15–20 seconds [<a href="#b2-rvs-2025-026" name="bibrLink" class="bibrClassb2">2</a>], whereas the time constant of the cupula and vestibular nerve responses is limited to 4–6 seconds [<a href="#b3-rvs-2025-026" name="bibrLink" class="bibrClassb3">3</a>,<a href="#b4-rvs-2025-026" name="bibrLink" class="bibrClassb4">4</a>]. This temporal mismatch implies the existence of a central process capable of integrating velocity signals beyond the dynamics of the peripheral end organs. Experimental lesion studies provided direct support for this concept: interruption of vestibular commissural fibers—linking bilateral vestibular nuclei—abolished the velocity-storage phenomenon [<a href="#b5-rvs-2025-026" name="bibrLink" class="bibrClassb5">5</a>], while lesions in the nodulus and uvula, in contrast, resulted in a pronounced elongation of the time constant [<a href="#b6-rvs-2025-026" name="bibrLink" class="bibrClassb6">6</a>]. These findings established that the bilateral vestibular nuclei and their interconnections serve to extend and sustain velocity information, and that the nodulus and ventral uvula exert inhibitory control over this process [<a href="#b7-rvs-2025-026" name="bibrLink" class="bibrClassb7">7</a>], now referred to as the velocity-storage circuit [<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>].</dd>
+<dd id="idm139970145773312">Thereafter, accumulating behavioral and physiological observations expanded the functional scope of the velocity-storage circuit beyond simple angular velocity integration. In post-rotatory tilt paradigms, horizontal eye movements decay more rapidly when the head is tilted relative to gravity—a phenomenon known as tilt suppression or tilt dumping [<a href="#b9-rvs-2025-026" name="bibrLink" class="bibrClassb9">9</a>]. Simultaneously, cross-coupled responses emerge, such as vertical or torsional eye movements following tilt after horizontal rotation, indicating that the central processing of canal-driven signals is modulated by head orientation relative to gravity [<a href="#b10-rvs-2025-026" name="bibrLink" class="bibrClassb10">10</a>]. Furthermore, both the shortened duration of horizontal vestibulo-ocular reflex (VOR) and the cross-coupled components in the post-rotatory tilt paradigm are abolished following nodulouvulectomy, indicating that the velocity-storage circuit plays a key role in estimating gravity orientation [<a href="#b11-rvs-2025-026" name="bibrLink" class="bibrClassb11">11</a>]. Another functional role of the velocity-storage circuit has been revealed through the earth-vertical centrifugal rotation paradigms. When subjects undergo such rotation in face-forward versus face-backward orientations, the duration of the VOR differs, despite identical angular velocity [<a href="#b12-rvs-2025-026" name="bibrLink" class="bibrClassb12">12</a>,<a href="#b13-rvs-2025-026" name="bibrLink" class="bibrClassb13">13</a>]. These orientation-dependent differences arise from changes in the inertial acceleration relative to the head, which interact with the angular VOR (AVOR) in a synergistic or antagonistic manner depending on head orientation relative to the rotational direction. In addition, complete lesions of the nodulus and uvula abolish these responses, further supporting their dependence on central processing [<a href="#b6-rvs-2025-026" name="bibrLink" class="bibrClassb6">6</a>]. These findings suggest that the velocity-storage circuit also contributes to estimating inertial components of motion.</dd>
+<dd id="idm139970145764688">Currently, the functional significance of the velocity-storage circuit is interpreted within the framework of inverse sensory models [<a href="#b14-rvs-2025-026" name="bibrLink" class="bibrClassb14">14</a>,<a href="#b15-rvs-2025-026" name="bibrLink" class="bibrClassb15">15</a>], which describe how the brain estimates actual physical stimuli based on incomplete or imperfect sensory signals [<a href="#b16-rvs-2025-026" name="bibrLink" class="bibrClassb16">16</a>]. Accordingly, the velocity-storage circuit is thought to play a twofold role in vestibular information processing. First, it complements the inaccuracy of canal inputs in sensing head motion—specifically, by compensating for pre-rotatory signal decay and post-rotatory rebound, which can occur during both brief and prolonged head rotations [<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>]. Second, it resolves the ambiguity of gravitoinertial acceleration posed by the otolith organs, which—like all linear accelerometers—cannot distinguish between gravity and inertia [<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>]. The velocity-storage circuit therefore sorts the net gravitoinertial acceleration sensed by the otoliths into gravitational and inertial components [<a href="#b17-rvs-2025-026" name="bibrLink" class="bibrClassb17">17</a>]. Collectively, the concept of the velocity-storage circuit has evolved into that of a central computational module that refines vestibular information relevant to everyday motion [<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>].</dd>
+<dd id="idm139970145755568">Although a few computational models of the velocity-storage circuit have been developed based on human data [<a href="#b18-rvs-2025-026" name="bibrLink" class="bibrClassb18">18</a>], most existing models have been constructed from animal studies [<a href="#b2-rvs-2025-026" name="bibrLink" class="bibrClassb2">2</a>,<a href="#b6-rvs-2025-026" name="bibrLink" class="bibrClassb6">6</a>,<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>,<a href="#b12-rvs-2025-026" name="bibrLink" class="bibrClassb12">12</a>]. While these models have provided important insights, their direct relevance to human vestibular processing remains limited. Human vestibular function differs from that of nonhuman primates, and traditional animal-based experiments often produce findings that do not fully align with those observed in humans under comparable experimental conditions. To address this gap, the present study sought to refine the parameters of the velocity-storage model using human data. This approach allows the model to be applied for a more accurate understanding of the physiological basis of human vestibular information processing and for evaluating patients with vestibular disorders.</dd>
+<h4 class="link-target" id='sec03'>METHODS</h4>
+<dt class="boldTit"> Ethics Statement</dt>
+<dd id="idm139970145746864">This study was based entirely on previously published data and did not involve human participants or animals. Therefore, ethics approval and informed consent were not required.</dd>
+<dt class="boldTit"> Model Framework</dt>
+<dd id="idm139970145745264">The present study aimed to refine an existing computational model of the velocity-storage circuit by fitting its parameters to human experimental data. The model adopted in this study was originally proposed by Laurens and Angelaki [<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>], which comprises three primary components: the velocity-storage integrator, the gravity estimator, and the inertia estimator, along with two additional feedback loops—rotational feedback and somatogravic feedback (<a href="#f1-rvs-2025-026" name="figLink" class="figClassf1">Fig. 1A</a>). The details of the model specification were also described elsewhere [<a href="#b19-rvs-2025-026" name="bibrLink" class="bibrClassb19">19</a>]. For the modeling work, a right-hand coordinate system was used, which defined positive directions as forward (+x), leftward (+y), and upward (+z). Rotations followed the right-hand rule, such that positive roll corresponded to clockwise rotation, positive pitch to downward (nose-down) rotation, and positive yaw to leftward rotation.</dd>
+<dt class="boldTit"> Simulink Setup for Model Simulation</dt>
+<dd id="idm139970145740128">For the model simulation, Simulink (MathWorks) was run with a fixed step size of 0.001 seconds for 120 seconds. Since the target for optimization was the post-rotatory vestibular response, which drives the ocular motor plant to generate the VOR, the stimulus was an earth-vertical axis rotation at a constant velocity of 100°/sec. The rotation started at 5 seconds and ended at 75 seconds, followed either by the head remaining still or by a post-rotatory 90° tilt applied for 1 second at 76 seconds to various orientations. Therefore, the Simulink setup provided sufficient time to observe the decay of the per-rotatory and the emergence of the post-rotatory responses.</dd>
+<dt class="boldTit"> Optimization Process</dt>
+<dd id="idm139970145738032">In the present study, optimization mainly targeted the post-rotatory vestibular response across various paradigms, which can be represented by its time constant. For this purpose, the model was first simulated using parameter values derived from the original animal-based model [<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>]. To obtain the time constant, the post-rotatory response of the model was segmented between 80% and 20% of the amplitude decay and fitted with a single-exponential function (estimated time constant). The optimization process was designed to minimize the difference between the estimated time constant and the time constant obtained from human experimental data (targeted time constant) by adjusting the model parameters. The human experimental data used for model fitting were reported by Zupan et al. [<a href="#b20-rvs-2025-026" name="bibrLink" class="bibrClassb20">20</a>] and Merfeld et al. [<a href="#b21-rvs-2025-026" name="bibrLink" class="bibrClassb21">21</a>] (<a href="#f1-rvs-2025-026" name="figLink" class="figClassf1">Fig. 1B</a>). The model performance was quantitatively evaluated using root mean square error (RMSE), mean absolute error (MAE), and coefficient of determination (R²), by comparing the simulated post-rotatory response obtained with the optimized model parameters to the synthetic reference dataset generated using the targeted time constant from the 80% amplitude point. In addition, to ensure the robustness of parameter optimization, we conducted a sensitivity analysis by varying the optimized parameters by ±20% and observing the resulting changes in model outputs. The fitting and optimization procedures were performed using the MATLAB Curve Fitting Toolbox and Optimization Toolbox (MathWorks).</dd>
+<dd id="idm139970145732304">The velocity-storage model estimates vestibular information sequentially, beginning with rotational velocity, followed by gravity, and finally inertial acceleration. Accordingly, the present study performed stepwise parameter optimization for each component in this order. The rationale for performing stepwise, rather than simultaneous, parameter optimization was further elaborated in the Results section.</dd>
+<h4 class="link-target" id='sec04'>RESULTS</h4>
+<dt class="boldTit"> Optimization of Gain and Time Constant of the Velocity-storage Integrator</dt>
+<dd id="idm139970145729152">The model estimates rotational velocity as the sum of outputs from two parallel pathways: one is the direct pathway, which relays the canal-driven signal <i>per se</i>, and the other is the velocity-storage integrator (or indirect pathway), which plays a crucial role in prolonging central vestibular responses. The latter, the velocity-storage integrator, receives two inputs—one from the canal signal itself, and the other from a rotational feedback loop (<a href="#f1-rvs-2025-026" name="figLink" class="figClassf1">Fig. 1A</a>). While the canal-driven input contributes during both earth-vertical axis rotation (i.e., when the rotational axis is aligned with gravity) and off-vertical axis rotation, the contribution from the rotational feedback becomes relevant only during off-vertical axis rotation, which necessarily induces a reorientation of gravity within the head-centered coordinate frame.</dd>
+<dd id="idm139970145726336">Therefore, the present study first tuned the velocity-storage integrator associated with the canal-driven signal, based on the time constant of post-rotatory nystagmus measured during a step-velocity earth-vertical rotation. In the original model, the feedforward gain into the velocity-storage integrator was set to 0.2 [<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>]. The velocity-storage integrator was modeled as a first-order leaky integrator with a leak rate of 0.067 per second (time constant of approximately 15 seconds) [<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>]. Under these parameters, the estimated rotational velocity (the sum of direct and velocity-storage integrator pathways) during a step-velocity rotation (100°/sec yaw rotation for 60 seconds) showed both per-rotatory and post-rotatory signal decays with a time constant of approximately 20 seconds (<a href="#f2-rvs-2025-026" name="figLink" class="figClassf2">Fig. 2A</a>, Left). However, in humans, the time constant of per-rotatory and pos-rotatory nystagmus typically ranges from 11 to 12 seconds (<a href="#f1-rvs-2025-026" name="figLink" class="figClassf1">Fig. 1B</a>). By targeting a value of 11.4 seconds, the optimization process adjusted the feedforward gain into velocity-storage integrator to 0.12 and the leak rate to 0.092 per second (time constant of 10.9 seconds) (<a href="#f2-rvs-2025-026" name="figLink" class="figClassf2">Fig. 2A</a>, Right). With these tuned parameters, the statistical performance of the model markedly improved, with RMSE decreasing from 11.4 to 0.97, MAE from 10.9 to 0.97, and R² increasing from 0.62 to 1.0. As a sensitivity analysis, we varied the feedforward gain and velocity-storage time constant by ±20% from the optimized parameters, which produced decay time constants ranging from 9.3 to 14.5 seconds (−18% to +27% relative to 11.4 seconds).</dd>
+<dt class="boldTit"> Optimization of Gains of Rotational and Somatogravic Feedback</dt>
+<dd id="idm139970145718672">Next, the present study tuned the parameter associated with the rotational feedback loop. It is activated only when there is a difference between the estimated gravity and the otolith-driven gravitoinertial acceleration cue [<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>]. However, this difference also affects the somatogravic feedback pathway, which adjusts the estimated gravity toward the otolith-driven gravitoinertial acceleration. Therefore, the present study tuned the gains of the rotational and somatogravic feedback pathways simultaneously.</dd>
+<dd id="idm139970145716624">The human data used for this optimization were obtained from 90° post-rotatory tilts into nose-down and nose-up orientations. In the report by Zupan et al. [<a href="#b20-rvs-2025-026" name="bibrLink" class="bibrClassb20">20</a>] and Merfeld et al. [<a href="#b21-rvs-2025-026" name="bibrLink" class="bibrClassb21">21</a>], both orientations produced the same AVOR but elicited translational VORs (TVORs) of equal magnitude and opposite direction, thereby altering post-rotatory nystagmus. Regardless of rotation direction, the nose-down tilt yielded a shorter time constant than the nose-up tilt because, in the former, the inertia-generated TVOR opposes the AVOR, whereas in the latter, they act synergistically. This relationship is described by Equations 1 and 2.</dd>
+<dd id="idm139970145713392">Equation 1. Post-rotatory VOR response in nose-down position=AVOR–TVOR</dd>
+<dd id="idm139970145712848">Equation 2. Post-rotatory VOR response in nose-up position=AVOR+TVOR</dd>
+<dd id="idm139970145712320">Therefore, averaging Equations 1 and 2 cancels the TVOR term, isolating the AVOR component:</dd>
+<dd id="idm139970145711760">Equation 3. <span class="inline-formula"><mml:math id="mm1" display="inline"><mml:mfrac><mml:mrow><mml:mo>(</mml:mo><mml:mi>A</mml:mi><mml:mi>V</mml:mi><mml:mi>O</mml:mi><mml:mi>R</mml:mi><mml:mo> </mml:mo><mml:mo>-</mml:mo><mml:mi>T</mml:mi><mml:mi>V</mml:mi><mml:mi>O</mml:mi><mml:mi>R</mml:mi><mml:mo>)</mml:mo><mml:mo>+</mml:mo><mml:mo>(</mml:mo><mml:mi>A</mml:mi><mml:mi>V</mml:mi><mml:mi>O</mml:mi><mml:mi>R</mml:mi><mml:mo>+</mml:mo><mml:mi>T</mml:mi><mml:mi>V</mml:mi><mml:mi>O</mml:mi><mml:mi>R</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:mfrac><mml:mo>=</mml:mo><mml:mi mathvariant="normal">AVOR</mml:mi></mml:math></span>
+</dd>
+<dd id="idm139970145701088">Using Equation 3, the present study calculated the post-rotatory AVOR after clockwise and counterclockwise rotations and averaged the two values again to obtain a more reliable estimate. The resulting time constant of the post-rotatory AVOR was 6.2 seconds in both nose-down and nose-up positions.</dd>
+<dd id="idm139970145700640">In simulations using the original gain parameters for rotational and somatogravic feedback (0.38 and 0.65, respectively) [<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>], the estimated time constant of the AVOR during the nose-down post-rotatory tilt was 3.4 seconds (<a href="#f2-rvs-2025-026" name="figLink" class="figClassf2">Fig. 2B</a>, Left). After optimizing the model to match the target AVOR time constant of 6.2 seconds, the gains for rotational and somatogravic feedback were adjusted to 0.16 and 0.76, respectively (<a href="#f2-rvs-2025-026" name="figLink" class="figClassf2">Fig. 2B</a>, Right). The statistical performance of the model improved, with RMSE reduced from 13.3 to 0.99, MAE from 12.3 to 0.99, and R² rising from –0.33 to 1.0. A sensitivity analysis, in which the optimized gains of rotational feedback and somatogravic feedback were varied by ±20%, resulted in estimated AVOR time constants ranging from 5.8 to 7.0 seconds (−6.5% to +12.9% relative to 6.2 seconds).</dd>
+<dt class="boldTit"> Optimization of Gain and Time Constant of the Lin­ear-velocity Integrator</dt>
+<dd id="idm139970145695120">In the next step, the present study modeled the linear-velocity integrator. Inertial acceleration, which has the same magnitude but opposite direction as translational acceleration, contributes to TVOR. Linear velocity, obtained through a single-step integration of inertial acceleration, also contributes to TVOR [<a href="#b22-rvs-2025-026" name="bibrLink" class="bibrClassb22">22</a>,<a href="#b23-rvs-2025-026" name="bibrLink" class="bibrClassb23">23</a>]. Although a few studies have proposed its dynamics, the precise behavior of this integrator remains to be clarified.</dd>
+<dd id="idm139970145692064">The linear-velocity integrator proposed by Merfeld and Zupan [<a href="#b18-rvs-2025-026" name="bibrLink" class="bibrClassb18">18</a>] was modeled as a first-order leaky integrator with a leak rate of 10 per second (time constant of 0.1 seconds), equivalently <i>H</i>(<i>s</i>)=0.1/(<i>s</i>+0.1). Its output was scaled by the target-proximity factor 1/D, with D=2 m for straight-ahead gaze. In the present study, the target distance was set to 1 m, given the following considerations: this model simulated the function of VOR processing in darkness, where the assumed viewing distance has minimal influence because, in darkness, the eyes drift toward their natural resting states of accommodation and vergence (dark focus and dark vergence) [<a href="#b24-rvs-2025-026" name="bibrLink" class="bibrClassb24">24</a>,<a href="#b25-rvs-2025-026" name="bibrLink" class="bibrClassb25">25</a>]. In addition, because of the difference in the target-proximity factor (2 m vs. 1 m), an overall gain term was introduced to compensate for the scaling discrepancy. The overall gain and leak rate were optimized, starting from initial values of 1.0 and 10 per second, respectively (<a href="#f3-rvs-2025-026" name="figLink" class="figClassf3">Fig. 3A</a>). The model was tuned to reproduce the experimentally observed decay time constant of post-rotatory nystagmus in the nose-down condition, approximately 5.5 seconds, where the TVOR works antagonistically with the AVOR. After optimization, the best-fitting parameters were an overall gain of 0.60 and a leak rate of 12.5 per second (corresponding to a filter time constant of 0.08 seconds) (<a href="#f3-rvs-2025-026" name="figLink" class="figClassf3">Fig. 3B</a>). The statistical performance of the model improved, with RMSE decreasing from 8.0 to 0.98, MAE from 7.5 to 0.98, and R² increasing from 0.7 to 1.0. A sensitivity analysis with ±20% variation in the gain and leak rate of the linear-velocity integrator showed that the estimated time constant during nose-down post-rotatory tilt ranged from 4.6 to 6.0 seconds (−12% to +15% relative to 5.2 seconds).</dd>
+<dd id="idm139970145683488">The present study tested the model in four different tilt positions to evaluate whether the linear-velocity integrator could accurately simulate human data. In the nose-down and nose-up positions, the estimated time constants were 5.2 and 6.6 seconds, respectively. In the left and right ear-down positions, the estimates were also 5.2 and 6.6 seconds, respectively (<a href="#f4-rvs-2025-026" name="figLink" class="figClassf4">Fig. 4A</a>). These findings are consistent with previous observations [<a href="#b20-rvs-2025-026" name="bibrLink" class="bibrClassb20">20</a>,<a href="#b21-rvs-2025-026" name="bibrLink" class="bibrClassb21">21</a>]. Finally, the present study tested whether this optimized model could reproduce the responses observed during barbecue-spit rotation. With this model, the simulated velocity exhibited sinusoidal modulation with constant bias (<a href="#f4-rvs-2025-026" name="figLink" class="figClassf4">Fig. 4B</a>).</dd>
+<h4 class="link-target" id='sec05'>DISCUSSION</h4>
+<dd id="idm139970145676624">This study refined the velocity-storage model through parameter fitting based on human data. While previous models, primarily derived from animal experiments, provided foundational insights, the present refinement improves the predictability of vestibular responses during both natural head movements and laboratory testing in humans. Although this work does not present a definitive model, it offers an exploratory framework and a methodological pathway toward developing a more robust human-based vestibular model.</dd>
+<dt class="boldTit"> Relatively Short Time Constant of Velocity Integrator</dt>
+<dd id="idm139970145674816">Unlike monkeys, which show per-rotatory signal decay and post-rotatory rebound signal with a time constant of about 20 seconds during earth-vertical rotation, humans show these vestibular responses with a relatively shorter time constant of 10 to 12 seconds [<a href="#b20-rvs-2025-026" name="bibrLink" class="bibrClassb20">20</a>,<a href="#b21-rvs-2025-026" name="bibrLink" class="bibrClassb21">21</a>,<a href="#b26-rvs-2025-026" name="bibrLink" class="bibrClassb26">26</a>], which tends to decrease with increasing head velocity. As stated above, the overall vestibular response in earth-vertical rotation depends on the canal time constant (5 seconds) and the velocity integrator. Previously, the velocity-storage response was modeled using a feedback loop [<a href="#b2-rvs-2025-026" name="bibrLink" class="bibrClassb2">2</a>,<a href="#b12-rvs-2025-026" name="bibrLink" class="bibrClassb12">12</a>,<a href="#b18-rvs-2025-026" name="bibrLink" class="bibrClassb18">18</a>]. This feedback loop compares primary vestibular afferent signals with the internal representation of canal afferents, and the difference between them is multiplied by a central gain, which was set to 5 for monkeys and 3 for humans [<a href="#b18-rvs-2025-026" name="bibrLink" class="bibrClassb18">18</a>]. This setting is slightly different in the currently adopted model, which uses a parallel feedforward pathway for the velocity-storage integrator. Although the previous model primarily focused on tilt and translational responses, the simulation results suggest that additional tuning may be necessary to better align the model with the shorter human vestibular response observed during earth-vertical rotation.</dd>
+<dt class="boldTit"> Different Gains for Rotational and Somatogravic Feed­back</dt>
+<dd id="idm139970145665008">Both rotational and somatogravic feedback adjust the gravity estimate to match the gravitoinertial acceleration, but in different ways: the former achieves this through a pathway involving the rotational estimate, which then modifies the gravity estimate, while the latter does so by directly adding the inertial component to the gravity estimate [<a href="#b8-rvs-2025-026" name="bibrLink" class="bibrClassb8">8</a>]. Therefore, both feedback systems work together when gravitoinertial acceleration and gravity differ—in other words, when inertial estimation develops. However, in situations where gravitoinertial acceleration and gravity differ only in amplitude, the somatogravic system operates independently. Therefore, the simultaneous optimization of rotational and somatogravic feedback gains achieved in this study captures the physiological nature of these two feedback systems.</dd>
+<dd id="idm139970145662640">Meanwhile, the estimated somatogravic feedback gain (0.76) in the present study was slightly higher than the previously suggested value in the animal model (0.65). In contrast, the optimized rotational feedback gain (0.18) was considerably smaller than that reported in the animal model (0.38). These values may be reasonable, given that the bias (or steady-state offset) component of barbecue-spit (earth-horizontal) rotation in humans [<a href="#b27-rvs-2025-026" name="bibrLink" class="bibrClassb27">27</a>,<a href="#b28-rvs-2025-026" name="bibrLink" class="bibrClassb28">28</a>] is much smaller than the value previously observed in monkeys [<a href="#b29-rvs-2025-026" name="bibrLink" class="bibrClassb29">29</a>,<a href="#b30-rvs-2025-026" name="bibrLink" class="bibrClassb30">30</a>], which was determined by the rotational feedback gain under conditions where the somatogravic feedback gain was held constant.</dd>
+<dt class="boldTit"> Linear-velocity Integrator</dt>
+<dd id="idm139970145656304">Several formulations have been proposed for the linear-velocity integrator underlying TVOR. One approach specifies linear velocity using a fixed translational sensitivity of 20°/sec/g [<a href="#b31-rvs-2025-026" name="bibrLink" class="bibrClassb31">31</a>], thereby avoiding explicit unit conversion. Alternatively, leaky integrator models with short time constants have been adopted—0.25 seconds, 0.2 seconds [<a href="#b30-rvs-2025-026" name="bibrLink" class="bibrClassb30">30</a>], and 0.1 seconds [<a href="#b18-rvs-2025-026" name="bibrLink" class="bibrClassb18">18</a>]. Differences in time constant likely reflect methodological factors such as stimulus paradigms, fitting criteria, and especially assumptions about fixation distance D, since angular eye velocity scales as <i>ω</i> (<i>rad</i>/<i>s</i>)=<i>v</i> (<i>m</i>/<i>s</i>)/<i>D</i> (<i>m</i>) under the small-angle approximation, rather than fundamental discrepancies across studies.</dd>
+<dd id="idm139970145648128">In the absence of a visual target, as in darkness, the fixation distance D can only be approximated, which was set to 1 m in the present study, whereas a previous study used 2 m [<a href="#b18-rvs-2025-026" name="bibrLink" class="bibrClassb18">18</a>]. Accordingly, the optimized parameters—overall gain 0.60 and time constant 0.08 seconds, estimated from post-rotatory nystagmus in the nose-down position—were consistent with the prior model (gain 1.0, time constant 0.1 seconds) once the 1/D scaling with halved D was taken into account.</dd>
+<dt class="boldTit"> Application of Model to Post-rotatory Tilt Paradigm and Barbecue-spit Rotation</dt>
+<dd id="idm139970145645104">To test the model’s ability to reproduce human responses, eye responses were simulated in the paradigms of post-rotatory tilt and barbecue-spit rotation. The model successfully reproduced the responses observed in post-rotatory tilt. However, during barbecue-spit rotation, a discrepancy emerged: in animals, the bias component amounts to approximately 60%–70% of the actual rotation velocity [<a href="#b29-rvs-2025-026" name="bibrLink" class="bibrClassb29">29</a>,<a href="#b30-rvs-2025-026" name="bibrLink" class="bibrClassb30">30</a>], whereas in humans it is only about 25% [<a href="#b27-rvs-2025-026" name="bibrLink" class="bibrClassb27">27</a>,<a href="#b28-rvs-2025-026" name="bibrLink" class="bibrClassb28">28</a>]. The simulation generated a bias of approximately 60%, thus resembling animal data more closely. This discrepancy may be considered a model failure, which likely arises from the fact that the present study did not include a gain factor in generating the AVOR, instead fixing its gain at unity. Because the earlier optimization targeted the time constant of the AVOR, adjusting its gain was unnecessary in this context. If the AVOR gain was set to 0.8, the discrepancy would decrease substantially. Alternatively, differences in the frequency-dependent gain of the otolith-ocular reflex—an aspect not incorporated in the model—could also account for the divergence [<a href="#b29-rvs-2025-026" name="bibrLink" class="bibrClassb29">29</a>,<a href="#b31-rvs-2025-026" name="bibrLink" class="bibrClassb31">31</a>,<a href="#b32-rvs-2025-026" name="bibrLink" class="bibrClassb32">32</a>]. However, given the presence and directional concordance of the elicited AVOR in the barbecue-spit rotation, this discrepancy does not appear to undermine the applicability of model in explaining the physiological and pathological manifestations of human VOR behavior.</dd>
+<dt class="boldTit"> Limitations</dt>
+<dd id="idm139970145634720">This study has several limitations. First, confidence intervals could not be computed because optimization relied on summary statistics from published studies rather than individual observations, precluding standard uncertainty quantification methods. Second, cross-validation was not feasible because each paradigm (e.g., earth-vertical rotation, post-rotatory tilt) was designed to evaluate distinct vestibular components (e.g., the velocity-storage integrator, rotational and somatogravic feedback), so the resulting datasets were not comparable or suitable for partitioning into training and validation sets. Third, optimized parameters may not generalize across all motion paradigms (e.g., fixed AVOR gain). Fourth, reliance on published summary data limits the ability to account for intersubject variability. Future work with individual-level human data would enable more rigorous uncertainty quantification and broader validation.</dd>
+<dl class="txt">
+<h4 class="link-target" id='sec06'>ARTICLE INFORMATION</h4>
+<dd>
+<a id="idm139970145632192"><!-- named anchor --></a><p id="idm139970145631728"><sup></sup><b>Funding/Support</b></p>
+<p id="idm139970145631088">This study was supported by Basic Science Research Program through the National Research Foundation of Korea (NRF) funded by the Ministry of Science and ICT (2020R1A2C4002281).</p>
+</dd>
+<dd>
+<a id="idm139970145630448"><!-- named anchor --></a><p id="idm139970145629984"><sup></sup><b>Conflicts of Interest</b></p>
+<p id="idm139970145629344">No potential conflict of interest relevant to this article was reported.</p>
+</dd>
+<dd>
+<a id="idm139970145628800"><!-- named anchor --></a><p id="idm139970145628336"><sup></sup><b>Availability of Data and Materials</b></p>
+<p id="idm139970145627680">The datasets are not publicly available but are available from the corresponding author upon reasonable request.</p>
+</dd>
+</dl>
+<div class="fig panel">
+<b>Fig. 1.</b><a id="f1-rvs-2025-026"><!-- named anchor --></a><div><dd class="first" id="idm139970135861600">The velocity-storage model and the human data adopted to optimize the model. (A) The three gain terms and one leak rate (indicated by color-filled triangles, a–d) were subjected to optimization. Note that the leak rate of the velocity-storage integrator (VSI; b) is the inverse of the time constant. (B) Time constant of original data and time constant for optimization process. In the nose-down position, regardless of rotational direction, the translational vestibulo-ocular reflex (VOR) is antagonistic to the angular VOR. In contrast, in the nose-up position, they are always synergistic. Therefore, the time constants for clockwise (CW) and counterclockwise (CCW) rotations can be averaged to yield more robust estimates. By subsequently averaging the nose-up and nose-down data, the translational VOR component can be canceled out, leaving only the angular VOR component. For the details, refer to the main text and references. For the data source, refer to references [<a href="#b16-rvs-2025-026" name="bibrLink" class="bibrClassb16">16</a>] and [<a href="#b17-rvs-2025-026" name="bibrLink" class="bibrClassb17">17</a>]. CV, canal-sensed angular velocity; RF, rotational feedback pathway; GIA, gravitoinertial acceleration; Cbll, cerebellum or cerebellar; g, gravity; i, inertia; SGF, somatogravic feedback pathway.</dd></div>
+<img alt="rvs-2025-026f1.jpg" width="100%" style="cursor:pointer" src="/upload//thumbnails/rvs-2025-026f1.jpg">
+</div>
+<div class="fig panel">
+<b>Fig. 2.</b><a id="f2-rvs-2025-026"><!-- named anchor --></a><div><dd class="first" id="idm139970135855616">Optimization results for velocity-storage parameters (A) and two feedback gains (B). (A) Optimization of velocity-storage integrator (VSI). Prior to optimization, the simulated post-rotatory eye velocity shows an exponential decay with a time constant (Tc) of 17.5 seconds. After optimization, the gain and Tc are adjusted to 0.12 and 10.90 seconds, respectively, resulting in a post-rotatory eye velocity decay closely matching the target Tc of 11.4 seconds. (B) Optimization of rotational and somatogravic feedback gains (SFGs). Before optimization, the simulated post-rotatory eye velocity after nose-down (ND) tilt shows an exponential decay with a Tc of 3.4 seconds. After optimization, when the gains of rotational and somatogravic feedback are adjusted to 0.16 and 0.76, respectively, the simulated data match the target data. CW, clockwise; CCW, counterclockwise; RF, rotational feedback; SPV, slow-phase velocity.</dd></div>
+<img alt="rvs-2025-026f2.jpg" width="100%" style="cursor:pointer" src="/upload//thumbnails/rvs-2025-026f2.jpg">
+</div>
+<div class="fig panel">
+<b>Fig. 3.</b><a id="f3-rvs-2025-026"><!-- named anchor --></a><div><dd class="first" id="idm139970135852032">Modeling and optimization of linear velocity integrator (LVI). (A) Model of the LVI, consisting of a gain and a leaky integrator. The unit is converted from g/sec to m/sec and further scaled by a distance of 1 m to approximate velocity in °/sec. (B) Optimization of LVI parameters. Before optimization, the simulated post-rotatory eye velocity after nose-down (ND) tilt shows an exponential decay with a time constant (Tc) of 3.7 seconds. After optimization, when the gain of the LVI and the leak rate are adjusted to 0.60 seconds and 12.5 per second (Tc, 0.08 seconds), respectively. The simulated data become consistent with the target data (5.5 seconds), which reflects the combined angular and translational vestibulo-ocular reflex. CCW, counterclockwise; CW, clockwise; SPV, slow-phase velocity.</dd></div>
+<img alt="rvs-2025-026f3.jpg" width="100%" style="cursor:pointer" src="/upload//thumbnails/rvs-2025-026f3.jpg">
+</div>
+<div class="fig panel">
+<b>Fig. 4.</b><a id="f4-rvs-2025-026"><!-- named anchor --></a><div><dd class="first" id="idm139970135848576">Model prediction of post-rotatory tilt and barbecue-spit rotation. (A) Model prediction of eye movements after counterclockwise (CCW) rotation at 100°/sec followed by a tilt in four different head orientations. The clockwise (CW) post-rotatory cue generates a CCW angular vestibulo-ocular reflex (AVOR) regardless of tilt position, while the centrally generated inertia cue generates a translational vestibulo-ocular reflex (TVOR). The latter is synergistic with the angular reflex in the nose-up and left-ear-down positions, but antagonistic in the nose-down and right-ear-down positions. (B) Model prediction of eye movements during earth-horizontal barbecue-spit rotation at 100°/sec in the counterclockwise direction. The simulated eye velocity shows a steady-state bias and a sinusoidal modulation. The dashed line represents the bias term observed in human experiments, highlighting the difference between the model and experimental data. SPV, slow-phase velocity; GIA, gravitoinertial acceleration; G, gravity; I, inertia; HV-X, HV-Y, and HV-Z, head velocity in the roll, pitch, and yaw axes; Tc, time constant.</dd></div>
+<img alt="rvs-2025-026f4.jpg" width="100%" style="cursor:pointer" src="/upload//thumbnails/rvs-2025-026f4.jpg">
+</div>
+<dl class="txt">
+<h4 class="link-target" id='sec07'>REFERENCES</h4>
+<ul class="reference">
+<li id="b1-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>1. Leigh RJ, Zee DS. The neurology of eye movements. 5th ed. Oxford University Press; 2015.</span></li>
+<li id="b2-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>2. Raphan T, Matsuo V, Cohen B. Velocity storage in the vestibulo-ocular reflex arc (VOR). Exp Brain Res 1979;35:229–248. </span><a href='https://doi.org/10.1007/bf00236613' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/108122' target='_blank'>PubMed</a><a href='http://link.springer.com/content/pdf/10.1007/BF00236613.pdf' target='_blank'>PDF</a></li>
+<li id="b3-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>3. Goldberg JM, Fernandez C. Physiology of peripheral neurons innervating semicircular canals of the squirrel monkey. I. Resting discharge and response to constant angular accelerations. J Neurophysiol 1971;34:635–660. </span><a href='https://doi.org/10.1152/jn.1971.34.4.635' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/5000362' target='_blank'>PubMed</a></li>
+<li id="b4-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>4. Choi J. Models for response dynamics of vestibular end organs: a review. Res Vestib Sci 2025;24:10–19. </span><a href='https://doi.org/10.21790/rvs.2024.027' target='_blank'>Article</a><a href='http://e-rvs.org/upload/pdf/rvs-2024-027.pdf' target='_blank'>PDF</a></li>
+<li id="b5-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>5. Katz E, Vianney de Jong JM, Buettner-Ennever J, Cohen B. Effects of midline medullary lesions on velocity storage and the vestibulo-ocular reflex. Exp Brain Res 1991;87:505–520. </span><a href='https://doi.org/10.1007/bf00227076' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/1783021' target='_blank'>PubMed</a><a href='http://link.springer.com/content/pdf/10.1007/BF00227076.pdf' target='_blank'>PDF</a></li>
+<li id="b6-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>6. Wearne S, Raphan T, Cohen B. Control of spatial orientation of the angular vestibuloocular reflex by the nodulus and uvula. J Neurophysiol 1998;79:2690–2715. </span><a href='https://doi.org/10.1152/jn.1998.79.5.2690' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/9582239' target='_blank'>PubMed</a></li>
+<li id="b7-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>7. Solomon D, Cohen B. Stimulation of the nodulus and uvula discharges velocity storage in the vestibulo-ocular reflex. Exp Brain Res 1994;102:57–68. </span><a href='https://doi.org/10.1007/bf00232438' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/7895799' target='_blank'>PubMed</a><a href='http://link.springer.com/content/pdf/10.1007/BF00232438.pdf' target='_blank'>PDF</a></li>
+<li id="b8-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>8. Laurens J, Angelaki DE. The functional significance of velocity storage and its dependence on gravity. Exp Brain Res 2011;210:407–422. </span><a href='https://doi.org/10.1007/s00221-011-2568-4' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/21293850' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/3653597' target='_blank'>PMC</a><a href='http://link.springer.com/content/pdf/10.1007/s00221-011-2568-4.pdf' target='_blank'>PDF</a></li>
+<li id="b9-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>9. Waespe W, Cohen B, Raphan T. Dynamic modification of the vestibulo-ocular reflex by the nodulus and uvula. Science 1985;228:199–202. </span><a href='https://doi.org/10.1126/science.3871968' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/3871968' target='_blank'>PubMed</a></li>
+<li id="b10-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>10. Cohen B, Wearne S, Dai M, Raphan T. Spatial orientation of the angular vestibulo-ocular reflex. J Vestib Res 1999;9:163–172. </span><a href='https://doi.org/10.3233/ves-1999-9303' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/10436469' target='_blank'>PubMed</a></li>
+<li id="b11-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>11. Cohen B, John P, Yakushin SB, Buettner-Ennever J, Raphan T. The nodulus and uvula: source of cerebellar control of spatial orientation of the angular vestibulo-ocular reflex. Ann N Y Acad Sci 2002;978:28–45. </span><a href='https://doi.org/10.1111/j.1749-6632.2002.tb07553.x' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/12582039' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/12951418' target='_blank'>PMC</a></li>
+<li id="b12-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>12. Merfeld DM. Modeling the vestibulo-ocular reflex of the squirrel monkey during eccentric rotation and roll tilt. Exp Brain Res 1995;106:123–134. </span><a href='https://doi.org/10.1007/bf00241362' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/8542968' target='_blank'>PubMed</a><a href='http://link.springer.com/content/pdf/10.1007/BF00241362.pdf' target='_blank'>PDF</a></li>
+<li id="b13-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>13. Seidman SH, Paige GD, Tomlinson RD, Schmitt N. Linearity of canal-otolith interaction during eccentric rotation in humans. Exp Brain Res 2002;147:29–37. </span><a href='https://doi.org/10.1007/s00221-002-1214-6' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/12373366' target='_blank'>PubMed</a><a href='http://link.springer.com/content/pdf/10.1007/s00221-002-1214-6.pdf' target='_blank'>PDF</a></li>
+<li id="b14-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>14. Merfeld DM, Zupan L, Peterka RJ. Humans use internal models to estimate gravity and linear acceleration. Nature 1999;398:615–618. </span><a href='https://doi.org/10.1038/19303' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/10217143' target='_blank'>PubMed</a><a href='http://www.nature.com/articles/19303.pdf' target='_blank'>PDF</a></li>
+<li id="b15-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>15. Angelaki DE, Shaikh AG, Green AM, Dickman JD. Neurons compute internal models of the physical laws of motion. Nature 2004;430:560–564. </span><a href='https://doi.org/10.1038/nature02754' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/15282606' target='_blank'>PubMed</a><a href='http://www.nature.com/articles/nature02754.pdf' target='_blank'>PDF</a></li>
+<li id="b16-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>16. MacNeilage PR, Ganesan N, Angelaki DE. Computational approaches to spatial orientation: from transfer functions to dynamic Bayesian inference. J Neurophysiol 2008;100:2981–2996. </span><a href='https://doi.org/10.1152/jn.90677.2008' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/18842952' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/2604843' target='_blank'>PMC</a></li>
+<li id="b17-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>17. Yakusheva TA, Shaikh AG, Green AM, Blazquez PM, Dickman JD, Angelaki DE. Purkinje cells in posterior cerebellar vermis encode motion in an inertial reference frame. Neuron 2007;54:973–985. </span><a href='https://doi.org/10.1016/j.neuron.2007.06.003' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/17582336' target='_blank'>PubMed</a></li>
+<li id="b18-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>18. Merfeld DM, Zupan LH. Neural processing of gravitoinertial cues in humans. III. Modeling tilt and translation responses. J Neurophysiol 2002;87:819–833. </span><a href='https://doi.org/10.1152/jn.00485.2001' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/11826049' target='_blank'>PubMed</a></li>
+<li id="b19-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>19. Choi JY, Park YM, Lee SH, et al. Linear vertigo in benign paroxysmal positional vertigo: prevalence and mechanism. Cerebellum 2021;20:160–168. </span><a href='https://doi.org/10.1007/s12311-020-01196-6' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/33015731' target='_blank'>PubMed</a><a href='https://link.springer.com/content/pdf/10.1007/s12311-020-01196-6.pdf' target='_blank'>PDF</a></li>
+<li id="b20-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>20. Zupan LH, Peterka RJ, Merfeld DM. Neural processing of gravito-inertial cues in humans. I. Influence of the semicircular canals following post-rotatory tilt. J Neurophysiol 2000;84:2001–2015. </span><a href='https://doi.org/10.1152/jn.2000.84.4.2001' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/11024093' target='_blank'>PubMed</a></li>
+<li id="b21-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>21. Merfeld DM, Zupan LH, Gifford CA. Neural processing of gravito-inertial cues in humans. II. Influence of the semicircular canals during eccentric rotation. J Neurophysiol 2001;85:1648–1660. </span><a href='https://doi.org/10.1152/jn.2001.85.4.1648' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/11287488' target='_blank'>PubMed</a></li>
+<li id="b22-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>22. Walker MF, Tian J, Shan X, Tamargo RJ, Ying H, Zee DS. The cerebellar nodulus/uvula integrates otolith signals for the translational vestibulo-ocular reflex. PLoS One 2010;5:e13981. </span><a href='https://doi.org/10.1371/journal.pone.0013981' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/21085587' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/2981566' target='_blank'>PMC</a></li>
+<li id="b23-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>23. Chen A, DeAngelis GC, Angelaki DE. A comparison of vestibular spatiotemporal tuning in macaque parietoinsular vestibular cortex, ventral intraparietal area, and medial superior temporal area. J Neurosci 2011;31:3082–3094. </span><a href='https://doi.org/10.1523/jneurosci.4476-10.2011' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/21414929' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/3062513' target='_blank'>PMC</a></li>
+<li id="b24-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>24. Jaschinski W, Jainta S, Hoormann J, Walper N. Objective vs subjective measurements of dark vergence. Ophthalmic Physiol Opt 2007;27:85–92. </span><a href='https://doi.org/10.1111/j.1475-1313.2006.00448.x' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/17239194' target='_blank'>PubMed</a></li>
+<li id="b25-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>25. Scarfe P, Hibbard PB. A Bayesian model of distance perception from ocular convergence. PLoS Comput Biol 2025;21:e1013506. </span><a href='https://doi.org/10.1371/journal.pcbi.1013506' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/41042817' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/12513659' target='_blank'>PMC</a></li>
+<li id="b26-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>26. Lee SU, Choi JY, Kim HJ, Park JJ, Zee DS, Kim JS. Impaired tilt suppression of post-rotatory nystagmus and cross-coupled head-shaking nystagmus in cerebellar lesions: image mapping study. Cerebellum 2017;16:95–102. </span><a href='https://doi.org/10.1007/s12311-016-0772-2' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/26969184' target='_blank'>PubMed</a><a href='http://link.springer.com/content/pdf/10.1007/s12311-016-0772-2.pdf' target='_blank'>PDF</a></li>
+<li id="b27-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>27. Wall C, Furman JM. Nystagmus responses in a group of normal humans during earth-horizontal axis rotation. Acta Otolaryngol 1989;108:327–335. </span><a href='https://doi.org/10.3109/00016488909125536' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/2589062' target='_blank'>PubMed</a></li>
+<li id="b28-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>28. Benson AJ, Bodin MA. Interaction of linear and angular accelerations on vestibular receptors in man. Aerosp Med 1966;37:144–154. </span><a href='http://www.ncbi.nlm.nih.gov/pubmed/5295433' target='_blank'>PubMed</a></li>
+<li id="b29-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>29. Angelaki DE, Hess BJ. Three-dimensional organization of otolith-ocular reflexes in rhesus monkeys. I. Linear acceleration responses during off-vertical axis rotation. J Neurophysiol 1996;75:2405–2424. </span><a href='https://doi.org/10.1152/jn.1996.75.6.2405' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/8793753' target='_blank'>PubMed</a></li>
+<li id="b30-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>30. Angelaki DE, Merfeld DM, Hess BJ. Low-frequency otolith and semicircular canal interactions after canal inactivation. Exp Brain Res 2000;132:539–549. </span><a href='https://doi.org/10.1007/s002210000364' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/10912835' target='_blank'>PubMed</a><a href='http://link.springer.com/content/pdf/10.1007/s002210000364.pdf' target='_blank'>PDF</a></li>
+<li id="b31-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>31. Angelaki DE. Three-dimensional organization of otolith-ocular reflexes in rhesus monkeys. III. Responses To translation. J Neurophysiol 1998;80:680–695. </span><a href='https://doi.org/10.1152/jn.1998.80.2.680' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/9705461' target='_blank'>PubMed</a></li>
+<li id="b32-rvs-2025-026" name="jats-ref-pub" class="ref_layer"><span>32. Angelaki DE, Hess BJ. Three-dimensional organization of otolith-ocular reflexes in rhesus monkeys. II. Inertial detection of angular velocity. J Neurophysiol 1996;75:2425–2440. </span><a href='https://doi.org/10.1152/jn.1996.75.6.2425' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/8793754' target='_blank'>PubMed</a></li>
+</ul>
+</dl>
+</div>
+		
+		<div class="articleCon" id='a_data' style='height:0; overflow:hidden;'>
+			<h4>Figure & Data</h4>
+		</div>
+
+		<div class="articleCon" id='a_references' style='height:0; overflow:hidden;'>
+			<h4>References</h4>
+			<ul class="reference"></ul>
+		</div>
+
+		<div class="articleCon" id='a_citations' style='height:0; overflow:hidden;'>
+			<h4>Citations</h4>
+			<div style="font-size:11pt;color:#647BBD;padding-top:3px;padding-bottom:10px">Citations to this article as recorded by&nbsp;&nbsp;<img src="https://assets.crossref.org/logo/crossref-logo-landscape-200.svg"  alt='' style="height:34px;" align="bottom" alt="Crossref logo"></div>
+			
+			<ul class='citations'></ul>		</div>
+
+		<div class="articleCon" id='a_metrics' style='height:0; overflow:hidden;'>
+		
+  <script type="text/javascript">
+	var chartmetrics1 = null;
+	var chartmetrics2 = null;
+	var chartmetrics3 = null;
+
+  window.onload = function () {
+    chartmetrics1 = new CanvasJS.Chart("metrics1",
+    {      
+        title:{
+            text: "Hits and Downloads"
+        },
+        animationEnabled: true,
+        axisY :{
+            includeZero: false,
+            prefix: ""
+        },
+        toolTip: {
+            shared: true,
+            content: "<span style='\"'color: {color};'\"'><strong>{name}</strong></span> <span style='\"'color: dimgrey;'\"'>{y}</span> "
+        },
+        legend: {
+            fontSize: 13
+        },
+        data: [
+        {    
+            type: "splineArea", 
+            showInLegend: true,
+            name: "Hits",
+			color: "rgba(54, 158, 173,.9)",
+            dataPoints: [
+				{ x: new Date(2026, 7), y: 80 },
+{ x: new Date(2026, 6), y: 268 },
+{ x: new Date(2026, 5), y: 244 },
+{ x: new Date(2026, 4), y: 304 },
+{ x: new Date(2026, 3), y: 122 },
+{ x: new Date(2026, 2), y: 130 }
+				]
+			},
+			{        
+  
+				type: "splineArea", 
+				showInLegend: true,
+				name: "Downloads",        
+				color: "rgba(169, 105, 106,.9)",
+				dataPoints: [
+				{ x: new Date(2026, 7), y: 1 },
+{ x: new Date(2026, 5), y: 4 },
+{ x: new Date(2026, 4), y: 6 },
+{ x: new Date(2026, 3), y: 2 },
+{ x: new Date(2026, 2), y: 6 }
+
+				]
+			}
+
+        ]
+    });
+
+	chartmetrics1.render();
+	chartmetrics1 ={};
+
+	
+		
+}
+
+</script>
+
+<script type="text/javascript" src="/script/canvasjs.min.js"></script>
+
+<table border="0" width="100%" cellpadding="0" cellspacing="0" align="center" style="padding-left:0px">
+<tr>
+	<td valign="top" style="padding:10px 20px 10px 20px;"><div id="metrics1" style="height: 250px; width: 100%;"></div></td>
+</tr>
+
+
+</table>
+
+<br/>
+
+		</div>
+		<!-- //articleCon -->
+
+		<div class="articleAside view_aside_content ">
+			<ul class="moreInfo">		
+				<li><a href="view.php?viewtype=pubreader&number=1016"><img src="/image/pubreader.png" alt="PubReader" border="0"/> PubReader</a></li><li><a style='cursor: pointer;' onclick='journal_download("epub", "1016", "path=L2hvbWUvdmlydHVhbC9lLXJ2cy9qb3VybmFsL3VwbG9hZC9wZGYvLi4vZXB1Yi9ydnMtMTAxNi5lcHVi&filename=cnZzLTEwMTYuZXB1Yg==")'><img src="/image/ePub.png" alt="ePub Link" border="0"/>ePub Link</a></li>
+				<li class="cited_view">	
+					<a href="#" target="_blank"><img src="../image/cited.png" alt="">Cite</a>	
+					<dl class="popupWrap popupCite">
+						<dt><b>Cite</b></dt>
+						<dd>
+							<div id='cited_text' class="popupCon"></div>
+							<div class="btn">
+								<form id="cited_btn" name="cited_btn" action="" method="post">
+									<fieldset>
+										<input type='hidden' name='number' value='1016'>
+										<input id="clip_target" type="text" style="position:absolute;top:-9999em;"/>
+										<legend>export</legend>
+										<a href="#" class="btnPoint">Copy</a>
+
+										<a href="#" class="btnPoint_down">Download</a>
+
+										<label>Format</label>
+										<select style='border: 1px solid #C1C1C1;padding-left:2px;'>
+											<option value="NLM">NLM</option><option value="AMA">AMA</option><option value="APA">APA</option><option value="MLA">MLA</option>										</select>
+									</fieldset>
+								</form>
+							</div>
+						</dd>
+						<dd class="close"><a href="#">Close</a></dd>
+					</dl>
+
+					<style>
+						div.div_dc_back .dc_info {
+							border:1px solid #EAEAEA;
+							background:#F5F5F5;
+							padding:20px 15px 15px 22px;
+							margin-bottom:36px;
+
+						}
+						div.div_dc_back .btn_download {
+							 background-color: #69ADDE;
+							font-size: 14px;
+							color: #FFFFFF;
+							border: 0;
+							cursor: pointer;
+							padding: 12px 50px 12px 50px;
+
+						}
+						div.div_dc_back ul li{
+							text-indent: -23px;
+							padding-left: 23px;
+							padding-top:10px;
+						}
+						div.div_dc_back div.div_dc_dc{
+							max-width:780px;
+							padding-right:28px;
+							padding-left:28px;
+						}
+						div.div_dc_back div.div_dc a{ width:100px;  height: 20px; vertical-align: revert; color:#0056af;  }
+						div.div_dc_back .popupWrap.popupCite {
+								width: calc(100% - 60px);
+								max-width: 780px;
+								position: absolute;
+								left: 50%;
+								top: 50%;
+								transform: translate(-50%, -50%);
+								background-color: #fff;
+								box-sizing: border-box;
+								padding:0px;
+								}
+						
+						div.div_dc_back {
+							display: none;
+							z-index: 100;
+							position: fixed;
+							left: 0;
+							top: 0;
+							width: 100%;
+							height: 100%;
+							background-color: rgba(0,0,0,.5);								
+							}
+						div.div_dc_back .popupWrap.popupCite:before {
+						
+							display: none;
+							width: 0px;
+							height: 0px;
+							background-color: #fff;
+							content: " ";
+							transform: rotate(45deg);
+						}
+						div.div_dc_back .table_dc {
+							border:0px;
+						}
+						div.div_dc_back .table_dc td{ border:0px;}
+						
+						element.style {
+						}
+						div.div_dc_back table input[type=radio], div.div_dc_back table input[type=checkbox] {
+							vertical-align: top;
+							margin: 7px 10px 0 0px;
+						}
+					</style>
+
+					<div class="div_dc_back">
+						<dl class="popupWrap popupCite" >
+							<dt style="text-align:center;font-size:20pt;padding:19px 0px;background: #69ADDE; color: #fff;">Download Citation</dt>
+							<dd>
+								<form name="myform" action="/journal/view.php?number=1016" method="post" target="_self">
+								<input type="hidden" name="mode" value="citation_download">
+								<input type="hidden" name="number" value="1016">
+
+								<div class="div_dc_dc">
+									<table border="1" width="100%" cellpadding="0" cellspacing="0" align="center"  class="table_dc">				
+										<tr>
+											<td style="padding:30px 0px 20px 0px; line-height:155%;text-align: center;font-size:1.05em;">
+												Download a citation file in RIS format that can be imported by all major citation management software, including EndNote, ProCite, RefWorks, and Reference Manager.</p>
+											</td>
+										</tr>
+
+										<tr>
+											<td style="padding-left:20px;line-height:120%;text-align: justify;"><B>Format:</B><br/>
+												<ul>
+													<li><input type="radio" name="file_format" id="ris" value="ris" checked="checked" style='margin-top:3px;'>RIS &mdash; For EndNote, ProCite, RefWorks, and most other reference management software</li>
+													<li><input type="radio" name="file_format" id="bib" value="bib" style='margin-top:3px;'>BibTeX &mdash; For JabRef, BibDesk, and other BibTeX-specific software</li>
+												</ul>
+											</td>
+										</tr>
+
+										<tr>
+											<td style="padding-left:20px;padding-top:30px;line-height:120%;text-align: justify;"><B>Include:</B><br/>
+											<ul>
+												<li><input type='radio' name='ab_include' value='cit' id='cit' checked='checked' style='margin-top:3px;'>Citation for the content below</li>
+												<li><label for='abs'><input type='radio' name='ab_include' value='abs' id='abs' style='margin-top:3px;'>Citation and abstract for the content below</li>
+											</ul>
+											</td>
+										</tr>
+
+										<tr>
+											<td style="padding:25px 20px 30px 20px;line-height:120%;text-align:center;">
+												<input type='submit'value='Download Citation(s)' class="btn_download" style='font-weight:bold;'>
+											</td>
+										</tr>
+						
+										<tr>
+											<td>
+
+											<div class="dc_info">
+
+												<div style="font-size: 15px;line-height: 1.2em;text-align: justify;">Optimization of velocity-storage model using human data: a computational modeling study</div>
+												<div>
+												<em>Res Vestib Sci.</em> 2026;25(1):27-37. &nbsp;&nbsp;Published online March 12, 2026													<div class="div_dc"><span style="font-size: 15px;">DOI: <a href="https://doi.org/10.21790/rvs.2025.026"  class="doi_link" style="width;0px;text-decoration:none;" target="_blank">https://doi.org/10.21790/rvs.2025.026</a></span>													</div>
+												</div>
+											</div>
+
+											</td>
+										</tr>
+									</table>
+								</div>
+								</form>	
+							</dd>
+							<dd class="close_ic"><a href="#">Close</a></dd>
+						</dl>
+					</div>
+				</li>
+
+									<script>
+						function goPage(doi) {
+							var f = document.paging;
+							f.doi.value = doi;
+							f.action = "./scholar_xmls.php";
+							f.method = "post"
+							f.submit();
+						};
+					</script>
+
+					<form name="paging">
+						<input type="hidden" name="doi"/>
+					</form>	
+
+					<li><a href="javascript:goPage('10.21790/rvs.2025.026');"><img src="/image/icon/icon_xml.gif" alt="XML Download" border="0"/>XML Download</a></li>
+							</ul>
+
+						<script>
+			//altmetric-embed 새창연결
+			function blank_action(){
+				$(".altmetric-embed").find('a').attr('target','_blank');
+			}
+			</script>
+
+			<ul style='border-left:1px solid #ddd;border-right:1px solid #ddd;border-bottom:1px solid #ddd;'>
+				<li style='padding:12px 0px 0px;text-align:center;'>
+					<script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
+					<div data-badge-details="right" data-badge-type="donut" data-doi="10.21790/rvs.2025.026" onclick="blank_action()" data-condensed="true" data-hide-no-mentions="true" class="altmetric-embed" style='display:inline-block;'></div>
+				</li>
+			</ul>
+			
+						<dl class="figure">
+				<dt>Figure</dt>
+				<dd style='position:static;'>
+					<ul class='figure_slide'>
+													<li><img src="../upload/thumbnails/rvs-2025-026f1.jpg" alt="0" style="cursor:pointer"></li>
+													<li><img src="../upload/thumbnails/rvs-2025-026f2.jpg" alt="1" style="cursor:pointer"></li>
+													<li><img src="../upload/thumbnails/rvs-2025-026f3.jpg" alt="2" style="cursor:pointer"></li>
+													<li><img src="../upload/thumbnails/rvs-2025-026f4.jpg" alt="3" style="cursor:pointer"></li>
+							
+					</ul>
+					<div class="slider_playt_a">
+						<button class="pasue">pasue</button>
+						<button class="play">play</button>
+					</div>
+
+										<link rel="stylesheet" href="/css/slick.css">
+					<script src="/script/slick.js"></script>
+					<script>
+					$('.figure_slide').slick({
+						dots: true,
+						arrows:false,
+						infinite: true,
+						speed: 300,
+						autoplay: true,
+						pauseOnDotsHover:false,
+						slidesToShow: 1,
+						adaptiveHeight: false
+					});
+					$('.slider_playt_a button').on('click', function() {
+						$(this).removeClass('active');
+						$(this).addClass('nactive');
+						$(this).siblings('button').addClass('active');
+						$(this).siblings('button').removeClass('nactive');
+					});
+					$('.pasue').on('click', function() {
+						$('.hot_list').slick('slickPause')
+					});
+					$('.play').on('click', function() {
+						$('.hot_list').slick('slickPlay')
+					});
+					</script>
+									</dd>
+	
+			</dl>
+			
+					</div>
+		<!-- //articleAside -->
+
+
+	</div>
+	<!-- //contents -->
+	
+		<script type="text/javascript" src="https://www.m2-pi.com/script/figure_viewer.js?t=20260810201131"></script>
+	<link rel="stylesheet" href="https://www.m2-pi.com/css/image-figure.css?t=20260810201131">
+	<div class="image_figure_wrap">
+		<div class="image_figure_progress_wrap dp_flex jc_sb">
+			<div class="dp_flex_wauto">
+				<div class="image_figure_progress dp_flex al_c jc_c">
+					<div class="dp_flex_wauto al_c">
+						<button id="zoom-out" class="btn btn-secondary">축소</button>
+						<div class="progress" id="progress">
+							<div class="progress-bar" id="progress-bar"></div>
+						</div>
+						<button id="zoom-in" class="btn btn-primary">확대</button>
+					</div>
+				</div>
+				<div class="figure_top_title">Optimization of velocity-storage model using human data: a computational modeling study</div>
+			</div>
+			<div class="figure_close_btn dp_flex_wato">
+				<button type="button" class="close"></button>
+			</div>
+		</div>
+		<div class="dp_flex jc_sb h100p">
+			<div class="figure-image-container-wrap">
+				<div id="figure-image-container" class="dp_flex_wauto al_c jc_c">
+
+					<!--img id="image" src="/image/test_img.jpg" alt="Image"-->
+
+											<img id="" src="../upload/thumbnails/rvs-2025-026f1.jpg" alt="Image">
+											<img id="" src="../upload/thumbnails/rvs-2025-026f2.jpg" alt="Image">
+											<img id="" src="../upload/thumbnails/rvs-2025-026f3.jpg" alt="Image">
+											<img id="" src="../upload/thumbnails/rvs-2025-026f4.jpg" alt="Image">
+									</div>
+				<div class="figure_arrow">
+					<button type="button" class="prev"></button>
+					<button type="button" class="next"></button>
+				</div>
+			</div>
+			<div class="figure_content">
+							<div>
+					<strong>Fig. 1.</strong> The velocity-storage model and the human data adopted to optimize the model. (A) The three gain terms and one leak rate (indicated by color-filled triangles, a–d) were subjected to optimization. Note that the leak rate of the velocity-storage integrator (VSI; b) is the inverse of the time constant. (B) Time constant of original data and time constant for optimization process. In the nose-down position, regardless of rotational direction, the translational vestibulo-ocular reflex (VOR) is antagonistic to the angular VOR. In contrast, in the nose-up position, they are always synergistic. Therefore, the time constants for clockwise (CW) and counterclockwise (CCW) rotations can be averaged to yield more robust estimates. By subsequently averaging the nose-up and nose-down data, the translational VOR component can be canceled out, leaving only the angular VOR component. For the details, refer to the main text and references. For the data source, refer to references [16] and [17]. CV, canal-sensed angular velocity; RF, rotational feedback pathway; GIA, gravitoinertial acceleration; Cbll, cerebellum or cerebellar; g, gravity; i, inertia; SGF, somatogravic feedback pathway.				</div>
+							<div>
+					<strong>Fig. 2.</strong> Optimization results for velocity-storage parameters (A) and two feedback gains (B). (A) Optimization of velocity-storage integrator (VSI). Prior to optimization, the simulated post-rotatory eye velocity shows an exponential decay with a time constant (Tc) of 17.5 seconds. After optimization, the gain and Tc are adjusted to 0.12 and 10.90 seconds, respectively, resulting in a post-rotatory eye velocity decay closely matching the target Tc of 11.4 seconds. (B) Optimization of rotational and somatogravic feedback gains (SFGs). Before optimization, the simulated post-rotatory eye velocity after nose-down (ND) tilt shows an exponential decay with a Tc of 3.4 seconds. After optimization, when the gains of rotational and somatogravic feedback are adjusted to 0.16 and 0.76, respectively, the simulated data match the target data. CW, clockwise; CCW, counterclockwise; RF, rotational feedback; SPV, slow-phase velocity.				</div>
+							<div>
+					<strong>Fig. 3.</strong> Modeling and optimization of linear velocity integrator (LVI). (A) Model of the LVI, consisting of a gain and a leaky integrator. The unit is converted from g/sec to m/sec and further scaled by a distance of 1 m to approximate velocity in °/sec. (B) Optimization of LVI parameters. Before optimization, the simulated post-rotatory eye velocity after nose-down (ND) tilt shows an exponential decay with a time constant (Tc) of 3.7 seconds. After optimization, when the gain of the LVI and the leak rate are adjusted to 0.60 seconds and 12.5 per second (Tc, 0.08 seconds), respectively. The simulated data become consistent with the target data (5.5 seconds), which reflects the combined angular and translational vestibulo-ocular reflex. CCW, counterclockwise; CW, clockwise; SPV, slow-phase velocity.				</div>
+							<div>
+					<strong>Fig. 4.</strong> Model prediction of post-rotatory tilt and barbecue-spit rotation. (A) Model prediction of eye movements after counterclockwise (CCW) rotation at 100°/sec followed by a tilt in four different head orientations. The clockwise (CW) post-rotatory cue generates a CCW angular vestibulo-ocular reflex (AVOR) regardless of tilt position, while the centrally generated inertia cue generates a translational vestibulo-ocular reflex (TVOR). The latter is synergistic with the angular reflex in the nose-up and left-ear-down positions, but antagonistic in the nose-down and right-ear-down positions. (B) Model prediction of eye movements during earth-horizontal barbecue-spit rotation at 100°/sec in the counterclockwise direction. The simulated eye velocity shows a steady-state bias and a sinusoidal modulation. The dashed line represents the bias term observed in human experiments, highlighting the difference between the model and experimental data. SPV, slow-phase velocity; GIA, gravitoinertial acceleration; G, gravity; I, inertia; HV-X, HV-Y, and HV-Z, head velocity in the roll, pitch, and yaw axes; Tc, time constant.				</div>
+							<button type="button" class="info"></button>
+			</div>
+		</div>
+		<div class="figure_bottom_gallery">
+			<div class="figure_gallery_wrap">
+				<div class="dp_flex">
+										<!--div>
+						<h3>Fig. 1.</h3>
+						<button type="button" class="figure_gallery_button"><img src="../upload/thumbnails/rvs-2025-026f1.jpg" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+										<!--div>
+						<h3>Fig. 2.</h3>
+						<button type="button" class="figure_gallery_button"><img src="../upload/thumbnails/rvs-2025-026f2.jpg" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+										<!--div>
+						<h3>Fig. 3.</h3>
+						<button type="button" class="figure_gallery_button"><img src="../upload/thumbnails/rvs-2025-026f3.jpg" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+										<!--div>
+						<h3>Fig. 4.</h3>
+						<button type="button" class="figure_gallery_button"><img src="../upload/thumbnails/rvs-2025-026f4.jpg" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+																	<div>
+								<h3>Fig. 1.</h3>
+								<button type="button" class="figure_gallery_button" data-index="0">
+									<img src="../upload/thumbnails/rvs-2025-026f1.jpg" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+													<div>
+								<h3>Fig. 2.</h3>
+								<button type="button" class="figure_gallery_button" data-index="1">
+									<img src="../upload/thumbnails/rvs-2025-026f2.jpg" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+													<div>
+								<h3>Fig. 3.</h3>
+								<button type="button" class="figure_gallery_button" data-index="2">
+									<img src="../upload/thumbnails/rvs-2025-026f3.jpg" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+													<div>
+								<h3>Fig. 4.</h3>
+								<button type="button" class="figure_gallery_button" data-index="3">
+									<img src="../upload/thumbnails/rvs-2025-026f4.jpg" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+										</div>
+			</div>
+			<button type="button" class="figure_toggle_btn">ALL FIGURES</button>
+		</div>
+	</div>
+
+
+
+
+
+	<script>
+
+	function error_change(obj) {	
+		var src = obj.getAttribute('src');
+		var _fileLenth = src.length;
+		var _lastDot = src.lastIndexOf('.');
+
+		var ext = src.substring(_lastDot, _fileLenth);
+		var ext = ext.substring(1);
+
+		var file_name = src.substring(0, _lastDot);
+
+		switch(ext) {
+			case "png":
+				obj.setAttribute('src', file_name + ".PNG");
+				break;
+			case "PNG":
+				obj.setAttribute('src', file_name + ".gif");
+				break;
+			case "gif":
+				obj.setAttribute('src', file_name + ".GIF");
+				break;
+			case "GIF":
+				obj.setAttribute('src', file_name + ".jpg");
+				break;
+			case "jpg":
+				obj.setAttribute('src', file_name + ".JPG");
+				break;
+			case "JPG":
+				obj.setAttribute('src', file_name + ".jpeg");
+				break;
+			case "jpeg":
+				obj.setAttribute('src', file_name + ".JPEG");
+				break;
+			case "JPEG":
+				break;
+			default:
+				obj.setAttribute('src', file_name + ".png");
+		}
+
+	}
+
+	</script>
+
+	<script type="text/javascript" src="https://www.m2-pi.com/script/table_viewer.js?t=20260810201131"></script>
+	<link rel="stylesheet" href="https://www.m2-pi.com/css/image-table.css?t=20260810201131">
+	<style>
+
+		#table-image-container table thead tr {background:#CDE4F8;}
+		#table-image-container table tbody tr {background:#ffffff;}
+		#table-image-container table th,table table td { padding:5px; word-break:keep-all; }
+
+	</style>
+
+	<div class="image_table_wrap">
+		<div class="image_table_progress_wrap dp_flex jc_sb">
+			<div class="dp_flex_wauto">
+				<!--div class="image_table_progress dp_flex al_c jc_c">
+					<div class="dp_flex_wauto al_c">
+						<button id="zoom-out" class="btn btn-secondary">축소</button>
+						<div class="progress" id="progress">
+							<div class="progress-bar" id="progress-bar"></div>
+						</div>
+						<button id="zoom-in" class="btn btn-primary">확대</button>
+					</div>
+				</div-->
+				<div class="table_top_title">Optimization of velocity-storage model using human data: a computational modeling study</div>
+			</div>
+			<div class="table_close_btn dp_flex_wato">
+				<button type="button" class="close"></button>
+			</div>
+		</div>
+		<div class="dp_flex jc_sb h100p">
+			<div class="table-image-container-wrap">
+				<div id="table-image-container" class="dp_flex_wauto al_c jc_c">
+
+					<div>
+										</div>
+
+
+				</div>
+
+				<div class="table_arrow">
+					<button type="button" class="prev"></button>
+					<button type="button" class="next"></button>
+				</div>
+			</div>
+			<div class="table_content">
+							<button type="button" class="info"></button>
+			</div>
+		</div>
+		<div class="table_bottom_gallery">
+			<div class="table_gallery_wrap">
+				<div class="dp_flex">
+														</div>
+			</div>
+			<button type="button" class="table_toggle_btn">ALL TABLES</button>
+		</div>
+	</div>
+
+
+	<script type="text/javascript">
+	
+	jQuery(function($) {
+		
+		var useragt = navigator.userAgent.toLowerCase();
+		var target_url = location.href;
+
+		var fig_ck = new Array();
+		$("a[name='figLink']").each(function() {
+			var figName = $(this)[0].hash;
+			
+			//처음 1회 실행
+			if(!fig_ck[figName]) {
+				
+				fig_ck[figName] = true;
+			
+				//Fig Panel 레이아웃 수정
+				var figPanel = $(figName).parent();
+				var figPanel_ch = figPanel.children();
+
+				figPanel.append("<span></span>");
+
+				figPanel_ch.each(function(){
+					if($(this)[0].nodeName=="A") {
+						figPanel.prepend($(this));
+					} else if($(this)[0].nodeName=="IMG") {
+						//figPanel.eq(1)($(this));
+					} else if($(this)[0].nodeName=="B") {
+						figPanel.children().last().prepend($(this));
+					} else if($(this)[0].nodeName=="DIV") {
+						figPanel.children().last().append('&nbsp;' + $(this)[0].innerHTML);
+						$(this).remove();
+					}  else {
+						figPanel.children().last().append($(this));
+					}
+				});
+
+				figPanel.append("<a href=\"./Figure.php?xn=rvs-2025-026.xml&article_dir=&id="+figName.replace('#','')+"&mode=export\" class='download'>Download Figure <img src='../image/icon_download.png' alt='Download Figure'></a>");
+
+				//Fig Panel 위치 이동
+				$(this)[0].parentNode.append($(figName)[0].parentNode);
+			}
+		});
+
+		var table_ck = new Array();
+		$("a[name='tableLink']").each(function() {
+			var tableName = $(this)[0].hash;
+
+			//처음 1회 실행
+			if(!table_ck[tableName]) {
+
+				table_ck[tableName] = true;
+
+				//Table Panel 레이아웃 수정
+				var tablePanel = $(tableName).parent();
+				var tablePanel_ch = tablePanel.children();
+
+				tablePanel_ch.each(function(){
+					if($(this)[0].nodeName=="TABLE") {
+						$(this).wrap("<div class='table' style='cursor:pointer;'></div>");
+					}
+				});
+
+				tablePanel.append("<a href=\"./Table.php?xn=rvs-2025-026.xml&article_dir=&id="+tableName.replace('#','')+"&mode=export\" class='download'>Download Table <img src='../image/icon_download.png' alt='Download Table'></a>");
+				
+				//Table Panel 위치 이동
+				$(this)[0].parentNode.append($(tableName)[0].parentNode);
+			
+			}
+		});
+
+		//Article tab clcik
+		$(".articleMenu ul.menu").on("click", 'li', function(){
+
+			$("#m_tab")[0].innerHTML = $(this)[0].innerHTML;
+
+			if($(this).index()==0) $("ul.conMenu").css({"display": ""});
+			else $("ul.conMenu").css({"display": "none"});
+
+			$(this).siblings().removeClass("on");
+			$(this).addClass("on");
+				
+			$(".articleCon").css({"height": "0","overflow":"hidden"});
+			$(".articleCon")[$(this).index()].style.height="";
+			
+			if($(this).index()==4) {
+				//chartmetrics1.render();
+				//chartmetrics1 ={};
+				
+				//chartmetrics2.render();
+				//chartmetrics2 ={};
+				
+				//chartmetrics3.render();
+				//chartmetrics3 ={};
+			}
+			
+
+			
+
+		});
+
+		//Figure & Data
+		var fig_array = new Array();
+		$(".panel").each(function() {
+			const $data = $(this).clone();
+
+			if($data[0].className=="fig panel"){
+				
+				$data.children().each(function() {
+					if($(this)[0].nodeName=="A") {
+					} else if($(this)[0].nodeName=="IMG") {
+						$("dl.figure dd ul").append("<li></li>"); 
+					} else if($(this)[0].nodeName=="B") {
+					} else if($(this)[0].nodeName=="DIV") {
+					}  else {
+					}
+				});
+			}
+
+			if($data[0].className=="fig panel" || $data[0].className=="table-wrap panel" || $data[0].className=="panel") {
+				$(".articleCon")[1].append($data[0]);
+			}
+
+		});
+		
+		//References
+		$("li[name='jats-ref-pub']").each(function() {
+			const $reference = $(this).clone();
+			$("div#a_references ul.reference").append($reference[0]); 
+		});
+
+
+
+		$('.fig.panel img').on('click', function() {
+			window.name = "0811_1016";
+			var fid = $(this).prev('a').attr('id');
+			var viewer_fid_array = fid.split('-');
+			var viewer_fid = viewer_fid_array[0];
+			var viewer_data_index_value = (viewer_fid.match(/\d+/)[0]-1);
+
+			if(useragt.match(/kakaotalk/i)){
+
+				$('.image_figure_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}else{
+
+				$('.image_figure_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}
+		});
+
+		$('.figure_slide img').on('click', function() {
+			var viewer_data_index_value = $(this).attr('alt');
+			$('.image_figure_wrap').addClass('on');
+			const buttonToClick = document.querySelector('button.figure_gallery_button[data-index="'+viewer_data_index_value+'"]');
+			if (buttonToClick) {
+				buttonToClick.click();
+			}
+		});
+
+		$('.table-wrap.panel .table').on('click', function() {
+
+			var tid = $(this).closest('.table-wrap.panel').find('a').first().attr('id');
+			var viewer_tid_array = tid.split('-');
+			var viewer_tid = viewer_tid_array[0];
+			var viewer_data_index_value = (viewer_tid.match(/\d+/)[0]-1);
+
+			if(useragt.match(/kakaotalk/i)){
+
+				$('.image_table_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button.figure_gallery_button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}else{
+
+				$('.image_table_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button.table_gallery_button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}
+
+		});
+
+
+	});
+
+	function article_email(num) {
+		$("#article_mail").show();
+	}
+
+	function aa_test() {
+		aa_test.render();
+		aa_test ={};
+	}
+
+
+	
+	</script></div>
+<!-- container -->
+
+
+
+<hr />	
+
+<div id="footerWrap">
+	<dl class="allMenu">
+		<dt>
+			<img src="/image/footer_logo.png" alt="Res Vestib Sci : Research in Vestibular Science">
+		</dt>
+		<dd>
+			<ul>
+				<li><a href="/about/" title="About">About</a>
+					<ul>
+					<li><a href="/about/index.php" title="Aims and scope">Aims and scope</a></li>
+<li><a href="/about/about.php" title="About the journal">About the journal</a></li>
+<li><a href="/about/editorial.php" title="Editorial board">Editorial board</a></li>
+<li><a href="/about/management.php" title="Management team">Management team</a></li>
+<li><a href="/about/best_practice.php" title="Best practice">Best practice</a></li>
+<li><a href="/about/contact.php" title="Contact us	">Contact us	</a></li>
+					</ul>
+				</li>
+
+				<li><a href="/articles/archive.php" title="Browse articles">Browse articles&#160;</a>
+					<ul>
+					<li><a href="/articles/archive.php" title="All issues">All issues</a></li>
+<li><a href="/articles/print.php" title="Ahead of print articles">Ahead of print articles</a></li>
+<li><a href="/articles/current.php" title="Current issue">Current issue</a></li>
+<li><a href="/articles/mostread.php" title="Most read articles">Most read articles</a></li>
+<li><a href="/articles/mostcited.php" title="Most cited articles">Most cited articles</a></li>
+<li><a href="/articles/category.php" title="Article category">Article category</a></li>
+<li><a href="/articles/search.php" title="Res Vestib Sci search">Res Vestib Sci search</a></li>
+<li><a href="/articles/author_index.php" title="Author index">Author index</a></li>
+<li><a href="/articles/metrics.php" title="Metrics">Metrics</a></li>
+					</ul>
+				</li>
+
+				<li>
+					<a href="/policy/research_policy.php" title='Publication ethics'>Publication ethics</a>
+					<ul>
+						<li><a href="/policy/ethics.php" >Research & publication ethics</a></li>
+<li><a href="/policy/review.php" >Peer review policy</a></li>
+<li><a href="/policy/access.php" >Copyright & OA policy</a></li>
+<li><a href="/policy/article_sharing.php" >Article sharing policy</a></li>
+<li><a href="/policy/data_archiving.php" >Archiving policy</a></li>
+<li><a href="/policy/data_sharing.php" >Data sharing policy</a></li>
+<li><a href="/policy/preprint.php" >Preprint policy</a></li>
+<li><a href="/policy/advertising.php" >Advertising policy</a></li>
+					</ul>
+				</li>
+				
+				<li><a href="/authors/authors.php" title="For contributors">For contributors&#160;</a>
+					<ul>
+						<li><a href="/authors/authors.php" title="<font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For authors</font>"><font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For authors</font></a></li>
+<li><a href="/authors/authors.php" title="Instructions for authors">Instructions for authors</a></li>
+<li><a href="/authors/checklist.php" title="Author checklist">Author checklist</a></li>
+<li><a href="/authors/copyright_transfer_agreement.php" title="Copyright transfer agreement">Copyright transfer agreement</a></li>
+<li><a href="/authors/conflict_of_interest.php" title="Conflict of interest statement">Conflict of interest statement</a></li>
+<li><a href="/authors/processing_charge.php" title="Article processing charge">Article processing charge</a></li>
+<li><a href="https://submit.e-rvs.org" title="e-Submission">e-Submission</a></li>
+<li><a href="/authors/reviewer.php" title="<font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For reviewers</font>"><font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For reviewers</font></a></li>
+<li><a href="/authors/reviewer.php" title="Instructions for reviewers">Instructions for reviewers</a></li>
+<li><a href="/authors/for_reviewers.php" title="How to become a reviewer">How to become a reviewer</a></li>
+<li><a href="/authors/readership.php" title="<font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For readers</font>"><font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For readers</font></a></li>
+<li><a href="/authors/readership.php" title="Readership">Readership</a></li>
+<li><a href="/authors/subscription.php" title="Subscription">Subscription</a></li>
+<li><a href="/authors/TOCAlerts.php" title="TOC alerts">TOC alerts</a></li>
+					</ul>
+				</li>
+
+			
+			</ul>
+		</dd>
+		<dd class="qrcode"><img src="/image/qrcode.png" alt=""></dd>
+	</dl>
+
+	
+	<div class="footer">&copy; <a href="https://www.vertigo.or.kr/html/?pmode=English"  style="color:#a2a2a2;text-decoration:none;" target="_blank" rel="noopener">Korean Balance Society</a>.
+	
+	<dd class="footer_logo"><a href='https://www.m2-pi.com' target='_blank'><img src="/image/footer_m2pi.png" alt="M2PI"></a></dd>
+	</div>
+	
+	
+</div>
+<!-- //footerWrap -->
+
+</div>
+</body>
+
+<a href="javascript:;" class="top_btn">TOP</a>
+
+</html>
+

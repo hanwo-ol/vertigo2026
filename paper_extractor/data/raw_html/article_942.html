@@ -1,0 +1,1572 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--[if IE 7]><html xmlns="http://www.w3.org/1999/xhtml" lang="eng" xml:lang="eng" class="ie7"><![endif]-->
+<!--[if IE 8]><html xmlns="http://www.w3.org/1999/xhtml" lang="eng" xml:lang="eng" class="ie8"><![endif]-->
+<!--[if IE 9]><html xmlns="http://www.w3.org/1999/xhtml" lang="eng" xml:lang="eng" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!--><html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="eng" xmlns:mml="http://www.w3.org/1998/Math/MathML"><!--<![endif]-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Development of An Algorithm for Slippage-Induced Motion Artifacts Reduction in Video-Nystagmography</title>
+<META NAME="Title" CONTENT="Research in Vestibular Science">
+<META NAME="Subject" CONTENT="Research in Vestibular Science">
+<META NAME="Keywords" CONTENT="Research in Vestibular Science, Res Vestib Sci, Res Vestib Sci, Journal">
+<META NAME="Description" CONTENT="">
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, minimum-scale=1.0, user-scalable=no, target-densityDpi=medium-dpi">
+<link rel="shortcut icon" href="/image/icon/favicon.ico">
+<link type="text/css" rel="stylesheet" charset="UTF-8" href="https://translate.googleapis.com/translate_static/css/translateelement.css">
+<link type="text/css" rel="stylesheet" href="/css/rw.css">
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.9.0/jquery.js" integrity="sha512-jymc62HrooU2gWUYX3egHMUklNxdW0gwAG4sdJP+zy1Z3NilGVJFg8VgU3jNknZ2g9BxK76XRyP5K8j64hr+sA==" crossorigin="anonymous"></script>
+<script type="text/javascript" src="/script/user.js?t=20260810173105"></script>
+
+<link rel="stylesheet" href="/flowplayer/skin/minimalist.css">
+<script src="/flowplayer/flowplayer.min.js"></script>
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({ 
+	SVG: { 
+	  scale: 90, 
+	  linebreaks: {
+		automatic: true, 
+		width: "container" 
+	  } 
+	}, 
+	showProcessingMessages: false, 
+	messageStyle: "none"
+  }); 
+
+
+
+function transText(f) {
+	if(!f.term_all.value) return false;
+}
+</script>
+<script type="text/javascript" src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_SVG" integrity="sha512-fbCw+1lkTjrBjDmGo/CdY8BSo0/5CVX3rZUiC+P6GPs8w3rov7Tr9naNMcHWdtU/0hWg0rGkz/fiPwiAIpz7qA==" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RX2FF8Z20H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-RX2FF8Z20H');
+</script>
+<meta name="citation_fulltext_html_url" content="https://www.e-rvs.org/journal/view.php?number=942"/>
+<meta name="citation_publisher" content="The Korean Balance Society"/>
+<meta name="citation_journal_title" content="Research in Vestibular Science"/>
+<meta name="citation_journal_abbrev" content="Res Vestib Sci"/>
+<meta name="citation_title" content="안진영상에서 안진기의 미끄러짐으로 유발된 동잡음 제거 알고리즘 개발"/>
+<meta name="citation_author" content="Yerin Lee"/>
+<meta name="citation_author_institution" content=""/>
+<meta name="citation_author" content="Young Joon Seo"/>
+<meta name="citation_author_institution" content=""/>
+<meta name="citation_author" content="Sejung Yang"/>
+<meta name="citation_author_institution" content=""/>
+<meta name="citation_author_email" content="syang@yonsei.ac.kr"/>
+<meta name="citation_publication_date" content="2022/12/15"/>
+<meta name="citation_volume" content="21"/>
+<meta name="citation_issue" content="4"/>
+<meta name="citation_firstpage" content="104"/>
+<meta name="citation_lastpage" content="110"/>
+<meta name="citation_doi" content="10.21790/rvs.2022.21.4.104"/>
+<meta name="dc.identifier" content="doi:10.21790/rvs.2022.21.4.104"/>
+<meta name="citation_issn" content="2092-8882">
+<meta name="citation_issn" content="2093-5501">
+<meta name="citation_language" content="English"/>
+<meta name="citation_keywords" content="Vestibular function tests; Benign paroxysmal positional vertigo; Vestibuloocular reflex; Eye-tracking; 전정기능검사; 양성돌발성두위현훈; 전정안구반사; 시선 추적"/>
+<meta name='citation_reference' content='citation_title=Clinical practice guideline: benign paroxysmal positional vertigo (update) executive summary; citation_author=N B hattacharyya; citation_author=SP Gubbels; citation_author=SR Schw artz; citation_author=JA Edlow; citation_author=H El-Kashlan; citation_author=T Fife; citation_journal_title=Otolaryngol Head Neck Surg; citation_volume=156; citation_issue=156; citation_pages=403-16; citation_date=2017;'/>
+<meta name='citation_reference' content='citation_title=Nystagmus in infancy and childhood: characteristics and evidence for treatment; citation_author=RW Hertle; citation_journal_title=Am Orthopt J; citation_volume=60; citation_issue=60; citation_pages=48-58; citation_date=2010;'/>
+<meta name='citation_reference' content='citation_title=Electronystagmography versus videonystagmography; citation_author=MM Ganança; citation_author=HH Caovilla; citation_author=FF Ganança; citation_journal_title=Braz J Otorhinolaryngol; citation_volume=76; citation_issue=76; citation_pages=399-403; citation_date=2010;'/>
+<meta name='citation_reference' content='citation_title=Reinforcement learning-based decision support system for COVID-19; citation_author=R Padmanabhan; citation_author=N Meskin; citation_author=T Khattab; citation_author=M Shraim; citation_author=M Al-Hitmi; citation_journal_title=Biomed Signal Process Control; citation_volume=68; citation_issue=68; citation_pages=102676; citation_date=2021;'/>
+<meta name='citation_reference' content='citation_title=Developing a diagnostic decision support system for benign paroxysmal positional vertigo using a deep-learning model; citation_author=EC Lim; citation_author=JH Park; citation_author=HJ Jeon; citation_author=HJ Kim; citation_author=HJ Lee; citation_author=CG Song; citation_journal_title=J Clin Med; citation_volume=8; citation_issue=8; citation_pages=633; citation_date=2019;'/>
+<meta name='citation_reference' content='citation_title=Machine learning based approach for vestibular disorder diagnostic in videonystagmography; citation_author=AB Slama; citation_author=H Sahli; citation_author=A Mouelhi; citation_author=J Marrakchi; citation_author=H Trabelsi; citation_author=M Sayadi; citation_journal_title=Biomed Res; citation_volume=30; citation_issue=30; citation_pages=571-8; citation_date=2019;'/>
+<meta name='citation_reference' content='citation_title=VertiGo: a pilot project in nystagmus detection via webcam; citation_author=S Reinhardt; citation_author=J Schmidt; citation_author=M Leuschel; citation_author=C Schüle; citation_author=J Schipper; citation_journal_title=Curr Dir Biomed Eng; citation_volume=6; citation_issue=6; citation_pages=20200043; citation_date=2020;'/>
+<meta name='citation_reference' content='citation_title=Auto-pattern recognition for diagnosis in benign paroxysmal positional vertigo using principal component analysis: a preliminary study; citation_author=OH Gw on; citation_author=TH Kong; citation_author=J Key; citation_author=S Y ang; citation_author=YJ Seo; citation_journal_title=Res Vestib Sci; citation_volume=21; citation_issue=21; citation_pages=6-18; citation_date=2022;'/>
+<meta name='citation_reference' content='citation_title=Effect of goggle slippage on the video head impulse test outcome and its mechanisms; citation_author=MW Suh; citation_author=JH Park; citation_author=SI Kang; citation_author=JH Lim; citation_author=MK Park; citation_author=SK Kw on; citation_journal_title=Otol Neurotol; citation_volume=38; citation_issue=38; citation_pages=102-9; citation_date=2017;'/>
+<meta name='citation_reference' content='citation_title=The video Head Impulse Test (vHIT) detects vertical semicircular canal dysfunction; citation_author=HG Macdougall; citation_author=LA McGarvie; citation_author=GM Halmagyi; citation_author=IS Curthoys; citation_author=KP Weber; citation_journal_title=PLoS One; citation_volume=8; citation_issue=8; citation_pages=; citation_date=2013;'/>
+<meta name='citation_reference' content='citation_title=Three-dimensional analysis of nystagmus in benign paroxysmal positional vertigo: new insights into its pathophysiology; citation_author=Y Hayashi; citation_author=J Kanzaki; citation_author=N Etoh; citation_author=K Higashino; citation_author=F Goto; citation_author=E Schneider; citation_journal_title=J Neurol; citation_volume=249; citation_issue=249; citation_pages=1683-8; citation_date=2002;'/>
+<meta name='citation_reference' content='citation_title=Head position and increased head velocity to optimize video head impulse test sensitivity; citation_author=YJ Seo; citation_author=YA Park; citation_author=TH Kong; citation_author=MR Bae; citation_author=SH Kim; citation_journal_title=Eur Arch Otorhinolaryngol; citation_volume=273; citation_issue=273; citation_pages=3595-602; citation_date=2016;'/>
+<meta name='citation_reference' content='citation_title=Comparison of suppression head impulse and conventional head impulse test protocols; citation_author=KJ Roh; citation_author=JY Kim; citation_author=EJ Son; citation_journal_title=Res Vestib Sci; citation_volume=18; citation_issue=18; citation_pages=91-7; citation_date=2019;'/>
+<meta name='citation_reference' content='citation_title=Sitting-up vertigo and trunk retropulsion in patients with benign positional vertigo but without positional nystagmus; citation_author=B Büki; citation_author=L Simon; citation_author=S Garab; citation_author=YW Lundberg; citation_author=H Jünger; citation_author=D Straumann; citation_journal_title=J Neurol Neurosurg Psychiatry; citation_volume=82; citation_issue=82; citation_pages=98-104; citation_date=2011;'/>
+<meta name='citation_reference' content='citation_title=Spontaneous nystagmus in benign paroxysmal positional vertigo; citation_author=A D e Stefano; citation_author=G Kulamarva; citation_author=L Citraro; citation_author=G N eri; citation_author=A Croce; citation_journal_title=Am J Otolaryngol; citation_volume=32; citation_issue=32; citation_pages=185-9; citation_date=2011;'/>
+<meta name='citation_reference' content='citation_title=Diagnosis and management of lateral semicircular canal benign paroxysmal positional vertigo; citation_author=JA White; citation_author=KD Coale; citation_author=PJ Catalano; citation_author=JG Oas; citation_journal_title=Otolaryngol Head Neck Surg; citation_volume=133; citation_issue=133; citation_pages=278-84; citation_date=2005;'/>
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+	<div id="headerWrap">
+		
+		<dl id="skipNavi">
+			<dt>Skip Navigation</dt>
+			<dd><a href="#container">Skip to contents</a></dd>
+		</dl>
+
+		<h1><a href="/"><img src="/image/header_logo.svg" alt="Res Vestib Sci : Research in Vestibular Science"></a></h1>
+
+		<div class="header__container">
+			<ul id="gnb"> 
+				<li>
+					<a href="/about/">About</a> 
+					<ul>
+						<li><a href="/about/index.php">Aims and scope</a></li>
+<li><a href="/about/about.php">About the journal</a></li>
+<li><a href="/about/editorial.php">Editorial board</a></li>
+<li><a href="/about/management.php">Management team</a></li>
+<li><a href="/about/best_practice.php">Best practice</a></li>
+<li><a href="/about/contact.php">Contact us	</a></li>
+ 
+					</ul> 
+				</li> 
+
+				<li>
+					<a href="/articles/archive.php">Browse articles</a>
+					<ul>
+						<li><a href="/articles/archive.php">All issues</a></li>
+<li><a href="/articles/print.php">Ahead of print articles</a></li>
+<li><a href="/articles/current.php">Current issue</a></li>
+<li><a href="/articles/mostread.php">Most read articles</a></li>
+<li><a href="/articles/mostcited.php">Most cited articles</a></li>
+<li><a href="/articles/category.php">Article category</a></li>
+<li><a href="/articles/search.php">Res Vestib Sci search</a></li>
+<li><a href="/articles/author_index.php">Author index</a></li>
+<li><a href="/articles/metrics.php">Metrics</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="/policy/ethics.php">Editorial policy</a>
+					<ul>
+						<li><a href="/policy/ethics.php" >Research & publication ethics</a></li>
+<li><a href="/policy/review.php" >Peer review policy</a></li>
+<li><a href="/policy/access.php" >Copyright & OA policy</a></li>
+<li><a href="/policy/article_sharing.php" >Article sharing policy</a></li>
+<li><a href="/policy/data_archiving.php" >Archiving policy</a></li>
+<li><a href="/policy/data_sharing.php" >Data sharing policy</a></li>
+<li><a href="/policy/preprint.php" >Preprint policy</a></li>
+<li><a href="/policy/advertising.php" >Advertising policy</a></li>
+					</ul>
+				</li>
+
+				<li>
+					<a href="/authors/authors.php">For contributors</a>
+					<ul>
+						<li><a href="/authors/authors.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For authors</font></a></li>
+<li><a href="/authors/authors.php" >Instructions for authors</a></li>
+<li><a href="/authors/checklist.php" >Author checklist</a></li>
+<li><a href="/authors/copyright_transfer_agreement.php" >Copyright transfer agreement</a></li>
+<li><a href="/authors/conflict_of_interest.php" >Conflict of interest statement</a></li>
+<li><a href="/authors/processing_charge.php" >Article processing charge</a></li>
+<li><a href="https://submit.e-rvs.org" >e-Submission</a></li>
+<li><a href="/authors/reviewer.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For reviewers</font></a></li>
+<li><a href="/authors/reviewer.php" >Instructions for reviewers</a></li>
+<li><a href="/authors/for_reviewers.php" >How to become a reviewer</a></li>
+<li><a href="/authors/readership.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For readers</font></a></li>
+<li><a href="/authors/readership.php" >Readership</a></li>
+<li><a href="/authors/subscription.php" >Subscription</a></li>
+<li><a href="/authors/TOCAlerts.php" >TOC alerts</a></li>
+					</ul>
+				</li>
+
+				<a href="/">
+					<div style='position:absolute;'></div>
+				</a>
+
+			</ul>
+		</div>
+
+		<ul class="headerMenu">
+			<li><a href="https://www.vertigo.or.kr/html/?pmode=English" target='_blank' rel='noopener' ><img src="/image/logo_ic.png" style="padding-right: 5px; position: relative; top: 4px;"> KBS</a></li>
+			<li><a href="/about/contact.php">Contact us</a></li>
+			<!--li>
+				<div id="google_translate_element"></div>
+				<script type="text/javascript">
+				function googleTranslateElementInit() {
+				  new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false}, 'google_translate_element');
+				}
+				</script>
+				<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+			</li-->
+			<li class="bg"><a href="https://submit.e-rvs.org/" target='_blank' rel='noopener'  alt="Sumissioin : submit your manuscript" title="Sumissioin: submit your manuscript">E-SUBMISSION</a></li>
+		</ul>
+
+
+
+		<div class="headerBnr"><img src="/image/header_open_access.gif" alt="OPEN ACCESS" title="OPEN ACCESS"></div>
+
+		
+		<dl class="gnbSearch"> 
+			<dt><a href="#">SEARCH</a></dt> 
+			<dd> 
+				<form name="searformform" method="post" action="/articles/search_result.php" onsubmit="return transText(this);"> 
+					<fieldset> 
+						<legend>Search</legend>
+						<input type="text" id="saerch_input" name="term_all" autocomplete="off" value='' placeholder="Keyword, Title, Abstract, or Author" class="_placeholder" title="search"/> 
+						<span class="search"><input class="opacity0" type="submit" value="Search"/></span> 
+					</fieldset>
+				</form>
+				
+				<div class="goSearch">
+					<a href="/articles/search.php">Advanced Search</a>
+				</div> 
+			</dd>
+		</dl>
+
+		<div class="mobile_menu_wrap">
+			<a href="javascript:;" class="mobile_btn"><span></span>mobile menu button</a>
+		</div>
+
+	</div>
+
+	<div class="mobile_menu_mask"></div>
+	<ul class="mobile_gnb">
+
+		<li>
+			<a href="/about/">ABOUT</a> 
+			<ul>
+				<li><a href="/about/index.php">Aims and scope</a></li>
+<li><a href="/about/about.php">About the journal</a></li>
+<li><a href="/about/editorial.php">Editorial board</a></li>
+<li><a href="/about/management.php">Management team</a></li>
+<li><a href="/about/best_practice.php">Best practice</a></li>
+<li><a href="/about/contact.php">Contact us	</a></li>
+ 
+			</ul> 
+		</li> 
+
+		<li>
+			<a href="/articles/archive.php">BROWSE ARTICLES</a>
+			<ul>
+				<li><a href="/articles/archive.php">All issues</a></li>
+<li><a href="/articles/print.php">Ahead of print articles</a></li>
+<li><a href="/articles/current.php">Current issue</a></li>
+<li><a href="/articles/mostread.php">Most read articles</a></li>
+<li><a href="/articles/mostcited.php">Most cited articles</a></li>
+<li><a href="/articles/category.php">Article category</a></li>
+<li><a href="/articles/search.php">Res Vestib Sci search</a></li>
+<li><a href="/articles/author_index.php">Author index</a></li>
+<li><a href="/articles/metrics.php">Metrics</a></li>
+			</ul>
+		</li>
+		
+		<li>
+			<a href="/policy/ethics.php">PUBLICATION ETHICS</a>
+			<ul>
+				<li><a href="/policy/ethics.php" >Research & publication ethics</a></li>
+<li><a href="/policy/review.php" >Peer review policy</a></li>
+<li><a href="/policy/access.php" >Copyright & OA policy</a></li>
+<li><a href="/policy/article_sharing.php" >Article sharing policy</a></li>
+<li><a href="/policy/data_archiving.php" >Archiving policy</a></li>
+<li><a href="/policy/data_sharing.php" >Data sharing policy</a></li>
+<li><a href="/policy/preprint.php" >Preprint policy</a></li>
+<li><a href="/policy/advertising.php" >Advertising policy</a></li>
+			</ul>
+		</li>
+
+		<li>
+			<a href="/authors/authors.php">FOR CONTRIBUTORS</a>
+			<ul>
+				<li><a href="/authors/authors.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For authors</font></a></li>
+<li><a href="/authors/authors.php" >Instructions for authors</a></li>
+<li><a href="/authors/checklist.php" >Author checklist</a></li>
+<li><a href="/authors/copyright_transfer_agreement.php" >Copyright transfer agreement</a></li>
+<li><a href="/authors/conflict_of_interest.php" >Conflict of interest statement</a></li>
+<li><a href="/authors/processing_charge.php" >Article processing charge</a></li>
+<li><a href="https://submit.e-rvs.org" >e-Submission</a></li>
+<li><a href="/authors/reviewer.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For reviewers</font></a></li>
+<li><a href="/authors/reviewer.php" >Instructions for reviewers</a></li>
+<li><a href="/authors/for_reviewers.php" >How to become a reviewer</a></li>
+<li><a href="/authors/readership.php" ><font style='font-size:1.2em;font-weight:bold;color:#023258;'>For readers</font></a></li>
+<li><a href="/authors/readership.php" >Readership</a></li>
+<li><a href="/authors/subscription.php" >Subscription</a></li>
+<li><a href="/authors/TOCAlerts.php" >TOC alerts</a></li>
+			</ul>
+		</li>
+
+		
+	</ul>
+	<script>
+		$(document).ready(function(){
+			$( ".mobile_btn").click(function() {
+				$(this).toggleClass("active");
+				$(".mobile_menu_mask").toggleClass("active");
+				$(".mobile_gnb").toggleClass("active");
+				$("body").toggleClass("mobile_active");
+			});
+		})
+	</script>
+	<!-- //headerWrap -->
+	<hr />
+
+
+
+<script>
+function proof_request(number){
+if(confirm("해당 논문을 Proof에 등록하시겠습니까?"))
+	location.href="/proof/admin/proof_request.php?number="+number+"&mode=first";
+}
+</script>
+	
+<div id="container" class="article">
+	
+	
+	<div class="titArea">
+		<h2>Articles</h2>
+		<dl class="pagePath">
+			<dt>Page Path</dt>
+			<dd>
+								HOME &gt; <a href="/articles/archive.php" style="color: #000;">Res Vestib Sci</a> &gt; <a href="/articles/current.php?vol=21&no=4" style="color: #000;">Volume 21(4); 2022</a> &gt; Article
+							</dd>
+		</dl>
+	</div>
+	<!-- //titArea -->
+	
+	
+	<div class="articleBrief">
+		<dl>
+			<dt>
+				<span class="category">
+					
+Original Article<BR>				</span>
+
+			
+												<span class="tit_ko" style="padding-top:10px;">안진영상에서 안진기의 미끄러짐으로 유발된 동잡음 제거 알고리즘 개발</span>
+							</dt>
+						<dd class="writer">
+				 <a href="/articles/search_result.php?term_type=authors&amp;term=이예린" style='margin:0px;color:#000;'>이예린</a><sup>1</sup>, <a href="/articles/search_result.php?term_type=authors&amp;term=서영준" style='margin:0px;color:#000;'>서영준</a><sup>2,3</sup><a href="http://orcid.org/0000-0002-2839-4676" alt="http://orcid.org/0000-0002-2839-4676" title="http://orcid.org/0000-0002-2839-4676" target="_blank"><img src="/image/orcid.png" valign="middle"  alt='orcid'></a>, <a href="/articles/search_result.php?term_type=authors&amp;term=양세정" style='margin:0px;color:#000;'>양세정</a><sup>1</sup><a href="http://orcid.org/0000-0002-5841-851X" alt="http://orcid.org/0000-0002-5841-851X" title="http://orcid.org/0000-0002-5841-851X" target="_blank"><img src="/image/orcid.png" valign="middle"  alt='orcid'></a>			</dd>
+			
+							<dt style="margin-top:10px;">
+					<span class="tit" style='padding-top:10px;'>Development of An Algorithm for Slippage-Induced Motion Artifacts Reduction in Video-Nystagmography</span>
+				</dt>
+				<dd class="writer">
+					 <a href="/articles/search_result.php?term_type=authors&amp;term=Yerin Lee" style='margin:0px;color:#000;'>Yerin Lee</a><sup>1</sup>, <a href="/articles/search_result.php?term_type=authors&amp;term=Young Joon Seo" style='margin:0px;color:#000;'>Young Joon Seo</a><sup>2,3</sup><a href="http://orcid.org/0000-0002-2839-4676" alt="http://orcid.org/0000-0002-2839-4676" title="http://orcid.org/0000-0002-2839-4676" target="_blank"><img src="/image/orcid.png" valign="middle"  alt='orcid'></a>, <a href="/articles/search_result.php?term_type=authors&amp;term=Sejung Yang" style='margin:0px;color:#000;'>Sejung Yang</a><sup>1</sup><a href="http://orcid.org/0000-0002-5841-851X" alt="http://orcid.org/0000-0002-5841-851X" title="http://orcid.org/0000-0002-5841-851X" target="_blank"><img src="/image/orcid.png" valign="middle"  alt='orcid'></a>				</dd>
+			
+
+
+
+			<dd class="info">
+				<span>
+					Research in Vestibular Science 2022;21(4):104-110.					<br class="mOnly">
+
+										DOI: <a href="https://doi.org/10.21790/rvs.2022.21.4.104" target="_blank" rel="noopener" class="conLink">https://doi.org/10.21790/rvs.2022.21.4.104</a><br>
+					 Published online: December 15, 2022 									</span>
+				
+				<script src="https://crossmark-cdn.crossref.org/widget/v2.0/widget.js"></script>
+				<a data-target="crossmark">
+				<div style="width:150px;" class="crossmark">
+					<img src="https://crossmark-cdn.crossref.org/widget/v2.0/logos/CROSSMARK_Color_horizontal.svg" style="width:100%;" alt=''/>
+				</div>
+				</a>
+			</dd>
+		</dl>
+
+		
+		<div class="tabArea">
+			<ul class="tabMenu">
+				<li><a href="#">Author information</a></li>
+				<li><a href="#">Article notes</a></li>
+				<li><a href="#">Copyright and License<span> information</span></a></li>
+			</ul>
+			<div class="tabCon">
+				<p class='ai_aff'><sup>1</sup>Department of Biomedical Engineering, Yonsei University, Wonju, Korea</p><p class='ai_aff'><sup>2</sup>Research Institute of Hearing Enhancement, Yonsei University Wonju College of Medicine, Wonju, Korea</p><p class='ai_aff'><sup>3</sup>Department of Otorhinolaryngology, Yonsei University Wonju College of Medicine, Wonju, Korea</p>				
+				
+				<dl>
+										<dd class="PublishDate" style="padding-top:10px">
+					Corresponding Author: Sejung Yang Department of Biomedical Engineering, Yonsei University, 1 Yonseidae-gil, Wonju 26493, Korea Tel: +82-33-760-2459 Fax: +82-33-760-2919 E-mail: <a href="mailto:syang@yonsei.ac.kr">syang@yonsei.ac.kr</a>					</dd>
+										<dd class="PublishDate" style="padding-top:10px">
+					Corresponding Author: Sejung Yang Department of Biomedical Engineering, Yonsei University, 1 Yonseidae-gil, Wonju 26493, Korea Tel: +82-33-760-2459 Fax: +82-33-760-2919 E-mail: <a href="mailto:syang@yonsei.ac.kr">syang@yonsei.ac.kr</a>					</dd>
+					
+					<dd style='padding-top:5px;'>
+								
+					</dd>
+				</dl>
+
+				
+			</div>
+			<div class="tabCon">
+				
+				• Received: September 29, 2022&nbsp;&nbsp; • Revised: November 8, 2022&nbsp;&nbsp; • Accepted: November 14, 2022			</div>
+			<div class="tabCon">
+				<p>Copyright © 2022 by The Korean Balance Society.</p>
+				<p>This is an open access article distributed under the terms of the Creative Commons Attribution Non-Commercial License (<a href='http://creativecommons.org/licenses/by-nc/' taregt='_blnak'>http://creativecommons.org/licenses/by-nc/</a>4.0) which permits unrestricted non-commercial use, distribution, and reproduction in any medium, provided the original work is properly cited.</p>
+			</div>
+		</div>
+
+		<ul class="articleData">
+			<li>
+				<span>3,832</span>
+				Views
+			</li>
+			<li>
+				<span>
+				70				</span>
+				Download
+			</li>
+			
+			
+			
+					</ul>
+		<!-- //tabArea -->
+
+				<div class="article_paging">
+										<a class="article_paging_prev" href="./view.php?number=941">prev</a>
+										<a class="article_paging_next" href="./view.php?number=943">next</a>
+					</div>
+		
+	</div>
+	<!-- //articleBrief -->
+
+	<div class="articleMenu">
+	
+		<dl class="rwMenu" style="padding: 0 calc(50% - 625px); z-index: 99; background-color: #fff;">
+			<dt><a id='m_tab' class="trigger">Full Article</a></dt>
+			<dd>
+				<ul class="menu">
+					<li class='on'><a>Full Article</a></li>
+					<li ><a>Figure &amp; data</a></li>
+					<li ><a >Reference</a></li>
+					<li ><a>Citations</a></li>
+					<li ><a>Metrics</a></li>
+				</ul>
+				<p class="download">
+					<a onclick="journal_download('pdf','942', 'rvs-21-4-104.pdf')" style='cursor: pointer;'>Download PDF <img src="../image/icon_download.png" alt="Download PDF"></a>				</p>
+				<ul class="share" style="right: calc(50% - 625px);">
+					
+					<li><a href="http://www.facebook.com/sharer.php?u=%0Dhttp%3A%2F%2Fwww.e-rvs.org%2Fjournal%2Fview.php%3Fnumber%3D942&t=Development of An Algorithm for Slippage-Induced Motion Artifacts Reduction in Video-Nystagmography" onclick="window.open(this.href, 'Facebook', 'resizable,scrollbars,noopener');return false;" class="facebook">Facebook</a></li>
+					<li><a href="http://twitter.com/home?status=Development+of+An+Algorithm+for+Slippage-Induced+Motion+Artifacts+Reduction+in+Video-Nystagmography%0Dhttp%3A%2F%2Fwww.e-rvs.org%2Fjournal%2Fview.php%3Fnumber%3D942" onclick="window.open(this.href, 'Twitter', 'resizable,scrollbars,noopener');return false;" class="twitter">Twitter</a></li>
+					<li><a href="https://www.linkedin.com/shareArticle?mini=true&url=http://www.e-rvs.org/journal/view.php?number=942&title=Development+of+An+Algorithm+for+Slippage-Induced+Motion+Artifacts+Reduction+in+Video-Nystagmography" onclick="window.open(this.href, 'LinkedIn', 'resizable,scrollbars,noopener');return false;" class="linked">Linked</a></li>
+
+				</ul>
+			</dd>
+		</dl>
+
+		<ul class="conMenu">
+			<li><a href='#sec01'>Abstract</a></li><li><a href='#sec02'>서 론</a></li><li><a href='#sec03'>대상 및 방법</a></li><li><a href='#sec04'>결 과</a></li><li><a href='#sec05'>고 찰</a></li><li><a href='#sec06'>결 론</a></li><li><a href='#sec07'>ARTICLE INFORMATION</a></li><li><a href='#sec08'>REFERENCES</a></li>		</ul>
+	</div>
+	<!-- //articleMenu -->
+
+	<div class="contents">
+
+		<div class="articleCon" style=''><div class="abstractBrief">
+<h4 class="link-target" id='sec01'>Abstract</h4>
+<ul>
+<li>
+<b>Objectives:</b> <dd id="idm139970140770272">The slippage of the video-nystagmography devices causes motion artifacts in the trajectory of the pupil and thus results in distortion in the nystagmus waveform. In this study, the moving average was proposed to reduce slippage-induced motion artifacts from the real-world data obtained in the field.</dd>
+</li>
+<li>
+<b>Methods:</b> <dd id="idm139970140768864">The dataset consists of an infrared video of positional tests performed on eight patients with a lateral semicircular canal benign paroxysmal positional vertigo. The trajectories of the pupil were obtained from the video with binarization, morphological operation, and elliptical fitting algorithm. The acquired data was observed and the section where the slippage occurred was labeled by an otolaryngologist. The moving average with windows of various lengths was calculated and subtracted from the original signal and evaluated to find the most adequate parameter to reduce the motion artifact.</dd>
+</li>
+<li>
+<b>Results:</b> <dd id="idm139970140767168">The period of nystagmus in the given data was found to be ranged from 0.01 to 4 seconds. The slippages that appeared in the data can be categorized into fast and slow slippages. The length, distance, and speed of trajectories in the slippage ranges were also measured to find the characteristics of the motion artifact in video-nystagmography data. The shape of the nystagmus waveform was preserved, and the motion artifacts were reduced in both types of slippages when the length of the window in moving average was set to 1 second.</dd>
+</li>
+<li>
+<b>Conclusions:</b> <dd id="idm139970140765536">The algorithm developed in this study is expected to minimize errors caused by slippage when developing a diagnostic algorithm that can assist clinicians.</dd>
+</li>
+<li class="metadata-entry_k">
+<span class="generated"><b>Keywords</b>: </span><a href="/articles/search_result.php?term_type=keywords&amp;term=Vestibular%20function%20tests">Vestibular function tests</a>; <a href="/articles/search_result.php?term_type=keywords&amp;term=Benign%20paroxysmal%20positional%20vertigo">Benign paroxysmal positional vertigo</a>; <a href="/articles/search_result.php?term_type=keywords&amp;term=Vestibuloocular%20reflex">Vestibuloocular reflex</a>; <a href="/articles/search_result.php?term_type=keywords&amp;term=Eye-tracking">Eye-tracking</a> </li>
+<li class="metadata-entry_k">
+<span class="generated"><b>중심단어</b>: </span><a href="/articles/search_result.php?term_type=keywords&amp;term=%EC%A0%84%EC%A0%95%EA%B8%B0%EB%8A%A5%EA%B2%80%EC%82%AC">전정기능검사</a>, <a href="/articles/search_result.php?term_type=keywords&amp;term=%EC%96%91%EC%84%B1%EB%8F%8C%EB%B0%9C%EC%84%B1%EB%91%90%EC%9C%84%ED%98%84%ED%9B%88">양성돌발성두위현훈</a>, <a href="/articles/search_result.php?term_type=keywords&amp;term=%EC%A0%84%EC%A0%95%EC%95%88%EA%B5%AC%EB%B0%98%EC%82%AC">전정안구반사</a>, <a href="/articles/search_result.php?term_type=keywords&amp;term=%EC%8B%9C%EC%84%A0%20%EC%B6%94%EC%A0%81">시선 추적</a> </li>
+</ul>
+</div>
+<h4 class="link-target" id='sec02'>서 론</h4>
+<dd id="idm139970140757712">어지럼증은 미국에서 연간 560만 명이 이 증상으로 인해 병원을 방문하는 흔한 증상이며, 이 중 17%에서 47%는 양성돌발성두위현훈(benign paroxysmal positional vertigo, BPPV) 진단을 받는다[<a href="#b1-rvs-21-4-104" name="bibrLink" class="bibrClassb1">1</a>]. BPPV는 비자발성의 주기적 안구 운동인 안진의 양상을 관찰하여 진단할 수 있는데[<a href="#b2-rvs-21-4-104" name="bibrLink" class="bibrClassb2">2</a>], BPPV 안진은 검사자가 피검사자의 자세를 변경하여 전정안반사를 일으키는 방식으로 유발할 수 있다. 빠른 주기와 원래 위치로 복귀하는 느린 주기를 반복하는 특징을 가지는 안진은 세반고리관의 이석의 위치에 따라 다양한 방향으로 일어나며 이는 수평안진, 수직안진, 회선안진 등을 포함한다. 이러한 안진을 관찰하기 위해 사용하는 검사 방법에는 안전위도와 비디오안구운동검사, 공막탐지코일법 등이 있다[<a href="#b3-rvs-21-4-104" name="bibrLink" class="bibrClassb3">3</a>]. 이 중 비디오안구운동검사는 적외선 카메라로 눈을 관찰하기 때문에 비침습적이고 피검사자에게 고통을 주지 않아 최근 널리 사용되고 있다[<a href="#b4-rvs-21-4-104" name="bibrLink" class="bibrClassb4">4</a>]. 그러나 검사를 통해 얻은 안진 영상을 토대로 정확한 진단을 내리기 위해서는 어지러움에 대한 전문적 지식과 훈련을 받은 전문의에 의해서만 이루어질 수 있는데, 어지러움 환자를 모두 수용하기에는 전문의 수가 부족한 현실이다. 이러한 문제를 해결하기 위해서는 안진영상에 대한 자동화된 진단이 필요하다. 최근 영상 처리 기술과 머신러닝의 발달로 인하여 안구 촬영 영상을 이용한 안진 진단 자동화의 시도로, 영상이나 영상 처리 기술을 사용하여 눈의 위치를 탐지한 결과를 입력하여, 안진이 발생한 구간을 탐지하거나 BPPV의 종류를 분류하는 연구가 있었다[<a href="#b5-rvs-21-4-104" name="bibrLink" class="bibrClassb5">5</a>-<a href="#b9-rvs-21-4-104" name="bibrLink" class="bibrClassb9">9</a>].</dd>
+<dd id="idm139970140748944">본 연구에서는 안진 영상에 대한 진단의 자동화를 위해 적외선 영상에서 동공을 추적하여 궤적을 얻었다. 하지만 비디오안구운동검사를 시행할 때는 안진기의 무거운 무게로 자발적으로 미끄러지거나 높은 속도로 자세를 변경하면서 미끄러짐이 발생한다[<a href="#b10-rvs-21-4-104" name="bibrLink" class="bibrClassb10">10</a>-<a href="#b13-rvs-21-4-104" name="bibrLink" class="bibrClassb13">13</a>]. 이러한 미끄러 짐은 안진 영상에서 추적한 동공의 궤적에 동잡음을 유발한다. 기존에는 진단 단계에서 미끄러짐을 예방하고 결과 해석 시 유의하는 노력을 기울였으나[<a href="#b14-rvs-21-4-104" name="bibrLink" class="bibrClassb14">14</a>,<a href="#b15-rvs-21-4-104" name="bibrLink" class="bibrClassb15">15</a>], 신호 처리의 관점에서 동잡음을 제거하기 위한 연구는 없었다. 본 연구에서는 현장에서 검사를 시행할 때 얻은 실제 데이터에서 미끄러짐으로 유발된 동잡음을 제거하고 안진 신호를 분리하기 위하여 이동평균법을 도입하였다. 이를 통해 미끄러짐으로 인한 동잡음만을 제거할 수 있는 가장 적합한 파라미터를 찾기 위해 분석하였다.</dd>
+<h4 class="link-target" id='sec03'>대상 및 방법</h4>
+<dt class="boldTit"> 1. 데이터셋</dt>
+<dd id="idm139970140741392">본 연구는 연세대학교 원주의과대학 생명윤리심의위원회의 승인(No. CR319082)을 받고 모든 실험 대상자로부터 서면 동의를 받은 후 진행하였다. 실험에서 사용한 데이터셋은 연세대학교 원주세브란스기독병원에서 후향적으로 얻은 8개의 비디오안구운동검사 적외선 동영상으로 이루어져 있다. 검사는 8명의 가쪽반고리관 BPPV 환자를 대상으로 이비인후과 전문의가 시행하였다. 안진 방향은 모두 향지성 수평안진(geotropic nystagmus)으로 나타났고, 8명 중 7명이 왼쪽 방향, 1명이 오른쪽 방향이었다. 안진기(Easy-Eyes, SLMED, Seoul, Korea)의 무게는 330 g이고 촬영된 동영상의 해상도는 640×480 pixels (px)이며 초당 프레임 수는 30 frames per second (fps)이다. 화면은 오른쪽과 왼쪽 눈을 비추는 적외선 카메라 영상, 의사와 환자의 전체적인 모습을 보이는 영상으로 구성되어 있다. 하나의 환자 동영상에서 앉은 자세에서의 자발안진 검사(spontaneous nystagmus test), Dix-Hallpike 검사, 앙와위 머리회전 검사(supine roll test), 머리흔듦 검사(head-shaking test), 고개숙임-젖힘 검사(bow and lean test)에 따른 안진을 포함하였다. 미끄러짐 동잡음을 분석하기 위해서 획득한 데이터를 관찰하여 미끄러짐이 발생한 구간을 2인의 이비인후과 전문의가 표시하였다.</dd>
+<dt class="boldTit"> 2. 동공 추적</dt>
+<dd id="idm139970140738496">비디오안구운동검사 영상에서 동공의 궤적을 구해 분석하기 위하여 동공 추적 알고리즘을 적용했다. 동공 추적 알고리즘은 영상을 이진화한 후 모폴로지 연산(morphological operation)을 통해 노이즈를 제거하고 타원 근사하여 동공의 중심을 찾는 알고리즘으로 구성되어 있다(<a href="#f1-rvs-21-4-104" name="figLink" class="figClassf1">Fig. 1</a>).</dd>
+<dd id="idm139970140736592">먼저 각 눈의 위치 정보를 분리하여 얻기 위해서 프레임마다 양 눈을 비추는 영역을 나누었다. 영상에서 동공은 홍채와 공막 등 눈과 그 주위의 다른 요소보다 명도가 낮은 특징을 가지고 있으므로 이진화를 통해 화면에서 어두운 부분을 구했다. 이진화 영상에서는 동공이 아닌 속눈썹이나 아이라인, 좌우를 표시하는 문자 등 여러 잡음이 포함되어 있다. 비디오안구운동검사 장비는 외부의 빛을 차단하는 암시야를 제공하여 동공의 크기가 큰 경향이 있으므로 잡음을 제거하기 위하여 이진화 영상에서 연결된 요소(connected components) 중 가장 큰 영역을 동공이라 가정하여 선택했다. 잡음이 선택된 영역에 위치하면 포함될 수 있어 모폴로지 연산을 통해 처리했다. 동공은 타원의 형태로 이루어져 있으므로 원형의 커널을 사용하여 팽창과 침식을 적용해 빈 곳이나 뾰족한 형태의 잡음을 제거했다. 적외선 카메라의 광원이 동공에 반사되면 밝은 영역을 생성하여 이진화 시 모폴로지 연산으로 처리하기 어려운 큰 공간이 생성된다. 이를 제거하기 위하여 영상의 모든 윤곽을 구해 가장 영역이 큰 윤곽을 선택했다.</dd>
+<dd id="idm139970140734784">동공의 중심을 구하기 위해서 선택된 영역의 무게중심을 사용하면 동공이 눈꺼풀에 가려졌을 때 중심이 왜곡되는 단점이 있다. 이를 방지하기 위해 타원 근사 알고리즘을 사용하여 선택된 영역을 타원 근사하고 그 중심을 동공의 위치로 지정했다[<a href="#b16-rvs-21-4-104" name="bibrLink" class="bibrClassb16">16</a>].</dd>
+<dt class="boldTit"> 3. 동잡음 제거</dt>
+<dd id="idm139970140731952">동공 추적 알고리즘을 통해 획득한 동공의 궤적에서 동잡음을 제거하기 위해 이동평균법을 도입했다(<a href="#f2-rvs-21-4-104" name="figLink" class="figClassf2">Fig. 2</a>). 이동평균법은 사용자가 선택한 길이의 구간에서 평균을 계산하는 방법으로, 안진 신호의 전처리로도 사용하는 알고리즘이다[<a href="#b17-rvs-21-4-104" name="bibrLink" class="bibrClassb17">17</a>]. 이동평균법은 비주기적인 신호에서 적응하는 특성이 있어, 비주기적이고 낮은 주파수를 가진 비디오안구운동검사의 동잡음을 효과적으로 제거할 수 있을 것으로 판단하였다. 가장 적합한 파라미터를 찾기 위하여 0.3초, 0.7초, 1초, 2초, 3초, 4초, 5초, 10초, 15초의 윈도우를 가진 이동평균을 계산하고, 원신호와의 차를 구하여 동잡음을 제거했다. 이동평균 계산과 동잡음 제거는 다음과 같은 식을 사용하여 구했다.</dd>
+<div class="disp-formula panel">
+<a id="DF1"><!-- named anchor --></a>
+<mml:math id="m1" display="block"><mml:mi>M</mml:mi><mml:mi>A</mml:mi><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced><mml:mo>=</mml:mo><mml:mfrac><mml:mn>1</mml:mn><mml:mrow><mml:mi>w</mml:mi><mml:mo>+</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:mfrac><mml:munderover accent="false" accentunder="false"><mml:mo>∑</mml:mo><mml:mrow><mml:mi>n</mml:mi><mml:mo>=</mml:mo><mml:mi>t</mml:mi><mml:mo>−</mml:mo><mml:mi>w</mml:mi><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow><mml:mrow><mml:mi>t</mml:mi><mml:mo>+</mml:mo><mml:mi>w</mml:mi><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:munderover><mml:mi>x</mml:mi><mml:mfenced><mml:mi>n</mml:mi></mml:mfenced></mml:math>
+</div>
+<div class="disp-formula panel">
+<a id="DF2"><!-- named anchor --></a>
+<mml:math id="m2" display="block"><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo>^</mml:mo></mml:mover><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced><mml:mo>=</mml:mo><mml:mi>x</mml:mi><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced><mml:mo>−</mml:mo><mml:mi>M</mml:mi><mml:mi>A</mml:mi><mml:mfenced><mml:mi>t</mml:mi></mml:mfenced></mml:math>
+</div>
+<dd id="idm139970140711520">이때 <i>MA</i>(<i>t</i>)는 동공의 궤적 <i>x</i>(<i>t</i>)의 이동평균이고, <i>w</i>는 이동평균의 파라미터 윈도우의 길이이며, <span class="inline-formula"><mml:math id="m3"><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo>^</mml:mo></mml:mover></mml:math></span>(<i>t</i>)는 동잡음을 제거한 동공의 궤적을 의미한다.</dd>
+<h4 class="link-target" id='sec04'>결 과</h4>
+<dt class="boldTit"> 1. 안진 파형 및 동잡음 신호 분석</dt>
+<dd id="idm139970140704208">동공 추적 알고리즘을 이용하여 획득한 동공 궤적에서 나타나는 안진 파형을 분석했다. 안진 파형은 8개의 모든 데이터에서 나타났으며, 파형의 주기는 0.01초에서 4초까지로 넓은 범위를 보였다.</dd>
+<dd id="idm139970140703488">안진기에서 발생하는 동잡음의 특성을 파악하기 위하여 영상에서 나타나는 동잡음의 특징을 분석했다. 영상에서 나타나는 동잡음의 종류는 짧은 시간 내에 위치가 빠르게 변화하는 빠른 동잡음과 긴 시간 동안 위치가 느리게 변화하는 느린 동잡음으로 구성되어 있었다. 빠른 동잡음은 높은 속도로 이동하기 때문에 안진을 포함하지 않았고, 느린 동잡음은 낮은 속도로 이동하여 안진을 포함하고 있는 경우가 잦았다. 잡음의 원인에는 기기의 무게에 의한 움직임과 피검사자의 시선 변경 등 자발적인 원인과, 검사자의 기기 위치 조정과 카메라 조정 등 비자발적인 원인이 있었다. 이 중 피검사자의 시선 변경을 제외하고 화면이 움직여 영상에서 눈의 위치가 변화하는 잡음을 미끄러짐이라 정의하고 분석했다.</dd>
+<dd id="idm139970140702080">다음으로는 이비인후과 전문의가 표시한 미끄러짐 구간에서 나타나는 잡음을 분석했다. 표시된 잡음 구간은 총 18회였으며, 8개의 데이터에서 모두 발견되었고, Dix-Hallpike 검사에서 13회, 앙와위 머리회전 검사에서 4회, 머리흔듦 검사에서 1회 나타났다. 오른쪽과 왼쪽 눈의 데이터를 분리하여 미끄러짐 구간의 길이, 이동 거리, 이동 속도를 확인했다(<a href="#t1-rvs-21-4-104" name="tableLink" class="tableClasst1">Table 1</a>). 길이의 평균은 16.1±8.2초(범위, 4–35초), 이동 거리의 평균은 70.7±36.1 px (범위, 11.4– 148.5 px), 이동 속도의 평균은 5.9±5.7 px/sec (범위, 0.6– 25.0 px/sec)로 나타났다.</dd>
+<dt class="boldTit"> 2. 동잡음 제거</dt>
+<dd id="idm139970140698912">동잡음을 제거하기 위한 이동평균의 최적 파라미터를 구하기 위해서 0.3초, 0.7초, 1초, 2초, 3초, 4초, 5초, 10초, 15초의 윈도우를 가진 이동평균을 구하고 원신호와의 차를 구했으며 분석 시에는 x축 신호를 사용하였다. 길이가 10초 이상이고 속도가 20 px/sec 이하인 느린 동잡음에서는 윈도우의 길이가 1초 이상일 때 안진 파형이 왜곡되지 않았으며 윈도우의 길이가 3초 이하일 때 동잡음이 제거되어 신호가 평탄화되는 모습을 보였다(<a href="#f3-rvs-21-4-104" name="figLink" class="figClassf3">Fig. 3</a>). 길이가 1초 이하이고 속도가 300 px/sec 이상인 빠른 동잡음에서는 윈도우의 길이가 0.3초 이상일 때 안진 파형이 왜곡되지 않았으며 윈도우의 길이가 1초 이하일 때 동잡음이 제거되어 파형의 높이가 일정하게 유지되는 모습을 보였다.</dd>
+<h4 class="link-target" id='sec05'>고 찰</h4>
+<dd id="idm139970140695376">BPPV에서 나타나는 안진은 비디오안구운동검사의 적외선 영상에서 관찰할 수 있다. 그러나 안진검사를 시행하기 위해서는 전문적인 지식을 요구하며 진단 지표로 사용되는 안진은 짧은 기간에 짧은 주기로 나타나기 때문에 훈련되지 않은 비전문가의 진단은 어렵다. 향후 급증하는 어지러움 환자에 대한 전문의의 부족을 극복하기 위해 딥러닝 안진 분석, 혹은 자동화된 안진 분석 프로그램이 개발될 것으로 예상된다. 안진 영상을 정확하게 분석하기 위해서는 먼저 동공의 중심을 정확하게 찾아야 하는 데, 동공의 중심을 찾는 데 방해가 되는 요소는 여러가지가 있다. 눈썹 혹은 짙은 화장 때문에 동공을 구분하기 힘든 경우나, 안진기의 미끄러짐에 의해 동공의 중심이 바뀌는 경우가 안진 영상을 자동화하여 판단하는 데 어려움을 줄 수 있을 것이다. 기존에 안진 신호에 대한 연구나 안진기의 미끄러짐을 방지하려는 연구가 있었지만, 안진 신호에서 미끄러짐으로 인해 발생하는 동잡음을 신호 처리의 관점으로 접근한 사례는 없었다. 본 연구에서는 비디오안구운동검사 영상에서 동공의 추적을 통해 궤적 신호를 획득하고, 신호에서 나타나는 안진 파형의 특성과 미끄러짐으로 비롯된 동잡음을 정량적으로 분석하였다. 이렇게 분석한 결과를 바탕으로 동잡음 제거 알고리즘을 설계하여 미끄러짐으로 인한 동잡음을 개선하고자 시도하였다.</dd>
+<dd id="idm139970140693264">본 연구에서 사용한 데이터에서 나타난 안진 파형은 0.01초에서 4초로, 이는 기존 연구에서 알려진 주기와 유사했다[<a href="#b18-rvs-21-4-104" name="bibrLink" class="bibrClassb18">18</a>]. 이비인후과 전문가가 표시한 미끄러짐 구간의 길이, 이동 거리, 이동 속도를 계산했을 때 이동 거리와 이동 속도의 평균은 모두 x축이 y축보다 1.5배 높게 나타났으며 최댓값은 이동 거리에서는 x축이 y축보다 1.6배 높고 이동 속도에서는 유사한 것을 확인할 수 있었다. 미끄러짐 구간에서 x축보다 y축의 이동거리가 작은지 확인하기 위하여 윌콕슨 부호 순위 검정을 시행하였고, 유의수준 0.05에서 유의성을 보였다. 미끄러짐 구간의 x축보다 y축의 이동 속도가 낮은지 검정하였을 때 유의수준 0.1에서 유의성을 보였다. 이는 동공이 미끄러짐 구간에서 x축 방향으로 더 많이 이동함을 의미하며, 미끄러짐이 x축에서 우세하게 나타난다고 판단하였다. 구간의 길이는 최소 4초에서 35초로 나타났으나 하나의 구간 내에서 2회 이상의 미끄러짐이 발생하는 경우가 포함되어 있었다.</dd>
+<dd id="idm139970140690544">가쪽반고리관 BPPV의 안진은 수평 방향으로 나타나고[<a href="#b19-rvs-21-4-104" name="bibrLink" class="bibrClassb19">19</a>] 미끄러짐 구간 분석에서 x축에서 미끄러짐이 우세하게 나타났으므로 x축 신호를 사용하여 동잡음 제거를 진행하였다. 빠른 동잡음과 느린 동잡음의 특성이 다르므로 두 종류의 신호에서 0.3초에서 15초 사이의 윈도우를 설정한 이동평균을 제거했을 때 나타나는 결과를 비교하였다. 빠른 동잡음에서는 상대적으로 짧은 윈도우를 사용했을 때 결과가 우수했으며 느린 동잡음에서는 상대적으로긴 윈도우를 사용했을 때 결과가 우수했다. 이는 빠른 동잡음이 느린 동잡음보다 작용하는 구간의 길이가 짧은 경향이 있으므로 이러한 결과를 보였을 것으로 추측된다. 따라서 두 가지 종류의 동잡음을 제거할 수 있는 파라미터는 1초 부근이므로 1초를 선택하는 것이 적절하다.</dd>
+<h4 class="link-target" id='sec06'>결 론</h4>
+<dd id="idm139970140687088">본 연구에서는 BPPV 진단의 자동화를 위하여 비디오 안구운동검사 적외선 영상에서 동공 중심 추적을 통해 안진 궤적을 추출하고, 안진기에서 빈번하게 발생하는 미끄러짐으로 유발된 동잡음을 제거하기 위해서 이동평균법을 사용한 동잡음 제거 알고리즘을 제안했다. 획득한 데이터에서 진단 시 빠른 속도로 자세를 변경할 때 발생하는 빠른 동잡음과 고글의 무게에 의한 느린 동잡음을 발견하였으며, 두 종류의 동잡음을 모두 제거하기 위한 최적의 파라미터를 찾았다. 그러나 본 연구에서 제안하는 파라미터를 사용했을 때 해당 파라미터보다 짧은 길이의 동잡음을 효과적으로 제거하지 못하고 주기가 긴 안진을 왜곡할 위험이 있다. 또한 동공의 궤적에서 환자의 수의적 눈의 움직임이나 체위 변환 중 발생하는 움직임과 같이 미끄러짐 외에 발생하는 잡음까지 탐지되기 때문에 이러한 잡음을 고려할 필요가 있다. 다양한 주기의 안진을 보존하고 모든 종류의 잡음을 제거하기 위해서는 안진 파형과 안진기에서 나타나는 잡음의 특징을 더 자세히 분석하고 상황에 따라 적응하는 추가적인 알고리즘의 연구가 필요하다. 또한 정상군이 없으므로 향후 연구에서 데이터를 보강하여 두 집단 간의 미끄러짐의 양상과 알고리즘 적용 결과를 비교하여 분석할 필요가 있다. 본 연구에서 개발한 알고리즘을 통해 향후 비디오안구운동검사의 영상에서 동공의 위치를 데이터화하고 진단 보조 알고리즘을 개발하면, 미끄러짐의 발생으로 인한 오류를 최소화할 수 있을 것으로 기대된다.</dd>
+<dl class="txt">
+<h4 class="link-target" id='sec07'>ARTICLE INFORMATION</h4>
+<dd>
+<a id="idm139970140683840"><!-- named anchor --></a><p id="idm139970140683376"><sup></sup><b>이해관계(CONFLICT OF INTEREST)</b></p>
+<p id="idm139970140682880">저자들은 이 논문과 관련하여 이해관계의 충돌이 없음을 명시합니다.</p>
+</dd>
+<dd>
+<a id="idm139970140682320"><!-- named anchor --></a><p id="idm139970140681856"><sup></sup><b>연구 지원(FUNDING/SUPPORT)</b></p>
+<p id="idm139970140681360">이 연구는 보건복지부의 재원으로 범부처 재생의료기 술개발사업단의 범부처 재생의료기술 개발사업 지원(No. 21A0101L0)과 2022년도 교육부의 재원으로 한국연구재단 의 지원을 받아 수행된 지자체-대학 협력기반 지역혁신 사업(2022RIS-005)을 받아 수행되었습니다.</p>
+</dd>
+<dd>
+<a id="idm139970140680560"><!-- named anchor --></a><p id="idm139970140680080"><sup></sup><b>저자 기여(AUTHOR CONTRIBUTIONS)</b></p>
+<p id="idm139970140679584">CConceptualization, Investigation, Project administration: SY, YJS; Data curation: YJS, YL; Methodology, Formal analysis, Visualization: YL; Writing–original draft: YL; Writing–review &amp; editing: all authors.</p>
+<p id="idm139970140678912">All authors read and approved the final manuscript.</p>
+</dd>
+</dl>
+<div class="fig panel">
+<b>Fig. 1.</b><a id="f1-rvs-21-4-104"><!-- named anchor --></a><div><dd class="first" id="idm139970140484432">The process of pupil tracking algorithm. (A) The original image. (B) The binarized image. (C) The connected component with the largest area in B was selected. (D) Morphological operation of C. (E) The largest contour in D was selected. (F) The result of ellipse fitting, the larger ellipse depicts the estimated ellipse from E and the smaller circle depicts the center of the estimated ellipse.</dd></div>
+<img alt="rvs-21-4-104f1.jpg" width="100%" style="cursor:pointer" src="/upload//thumbnails/rvs-21-4-104f1.jpg">
+</div>
+<div class="fig panel">
+<b>Fig. 2.</b><a id="f2-rvs-21-4-104"><!-- named anchor --></a><div><dd class="first" id="idm139970140481376">An overview of the motion artifact reduction algorithm. The trajectory of the pupil was acquired through the pupil tracking algorithm from the video-nystagmography data, the moving average was calculated based on the set window length, and the difference from the original signal was obtained to derive the result.</dd></div>
+<img alt="rvs-21-4-104f2.jpg" width="100%" style="cursor:pointer" src="/upload//thumbnails/rvs-21-4-104f2.jpg">
+</div>
+<div class="fig panel">
+<b>Fig. 3.</b><a id="f3-rvs-21-4-104"><!-- named anchor --></a><div><dd class="first" id="idm139970140478400">Examples of x-axis pupil trajectory of the slow slippage (A) and the fast slippage (B) appear in the slippage section. The first column is the original signal of each slippage, and the second to the fourth column is the result of the slippage reduction algorithm with windows of 0.3, 1, and 4 seconds, respectively. The orange box indicates the best output of the slippage reduction results.</dd></div>
+<img alt="rvs-21-4-104f3.jpg" width="100%" style="cursor:pointer" src="/upload//thumbnails/rvs-21-4-104f3.jpg">
+</div>
+<div class="table-wrap panel">
+<b>Table 1.</b><a id="t1-rvs-21-4-104"><!-- named anchor --></a><div><dd class="first" id="idm139970140475200">The duration, distance, and velocity of the labeled slippage section (n=18)</dd></div>
+<table rules="groups" frame="hsides">
+<a id="idm139970140474656"><!-- named anchor --></a><thead>
+<a id="idm139970140473728"><!-- named anchor --></a><tr>
+<a id="idm139970140473568"><!-- named anchor --></a><th align="center" valign="middle">
+<a id="idm139970140473248"><!-- named anchor --></a>Parameters</th>
+<th align="center" valign="middle">
+<a id="idm139970140472160"><!-- named anchor --></a>Data</th>
+<th align="center" valign="middle">
+<a id="idm139970140471072"><!-- named anchor --></a><i>p</i>-value</th>
+</tr>
+</thead>
+<tbody>
+<a id="idm139970140469504"><!-- named anchor --></a><tr>
+<a id="idm139970140469184"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140468864"><!-- named anchor --></a>Duration (sec)</td>
+<td valign="top" align="center">
+<a id="idm139970140467776"><!-- named anchor --></a>16.1±8.2 (4–35)</td>
+<td valign="top" align="center"><a id="idm139970140466688"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140465600"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140465280"><!-- named anchor --></a>Distance (px)</td>
+<td valign="top" align="center"><a id="idm139970140464192"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140463264"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140462176"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140461856"><!-- named anchor --></a> X-axis</td>
+<td valign="top" align="center">
+<a id="idm139970140460768"><!-- named anchor --></a>52.2±39.3 (3–143)</td>
+<td valign="top" align="center">
+<a id="idm139970140459680"><!-- named anchor --></a>0.04</td>
+</tr>
+<tr>
+<a id="idm139970140458432"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140458112"><!-- named anchor --></a> Y-axis</td>
+<td valign="top" align="center">
+<a id="idm139970140457024"><!-- named anchor --></a>35.1±28.8 (1–87)</td>
+<td valign="top" align="center"><a id="idm139970140455936"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140454848"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140454528"><!-- named anchor --></a> Total</td>
+<td valign="top" align="center">
+<a id="idm139970140453440"><!-- named anchor --></a>70.7±36.1 (11.4–148.5)</td>
+<td valign="top" align="center"><a id="idm139970140452336"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140451248"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140450928"><!-- named anchor --></a>Velocity (px/sec)</td>
+<td valign="top" align="center"><a id="idm139970140449840"><!-- named anchor --></a></td>
+<td valign="top" align="center"><a id="idm139970140448912"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140447824"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140447504"><!-- named anchor --></a> X-axis</td>
+<td valign="top" align="center">
+<a id="idm139970140446416"><!-- named anchor --></a>4.4±5.0 (‒23.5)</td>
+<td valign="top" align="center">
+<a id="idm139970140445328"><!-- named anchor --></a>0.07</td>
+</tr>
+<tr>
+<a id="idm139970140444080"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140443760"><!-- named anchor --></a> Y-axis</td>
+<td valign="top" align="center">
+<a id="idm139970140442672"><!-- named anchor --></a>2.9±3.8 (0.1–21.0)</td>
+<td valign="top" align="center"><a id="idm139970140441584"><!-- named anchor --></a></td>
+</tr>
+<tr>
+<a id="idm139970140440496"><!-- named anchor --></a><td valign="top" align="left">
+<a id="idm139970140440176"><!-- named anchor --></a> Total</td>
+<td valign="top" align="center">
+<a id="idm139970140439088"><!-- named anchor --></a>5.9±5.7 (0.6–25.0)</td>
+<td valign="top" align="center"><a id="idm139970140438000"><!-- named anchor --></a></td>
+</tr>
+</tbody>
+</table>
+<div class="table-wrap-foot">
+<a id=""></a><dd>
+<a id="idm139970140436432"><!-- named anchor --></a><p id="idm139970140436272"><sup><span class="generated"></span></sup>Values are presented as mean±standard deviation (range).</p>
+<p id="idm139970140435744">px, pixel.</p>
+<p id="idm139970140435264">The distance and velocity of the x-axis and the y-axis direction were calculated separately, and the total was obtained using the L2 norm. The average of distance and velocity was 1.5 times higher in the x-axis than the y-axis, and the maximum value of distance was 1.6 times higher in the x-axis than the y-axis and the maximum value of velocity was similar. Wilcoxon signed rank test to determine whether the sliding distance in the y-axis was smaller than in the x-axis had a <i>p</i>-value less than 0.05. The test to determine whether the sliding velocity in the y-axis was lower than in the x-axis had a <i>p</i>-value less than 0.1.</p>
+</dd>
+</div>
+</div>
+<dl class="txt">
+<h4 class="link-target" id='sec08'>REFERENCES</h4>
+<ul class="reference">
+<li id="b1-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>1. B hattacharyya N, Gubbels SP, Schw artz SR, Edlow JA, El-Kashlan H, Fife T, et al. Clinical practice guideline: benign paroxysmal positional vertigo (update) executive summary. Otolaryngol Head Neck Surg 2017;156:403–16.</span><a href='https://doi.org/10.1177/0194599816689660' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/28248602' target='_blank'>PubMed</a><a href='https://onlinelibrary.wiley.com/doi/pdf/10.1177/0194599816689660' target='_blank'>PDF</a></li>
+<li id="b2-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>2. Hertle RW. Nystagmus in infancy and childhood: characteristics and evidence for treatment. Am Orthopt J 2010;60:48–58.</span><a href='https://doi.org/10.3368/aoj.60.1.48' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/21061884' target='_blank'>PubMed</a></li>
+<li id="b3-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>3. Ganança MM, Caovilla HH, Ganança FF. Electronystagmography versus videonystagmography. Braz J Otorhinolaryngol 2010;76:399–403.</span><a href='http://www.ncbi.nlm.nih.gov/pubmed/20658023' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/9442181' target='_blank'>PMC</a></li>
+<li id="b4-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>4. A ydemir A, U neri A. Detection and analysis of quick phase eye movements in nystagmus (VNG). In: 2006 IEEE 14th Signal Processing and Communications Applications; 2006 Apr 17-19; Antalya, Turkey. IEEE. 2006.</span></li>
+<li id="b5-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>5. Padmanabhan R, Meskin N, Khattab T, Shraim M, Al-Hitmi M. Reinforcement learning-based decision support system for COVID-19. Biomed Signal Process Control 2021;68:102676. </span><a href='https://doi.org/10.1016/j.bspc.2021.102676' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/33936249' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/8079127' target='_blank'>PMC</a></li>
+<li id="b6-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>6. Lim EC, Park JH, Jeon HJ, Kim HJ, Lee HJ, Song CG, et al. Developing a diagnostic decision support system for benign paroxysmal positional vertigo using a deep-learning model. J Clin Med 2019;8:633. </span><a href='https://doi.org/10.3390/jcm8050633' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/31072056' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/6571642' target='_blank'>PMC</a></li>
+<li id="b7-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>7. Slama AB, Sahli H, Mouelhi A, Marrakchi J, Trabelsi H, Sayadi M. Machine learning based approach for vestibular disorder diagnostic in videonystagmography. Biomed Res 2019;30:571–8.</span><a href='https://doi.org/10.35841/biomedicalresearch.30-19-216' target='_blank'>Article</a></li>
+<li id="b8-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>8. Reinhardt S, Schmidt J, Leuschel M, Schüle C, Schipper J. VertiGo: a pilot project in nystagmus detection via webcam. Curr Dir Biomed Eng 2020;6:20200043. </span><a href='https://doi.org/10.1515/cdbme-2020-0043' target='_blank'>Article</a></li>
+<li id="b9-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>9. Gw on OH, Kong TH, Key J, Y ang S, Seo YJ. Auto-pattern recognition for diagnosis in benign paroxysmal positional vertigo using principal component analysis: a preliminary study. Res Vestib Sci 2022;21:6–18.</span><a href='https://doi.org/10.21790/rvs.2022.21.1.6' target='_blank'>Article</a><a href='http://e-rvs.org/upload/pdf/rvs-21-1-6.pdf' target='_blank'>PDF</a></li>
+<li id="b10-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>10. Suh MW, Park JH, Kang SI, Lim JH, Park MK, Kw on SK. Effect of goggle slippage on the video head impulse test outcome and its mechanisms. Otol Neurotol 2017;38:102–9.</span><a href='https://doi.org/10.1097/mao.0000000000001233' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/27956722' target='_blank'>PubMed</a></li>
+<li id="b11-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>11. Macdougall HG, McGarvie LA, Halmagyi GM, Curthoys IS, Weber KP. The video Head Impulse Test (vHIT) detects vertical semicircular canal dysfunction. PLoS One 2013;8:e61488.</span><a href='https://doi.org/10.1371/journal.pone.0061488' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/23630593' target='_blank'>PubMed</a><a href='http://www.ncbi.nlm.nih.gov/pmc/articles/3632590' target='_blank'>PMC</a></li>
+<li id="b12-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>12. Hayashi Y, Kanzaki J, Etoh N, Higashino K, Goto F, Schneider E, et al. Three-dimensional analysis of nystagmus in benign paroxysmal positional vertigo: new insights into its pathophysiology. J Neurol 2002;249:1683–8.</span><a href='http://www.ncbi.nlm.nih.gov/pubmed/12529790' target='_blank'>PubMed</a></li>
+<li id="b13-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>13. Seo YJ, Park YA, Kong TH, Bae MR, Kim SH. Head position and increased head velocity to optimize video head impulse test sensitivity. Eur Arch Otorhinolaryngol 2016;273:3595–602.</span><a href='https://doi.org/10.1007/s00405-016-3979-4' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/26980338' target='_blank'>PubMed</a><a href='http://link.springer.com/content/pdf/10.1007/s00405-016-3979-4.pdf' target='_blank'>PDF</a></li>
+<li id="b14-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>14. Roh KJ, Kim JY, Son EJ. Comparison of suppression head impulse and conventional head impulse test protocols. Res Vestib Sci 2019;18:91–7.</span><a href='https://doi.org/10.21790/rvs.2019.18.4.91' target='_blank'>Article</a><a href='http://www.e-rvs.org/upload/pdf/rvs-18-4-91.pdf' target='_blank'>PDF</a></li>
+<li id="b15-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>15. Chang TP, Zee DS, Kheradmand A. Technological advances in testing the dizzy patient: the bedside examination is still the key to successful diagnosis. In: Gleason AT, Kesser BW editors. Dizziness and vertigo across the lifespan. St. Louis: Elsevier Inc.; 2019. p. 9–30.</span></li>
+<li id="b16-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>16. Fitzgibbon AW, Fisher RB. A buyer’s guide to conic fitting. In: Proceedings of the British Machine Vision Conference; 1995 Sep 11-14; Birmingham, UK. London, BMVC Press. 1995;513–22.</span><a href='https://doi.org/10.5244/c.9.51' target='_blank'>Article</a></li>
+<li id="b17-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>17. Büki B, Simon L, Garab S, Lundberg YW, Jünger H, Straumann D. Sitting-up vertigo and trunk retropulsion in patients with benign positional vertigo but without positional nystagmus. J Neurol Neurosurg Psychiatry 2011;82:98–104.</span><a href='https://doi.org/10.1136/jnnp.2009.199208' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/20660923' target='_blank'>PubMed</a></li>
+<li id="b18-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>18. D e Stefano A, Kulamarva G, Citraro L, N eri G, Croce A. Spontaneous nystagmus in benign paroxysmal positional vertigo. Am J Otolaryngol 2011;32:185–9.</span><a href='https://doi.org/10.1016/j.amjoto.2010.01.005' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/20392532' target='_blank'>PubMed</a></li>
+<li id="b19-rvs-21-4-104" name="jats-ref-pub" class="ref_layer"><span>19. White JA, Coale KD, Catalano PJ, Oas JG. Diagnosis and management of lateral semicircular canal benign paroxysmal positional vertigo. Otolaryngol Head Neck Surg 2005;133:278–84.</span><a href='https://doi.org/10.1016/j.otohns.2005.03.080' target='_blank'>Article</a><a href='http://www.ncbi.nlm.nih.gov/pubmed/16087028' target='_blank'>PubMed</a><a href='https://onlinelibrary.wiley.com/doi/pdf/10.1016/j.otohns.2005.03.080' target='_blank'>PDF</a></li>
+</ul>
+</dl>
+</div>
+		
+		<div class="articleCon" id='a_data' style='height:0; overflow:hidden;'>
+			<h4>Figure & Data</h4>
+		</div>
+
+		<div class="articleCon" id='a_references' style='height:0; overflow:hidden;'>
+			<h4>References</h4>
+			<ul class="reference"></ul>
+		</div>
+
+		<div class="articleCon" id='a_citations' style='height:0; overflow:hidden;'>
+			<h4>Citations</h4>
+			<div style="font-size:11pt;color:#647BBD;padding-top:3px;padding-bottom:10px">Citations to this article as recorded by&nbsp;&nbsp;<img src="https://assets.crossref.org/logo/crossref-logo-landscape-200.svg"  alt='' style="height:34px;" align="bottom" alt="Crossref logo"></div>
+			
+			<ul class='citations'></ul>		</div>
+
+		<div class="articleCon" id='a_metrics' style='height:0; overflow:hidden;'>
+		
+  <script type="text/javascript">
+	var chartmetrics1 = null;
+	var chartmetrics2 = null;
+	var chartmetrics3 = null;
+
+  window.onload = function () {
+    chartmetrics1 = new CanvasJS.Chart("metrics1",
+    {      
+        title:{
+            text: "Hits and Downloads"
+        },
+        animationEnabled: true,
+        axisY :{
+            includeZero: false,
+            prefix: ""
+        },
+        toolTip: {
+            shared: true,
+            content: "<span style='\"'color: {color};'\"'><strong>{name}</strong></span> <span style='\"'color: dimgrey;'\"'>{y}</span> "
+        },
+        legend: {
+            fontSize: 13
+        },
+        data: [
+        {    
+            type: "splineArea", 
+            showInLegend: true,
+            name: "Hits",
+			color: "rgba(54, 158, 173,.9)",
+            dataPoints: [
+				{ x: new Date(2026, 7), y: 29 },
+{ x: new Date(2026, 6), y: 117 },
+{ x: new Date(2026, 5), y: 98 },
+{ x: new Date(2026, 4), y: 113 },
+{ x: new Date(2026, 3), y: 83 },
+{ x: new Date(2026, 2), y: 55 },
+{ x: new Date(2026, 1), y: 58 },
+{ x: new Date(2026, 0), y: 90 },
+{ x: new Date(2025, 11), y: 80 },
+{ x: new Date(2025, 10), y: 209 },
+{ x: new Date(2025, 9), y: 123 },
+{ x: new Date(2025, 8), y: 197 }
+				]
+			},
+			{        
+  
+				type: "splineArea", 
+				showInLegend: true,
+				name: "Downloads",        
+				color: "rgba(169, 105, 106,.9)",
+				dataPoints: [
+				{ x: new Date(2026, 7), y: 1 },
+{ x: new Date(2026, 6), y: 1 },
+{ x: new Date(2026, 3), y: 1 },
+{ x: new Date(2026, 0), y: 1 },
+{ x: new Date(2025, 8), y: 1 },
+{ x: new Date(2025, 6), y: 4 },
+{ x: new Date(2025, 4), y: 1 },
+{ x: new Date(2025, 2), y: 1 },
+{ x: new Date(2025, 0), y: 1 },
+{ x: new Date(2024, 2), y: 1 },
+{ x: new Date(2024, 1), y: 1 },
+{ x: new Date(2024, 0), y: 2 }
+
+				]
+			}
+
+        ]
+    });
+
+	chartmetrics1.render();
+	chartmetrics1 ={};
+
+	
+		
+}
+
+</script>
+
+<script type="text/javascript" src="/script/canvasjs.min.js"></script>
+
+<table border="0" width="100%" cellpadding="0" cellspacing="0" align="center" style="padding-left:0px">
+<tr>
+	<td valign="top" style="padding:10px 20px 10px 20px;"><div id="metrics1" style="height: 250px; width: 100%;"></div></td>
+</tr>
+
+
+</table>
+
+<br/>
+
+		</div>
+		<!-- //articleCon -->
+
+		<div class="articleAside view_aside_content ">
+			<ul class="moreInfo">		
+				<li><a href="view.php?viewtype=pubreader&number=942"><img src="/image/pubreader.png" alt="PubReader" border="0"/> PubReader</a></li><li><a style='cursor: pointer;' onclick='journal_download("epub", "942", "path=L2hvbWUvdmlydHVhbC9lLXJ2cy9qb3VybmFsL3VwbG9hZC9wZGYvLi4vZXB1Yi9ydnMtOTQyLmVwdWI=&filename=cnZzLTk0Mi5lcHVi")'><img src="/image/ePub.png" alt="ePub Link" border="0"/>ePub Link</a></li>
+				<li class="cited_view">	
+					<a href="#" target="_blank"><img src="../image/cited.png" alt="">Cite</a>	
+					<dl class="popupWrap popupCite">
+						<dt><b>Cite</b></dt>
+						<dd>
+							<div id='cited_text' class="popupCon"></div>
+							<div class="btn">
+								<form id="cited_btn" name="cited_btn" action="" method="post">
+									<fieldset>
+										<input type='hidden' name='number' value='942'>
+										<input id="clip_target" type="text" style="position:absolute;top:-9999em;"/>
+										<legend>export</legend>
+										<a href="#" class="btnPoint">Copy</a>
+
+										<a href="#" class="btnPoint_down">Download</a>
+
+										<label>Format</label>
+										<select style='border: 1px solid #C1C1C1;padding-left:2px;'>
+											<option value="NLM">NLM</option><option value="AMA">AMA</option><option value="APA">APA</option><option value="MLA">MLA</option>										</select>
+									</fieldset>
+								</form>
+							</div>
+						</dd>
+						<dd class="close"><a href="#">Close</a></dd>
+					</dl>
+
+					<style>
+						div.div_dc_back .dc_info {
+							border:1px solid #EAEAEA;
+							background:#F5F5F5;
+							padding:20px 15px 15px 22px;
+							margin-bottom:36px;
+
+						}
+						div.div_dc_back .btn_download {
+							 background-color: #69ADDE;
+							font-size: 14px;
+							color: #FFFFFF;
+							border: 0;
+							cursor: pointer;
+							padding: 12px 50px 12px 50px;
+
+						}
+						div.div_dc_back ul li{
+							text-indent: -23px;
+							padding-left: 23px;
+							padding-top:10px;
+						}
+						div.div_dc_back div.div_dc_dc{
+							max-width:780px;
+							padding-right:28px;
+							padding-left:28px;
+						}
+						div.div_dc_back div.div_dc a{ width:100px;  height: 20px; vertical-align: revert; color:#0056af;  }
+						div.div_dc_back .popupWrap.popupCite {
+								width: calc(100% - 60px);
+								max-width: 780px;
+								position: absolute;
+								left: 50%;
+								top: 50%;
+								transform: translate(-50%, -50%);
+								background-color: #fff;
+								box-sizing: border-box;
+								padding:0px;
+								}
+						
+						div.div_dc_back {
+							display: none;
+							z-index: 100;
+							position: fixed;
+							left: 0;
+							top: 0;
+							width: 100%;
+							height: 100%;
+							background-color: rgba(0,0,0,.5);								
+							}
+						div.div_dc_back .popupWrap.popupCite:before {
+						
+							display: none;
+							width: 0px;
+							height: 0px;
+							background-color: #fff;
+							content: " ";
+							transform: rotate(45deg);
+						}
+						div.div_dc_back .table_dc {
+							border:0px;
+						}
+						div.div_dc_back .table_dc td{ border:0px;}
+						
+						element.style {
+						}
+						div.div_dc_back table input[type=radio], div.div_dc_back table input[type=checkbox] {
+							vertical-align: top;
+							margin: 7px 10px 0 0px;
+						}
+					</style>
+
+					<div class="div_dc_back">
+						<dl class="popupWrap popupCite" >
+							<dt style="text-align:center;font-size:20pt;padding:19px 0px;background: #69ADDE; color: #fff;">Download Citation</dt>
+							<dd>
+								<form name="myform" action="/journal/view.php?number=942" method="post" target="_self">
+								<input type="hidden" name="mode" value="citation_download">
+								<input type="hidden" name="number" value="942">
+
+								<div class="div_dc_dc">
+									<table border="1" width="100%" cellpadding="0" cellspacing="0" align="center"  class="table_dc">				
+										<tr>
+											<td style="padding:30px 0px 20px 0px; line-height:155%;text-align: center;font-size:1.05em;">
+												Download a citation file in RIS format that can be imported by all major citation management software, including EndNote, ProCite, RefWorks, and Reference Manager.</p>
+											</td>
+										</tr>
+
+										<tr>
+											<td style="padding-left:20px;line-height:120%;text-align: justify;"><B>Format:</B><br/>
+												<ul>
+													<li><input type="radio" name="file_format" id="ris" value="ris" checked="checked" style='margin-top:3px;'>RIS &mdash; For EndNote, ProCite, RefWorks, and most other reference management software</li>
+													<li><input type="radio" name="file_format" id="bib" value="bib" style='margin-top:3px;'>BibTeX &mdash; For JabRef, BibDesk, and other BibTeX-specific software</li>
+												</ul>
+											</td>
+										</tr>
+
+										<tr>
+											<td style="padding-left:20px;padding-top:30px;line-height:120%;text-align: justify;"><B>Include:</B><br/>
+											<ul>
+												<li><input type='radio' name='ab_include' value='cit' id='cit' checked='checked' style='margin-top:3px;'>Citation for the content below</li>
+												<li><label for='abs'><input type='radio' name='ab_include' value='abs' id='abs' style='margin-top:3px;'>Citation and abstract for the content below</li>
+											</ul>
+											</td>
+										</tr>
+
+										<tr>
+											<td style="padding:25px 20px 30px 20px;line-height:120%;text-align:center;">
+												<input type='submit'value='Download Citation(s)' class="btn_download" style='font-weight:bold;'>
+											</td>
+										</tr>
+						
+										<tr>
+											<td>
+
+											<div class="dc_info">
+
+												<div style="font-size: 15px;line-height: 1.2em;text-align: justify;">Development of An Algorithm for Slippage-Induced Motion Artifacts Reduction in Video-Nystagmography</div>
+												<div>
+												<em>Res Vestib Sci.</em> 2022;21(4):104-110. &nbsp;&nbsp;Published online December 15, 2022													<div class="div_dc"><span style="font-size: 15px;">DOI: <a href="https://doi.org/10.21790/rvs.2022.21.4.104"  class="doi_link" style="width;0px;text-decoration:none;" target="_blank">https://doi.org/10.21790/rvs.2022.21.4.104</a></span>													</div>
+												</div>
+											</div>
+
+											</td>
+										</tr>
+									</table>
+								</div>
+								</form>	
+							</dd>
+							<dd class="close_ic"><a href="#">Close</a></dd>
+						</dl>
+					</div>
+				</li>
+
+									<script>
+						function goPage(doi) {
+							var f = document.paging;
+							f.doi.value = doi;
+							f.action = "./scholar_xmls.php";
+							f.method = "post"
+							f.submit();
+						};
+					</script>
+
+					<form name="paging">
+						<input type="hidden" name="doi"/>
+					</form>	
+
+					<li><a href="javascript:goPage('10.21790/rvs.2022.21.4.104');"><img src="/image/icon/icon_xml.gif" alt="XML Download" border="0"/>XML Download</a></li>
+							</ul>
+
+						<script>
+			//altmetric-embed 새창연결
+			function blank_action(){
+				$(".altmetric-embed").find('a').attr('target','_blank');
+			}
+			</script>
+
+			<ul style='border-left:1px solid #ddd;border-right:1px solid #ddd;border-bottom:1px solid #ddd;'>
+				<li style='padding:12px 0px 0px;text-align:center;'>
+					<script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
+					<div data-badge-details="right" data-badge-type="donut" data-doi="10.21790/rvs.2022.21.4.104" onclick="blank_action()" data-condensed="true" data-hide-no-mentions="true" class="altmetric-embed" style='display:inline-block;'></div>
+				</li>
+			</ul>
+			
+						<dl class="figure">
+				<dt>Figure</dt>
+				<dd style='position:static;'>
+					<ul class='figure_slide'>
+													<li><img src="../upload/thumbnails/rvs-21-4-104f1.jpg" alt="0" style="cursor:pointer"></li>
+													<li><img src="../upload/thumbnails/rvs-21-4-104f2.jpg" alt="1" style="cursor:pointer"></li>
+													<li><img src="../upload/thumbnails/rvs-21-4-104f3.jpg" alt="2" style="cursor:pointer"></li>
+							
+					</ul>
+					<div class="slider_playt_a">
+						<button class="pasue">pasue</button>
+						<button class="play">play</button>
+					</div>
+
+										<link rel="stylesheet" href="/css/slick.css">
+					<script src="/script/slick.js"></script>
+					<script>
+					$('.figure_slide').slick({
+						dots: true,
+						arrows:false,
+						infinite: true,
+						speed: 300,
+						autoplay: true,
+						pauseOnDotsHover:false,
+						slidesToShow: 1,
+						adaptiveHeight: false
+					});
+					$('.slider_playt_a button').on('click', function() {
+						$(this).removeClass('active');
+						$(this).addClass('nactive');
+						$(this).siblings('button').addClass('active');
+						$(this).siblings('button').removeClass('nactive');
+					});
+					$('.pasue').on('click', function() {
+						$('.hot_list').slick('slickPause')
+					});
+					$('.play').on('click', function() {
+						$('.hot_list').slick('slickPlay')
+					});
+					</script>
+									</dd>
+	
+			</dl>
+			
+					</div>
+		<!-- //articleAside -->
+
+
+	</div>
+	<!-- //contents -->
+	
+		<script type="text/javascript" src="https://www.m2-pi.com/script/figure_viewer.js?t=20260810173105"></script>
+	<link rel="stylesheet" href="https://www.m2-pi.com/css/image-figure.css?t=20260810173105">
+	<div class="image_figure_wrap">
+		<div class="image_figure_progress_wrap dp_flex jc_sb">
+			<div class="dp_flex_wauto">
+				<div class="image_figure_progress dp_flex al_c jc_c">
+					<div class="dp_flex_wauto al_c">
+						<button id="zoom-out" class="btn btn-secondary">축소</button>
+						<div class="progress" id="progress">
+							<div class="progress-bar" id="progress-bar"></div>
+						</div>
+						<button id="zoom-in" class="btn btn-primary">확대</button>
+					</div>
+				</div>
+				<div class="figure_top_title">Development of An Algorithm for Slippage-Induced Motion Artifacts Reduction in Video-Nystagmography</div>
+			</div>
+			<div class="figure_close_btn dp_flex_wato">
+				<button type="button" class="close"></button>
+			</div>
+		</div>
+		<div class="dp_flex jc_sb h100p">
+			<div class="figure-image-container-wrap">
+				<div id="figure-image-container" class="dp_flex_wauto al_c jc_c">
+
+					<!--img id="image" src="/image/test_img.jpg" alt="Image"-->
+
+											<img id="" src="../upload/thumbnails/rvs-21-4-104f1.jpg" alt="Image">
+											<img id="" src="../upload/thumbnails/rvs-21-4-104f2.jpg" alt="Image">
+											<img id="" src="../upload/thumbnails/rvs-21-4-104f3.jpg" alt="Image">
+									</div>
+				<div class="figure_arrow">
+					<button type="button" class="prev"></button>
+					<button type="button" class="next"></button>
+				</div>
+			</div>
+			<div class="figure_content">
+							<div>
+					<strong>Fig. 1.</strong> The process of pupil tracking algorithm. (A) The original image. (B) The binarized image. (C) The connected component with the largest area in B was selected. (D) Morphological operation of C. (E) The largest contour in D was selected. (F) The result of ellipse fitting, the larger ellipse depicts the estimated ellipse from E and the smaller circle depicts the center of the estimated ellipse.				</div>
+							<div>
+					<strong>Fig. 2.</strong> An overview of the motion artifact reduction algorithm. The trajectory of the pupil was acquired through the pupil tracking algorithm from the video-nystagmography data, the moving average was calculated based on the set window length, and the difference from the original signal was obtained to derive the result.				</div>
+							<div>
+					<strong>Fig. 3.</strong> Examples of x-axis pupil trajectory of the slow slippage (A) and the fast slippage (B) appear in the slippage section. The first column is the original signal of each slippage, and the second to the fourth column is the result of the slippage reduction algorithm with windows of 0.3, 1, and 4 seconds, respectively. The orange box indicates the best output of the slippage reduction results.				</div>
+							<button type="button" class="info"></button>
+			</div>
+		</div>
+		<div class="figure_bottom_gallery">
+			<div class="figure_gallery_wrap">
+				<div class="dp_flex">
+										<!--div>
+						<h3>Fig. 1.</h3>
+						<button type="button" class="figure_gallery_button"><img src="../upload/thumbnails/rvs-21-4-104f1.jpg" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+										<!--div>
+						<h3>Fig. 2.</h3>
+						<button type="button" class="figure_gallery_button"><img src="../upload/thumbnails/rvs-21-4-104f2.jpg" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+										<!--div>
+						<h3>Fig. 3.</h3>
+						<button type="button" class="figure_gallery_button"><img src="../upload/thumbnails/rvs-21-4-104f3.jpg" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+																	<div>
+								<h3>Fig. 1.</h3>
+								<button type="button" class="figure_gallery_button" data-index="0">
+									<img src="../upload/thumbnails/rvs-21-4-104f1.jpg" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+													<div>
+								<h3>Fig. 2.</h3>
+								<button type="button" class="figure_gallery_button" data-index="1">
+									<img src="../upload/thumbnails/rvs-21-4-104f2.jpg" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+													<div>
+								<h3>Fig. 3.</h3>
+								<button type="button" class="figure_gallery_button" data-index="2">
+									<img src="../upload/thumbnails/rvs-21-4-104f3.jpg" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+										</div>
+			</div>
+			<button type="button" class="figure_toggle_btn">ALL FIGURES</button>
+		</div>
+	</div>
+
+
+
+
+
+	<script>
+
+	function error_change(obj) {	
+		var src = obj.getAttribute('src');
+		var _fileLenth = src.length;
+		var _lastDot = src.lastIndexOf('.');
+
+		var ext = src.substring(_lastDot, _fileLenth);
+		var ext = ext.substring(1);
+
+		var file_name = src.substring(0, _lastDot);
+
+		switch(ext) {
+			case "png":
+				obj.setAttribute('src', file_name + ".PNG");
+				break;
+			case "PNG":
+				obj.setAttribute('src', file_name + ".gif");
+				break;
+			case "gif":
+				obj.setAttribute('src', file_name + ".GIF");
+				break;
+			case "GIF":
+				obj.setAttribute('src', file_name + ".jpg");
+				break;
+			case "jpg":
+				obj.setAttribute('src', file_name + ".JPG");
+				break;
+			case "JPG":
+				obj.setAttribute('src', file_name + ".jpeg");
+				break;
+			case "jpeg":
+				obj.setAttribute('src', file_name + ".JPEG");
+				break;
+			case "JPEG":
+				break;
+			default:
+				obj.setAttribute('src', file_name + ".png");
+		}
+
+	}
+
+	</script>
+
+	<script type="text/javascript" src="https://www.m2-pi.com/script/table_viewer.js?t=20260810173105"></script>
+	<link rel="stylesheet" href="https://www.m2-pi.com/css/image-table.css?t=20260810173105">
+	<style>
+
+		#table-image-container table thead tr {background:#CDE4F8;}
+		#table-image-container table tbody tr {background:#ffffff;}
+		#table-image-container table th,table table td { padding:5px; word-break:keep-all; }
+
+	</style>
+
+	<div class="image_table_wrap">
+		<div class="image_table_progress_wrap dp_flex jc_sb">
+			<div class="dp_flex_wauto">
+				<!--div class="image_table_progress dp_flex al_c jc_c">
+					<div class="dp_flex_wauto al_c">
+						<button id="zoom-out" class="btn btn-secondary">축소</button>
+						<div class="progress" id="progress">
+							<div class="progress-bar" id="progress-bar"></div>
+						</div>
+						<button id="zoom-in" class="btn btn-primary">확대</button>
+					</div>
+				</div-->
+				<div class="table_top_title">Development of An Algorithm for Slippage-Induced Motion Artifacts Reduction in Video-Nystagmography</div>
+			</div>
+			<div class="table_close_btn dp_flex_wato">
+				<button type="button" class="close"></button>
+			</div>
+		</div>
+		<div class="dp_flex jc_sb h100p">
+			<div class="table-image-container-wrap">
+				<div id="table-image-container" class="dp_flex_wauto al_c jc_c">
+
+					<div>
+					<table rules="groups" frame="hsides">
+<thead><tr>
+<th align="center" valign="middle">Parameters</th>
+<th align="center" valign="middle">Data</th>
+<th align="center" valign="middle"><i>p</i>-value</th>
+</tr></thead>
+<tbody>
+<tr>
+<td valign="top" align="left">Duration (sec)</td>
+<td valign="top" align="center">16.1±8.2 (4–35)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left">Distance (px)</td>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left"> X-axis</td>
+<td valign="top" align="center">52.2±39.3 (3–143)</td>
+<td valign="top" align="center">0.04</td>
+</tr>
+<tr>
+<td valign="top" align="left"> Y-axis</td>
+<td valign="top" align="center">35.1±28.8 (1–87)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left"> Total</td>
+<td valign="top" align="center">70.7±36.1 (11.4–148.5)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left">Velocity (px/sec)</td>
+<td valign="top" align="center"/>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left"> X-axis</td>
+<td valign="top" align="center">4.4±5.0 (‒23.5)</td>
+<td valign="top" align="center">0.07</td>
+</tr>
+<tr>
+<td valign="top" align="left"> Y-axis</td>
+<td valign="top" align="center">2.9±3.8 (0.1–21.0)</td>
+<td valign="top" align="center"/>
+</tr>
+<tr>
+<td valign="top" align="left"> Total</td>
+<td valign="top" align="center">5.9±5.7 (0.6–25.0)</td>
+<td valign="top" align="center"/>
+</tr>
+</tbody></table>					</div>
+
+
+				</div>
+
+				<div class="table_arrow">
+					<button type="button" class="prev"></button>
+					<button type="button" class="next"></button>
+				</div>
+			</div>
+			<div class="table_content">
+							<div>
+					<strong>Table 1.</strong> The duration, distance, and velocity of the labeled slippage section (n=18)
+
+					<p style="margin-top:20px;">
+						<fn xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="ko"><p>Values are presented as mean±standard deviation (range).</p>
+<p>px, pixel.</p>
+<p>The distance and velocity of the x-axis and the y-axis direction were calculated separately, and the total was obtained using the L2 norm. The average of distance and velocity was 1.5 times higher in the x-axis than the y-axis, and the maximum value of distance was 1.6 times higher in the x-axis than the y-axis and the maximum value of velocity was similar. Wilcoxon signed rank test to determine whether the sliding distance in the y-axis was smaller than in the x-axis had a <italic>p</italic>-value less than 0.05. The test to determine whether the sliding velocity in the y-axis was lower than in the x-axis had a <italic>p</italic>-value less than 0.1.</p></fn>					</p>
+
+				</div>
+							<button type="button" class="info"></button>
+			</div>
+		</div>
+		<div class="table_bottom_gallery">
+			<div class="table_gallery_wrap">
+				<div class="dp_flex">
+										<!--div>
+						<h3>Table 1.</h3>
+						<button type="button" class="table_gallery_button"><img src="../upload/thumbnails/t1-rvs-21-4-104" style="width:122px;height:70px;" alt=""></button>
+					</div-->
+																	<div>
+								<h3>Table 1.</h3>
+								<button type="button" class="table_gallery_button" data-index="0">
+									<img src="../upload/thumbnails/t1-rvs-21-4-104.png" style="width:122px;height:70px;" alt="">
+								</button>
+							</div>
+										</div>
+			</div>
+			<button type="button" class="table_toggle_btn">ALL TABLES</button>
+		</div>
+	</div>
+
+
+	<script type="text/javascript">
+	
+	jQuery(function($) {
+		
+		var useragt = navigator.userAgent.toLowerCase();
+		var target_url = location.href;
+
+		var fig_ck = new Array();
+		$("a[name='figLink']").each(function() {
+			var figName = $(this)[0].hash;
+			
+			//처음 1회 실행
+			if(!fig_ck[figName]) {
+				
+				fig_ck[figName] = true;
+			
+				//Fig Panel 레이아웃 수정
+				var figPanel = $(figName).parent();
+				var figPanel_ch = figPanel.children();
+
+				figPanel.append("<span></span>");
+
+				figPanel_ch.each(function(){
+					if($(this)[0].nodeName=="A") {
+						figPanel.prepend($(this));
+					} else if($(this)[0].nodeName=="IMG") {
+						//figPanel.eq(1)($(this));
+					} else if($(this)[0].nodeName=="B") {
+						figPanel.children().last().prepend($(this));
+					} else if($(this)[0].nodeName=="DIV") {
+						figPanel.children().last().append('&nbsp;' + $(this)[0].innerHTML);
+						$(this).remove();
+					}  else {
+						figPanel.children().last().append($(this));
+					}
+				});
+
+				figPanel.append("<a href=\"./Figure.php?xn=rvs-21-4-104.xml&article_dir=&id="+figName.replace('#','')+"&mode=export\" class='download'>Download Figure <img src='../image/icon_download.png' alt='Download Figure'></a>");
+
+				//Fig Panel 위치 이동
+				$(this)[0].parentNode.append($(figName)[0].parentNode);
+			}
+		});
+
+		var table_ck = new Array();
+		$("a[name='tableLink']").each(function() {
+			var tableName = $(this)[0].hash;
+
+			//처음 1회 실행
+			if(!table_ck[tableName]) {
+
+				table_ck[tableName] = true;
+
+				//Table Panel 레이아웃 수정
+				var tablePanel = $(tableName).parent();
+				var tablePanel_ch = tablePanel.children();
+
+				tablePanel_ch.each(function(){
+					if($(this)[0].nodeName=="TABLE") {
+						$(this).wrap("<div class='table' style='cursor:pointer;'></div>");
+					}
+				});
+
+				tablePanel.append("<a href=\"./Table.php?xn=rvs-21-4-104.xml&article_dir=&id="+tableName.replace('#','')+"&mode=export\" class='download'>Download Table <img src='../image/icon_download.png' alt='Download Table'></a>");
+				
+				//Table Panel 위치 이동
+				$(this)[0].parentNode.append($(tableName)[0].parentNode);
+			
+			}
+		});
+
+		//Article tab clcik
+		$(".articleMenu ul.menu").on("click", 'li', function(){
+
+			$("#m_tab")[0].innerHTML = $(this)[0].innerHTML;
+
+			if($(this).index()==0) $("ul.conMenu").css({"display": ""});
+			else $("ul.conMenu").css({"display": "none"});
+
+			$(this).siblings().removeClass("on");
+			$(this).addClass("on");
+				
+			$(".articleCon").css({"height": "0","overflow":"hidden"});
+			$(".articleCon")[$(this).index()].style.height="";
+			
+			if($(this).index()==4) {
+				//chartmetrics1.render();
+				//chartmetrics1 ={};
+				
+				//chartmetrics2.render();
+				//chartmetrics2 ={};
+				
+				//chartmetrics3.render();
+				//chartmetrics3 ={};
+			}
+			
+
+			
+
+		});
+
+		//Figure & Data
+		var fig_array = new Array();
+		$(".panel").each(function() {
+			const $data = $(this).clone();
+
+			if($data[0].className=="fig panel"){
+				
+				$data.children().each(function() {
+					if($(this)[0].nodeName=="A") {
+					} else if($(this)[0].nodeName=="IMG") {
+						$("dl.figure dd ul").append("<li></li>"); 
+					} else if($(this)[0].nodeName=="B") {
+					} else if($(this)[0].nodeName=="DIV") {
+					}  else {
+					}
+				});
+			}
+
+			if($data[0].className=="fig panel" || $data[0].className=="table-wrap panel" || $data[0].className=="panel") {
+				$(".articleCon")[1].append($data[0]);
+			}
+
+		});
+		
+		//References
+		$("li[name='jats-ref-pub']").each(function() {
+			const $reference = $(this).clone();
+			$("div#a_references ul.reference").append($reference[0]); 
+		});
+
+
+
+		$('.fig.panel img').on('click', function() {
+			window.name = "0531_942";
+			var fid = $(this).prev('a').attr('id');
+			var viewer_fid_array = fid.split('-');
+			var viewer_fid = viewer_fid_array[0];
+			var viewer_data_index_value = (viewer_fid.match(/\d+/)[0]-1);
+
+			if(useragt.match(/kakaotalk/i)){
+
+				$('.image_figure_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}else{
+
+				$('.image_figure_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}
+		});
+
+		$('.figure_slide img').on('click', function() {
+			var viewer_data_index_value = $(this).attr('alt');
+			$('.image_figure_wrap').addClass('on');
+			const buttonToClick = document.querySelector('button.figure_gallery_button[data-index="'+viewer_data_index_value+'"]');
+			if (buttonToClick) {
+				buttonToClick.click();
+			}
+		});
+
+		$('.table-wrap.panel .table').on('click', function() {
+
+			var tid = $(this).closest('.table-wrap.panel').find('a').first().attr('id');
+			var viewer_tid_array = tid.split('-');
+			var viewer_tid = viewer_tid_array[0];
+			var viewer_data_index_value = (viewer_tid.match(/\d+/)[0]-1);
+
+			if(useragt.match(/kakaotalk/i)){
+
+				$('.image_table_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button.figure_gallery_button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}else{
+
+				$('.image_table_wrap').addClass('on');
+				const buttonToClick = document.querySelector('button.table_gallery_button[data-index="'+viewer_data_index_value+'"]');
+
+				if (buttonToClick) {
+					buttonToClick.click();
+				}
+
+			}
+
+		});
+
+
+	});
+
+	function article_email(num) {
+		$("#article_mail").show();
+	}
+
+	function aa_test() {
+		aa_test.render();
+		aa_test ={};
+	}
+
+
+	
+	</script></div>
+<!-- container -->
+
+
+
+<hr />	
+
+<div id="footerWrap">
+	<dl class="allMenu">
+		<dt>
+			<img src="/image/footer_logo.png" alt="Res Vestib Sci : Research in Vestibular Science">
+		</dt>
+		<dd>
+			<ul>
+				<li><a href="/about/" title="About">About</a>
+					<ul>
+					<li><a href="/about/index.php" title="Aims and scope">Aims and scope</a></li>
+<li><a href="/about/about.php" title="About the journal">About the journal</a></li>
+<li><a href="/about/editorial.php" title="Editorial board">Editorial board</a></li>
+<li><a href="/about/management.php" title="Management team">Management team</a></li>
+<li><a href="/about/best_practice.php" title="Best practice">Best practice</a></li>
+<li><a href="/about/contact.php" title="Contact us	">Contact us	</a></li>
+					</ul>
+				</li>
+
+				<li><a href="/articles/archive.php" title="Browse articles">Browse articles&#160;</a>
+					<ul>
+					<li><a href="/articles/archive.php" title="All issues">All issues</a></li>
+<li><a href="/articles/print.php" title="Ahead of print articles">Ahead of print articles</a></li>
+<li><a href="/articles/current.php" title="Current issue">Current issue</a></li>
+<li><a href="/articles/mostread.php" title="Most read articles">Most read articles</a></li>
+<li><a href="/articles/mostcited.php" title="Most cited articles">Most cited articles</a></li>
+<li><a href="/articles/category.php" title="Article category">Article category</a></li>
+<li><a href="/articles/search.php" title="Res Vestib Sci search">Res Vestib Sci search</a></li>
+<li><a href="/articles/author_index.php" title="Author index">Author index</a></li>
+<li><a href="/articles/metrics.php" title="Metrics">Metrics</a></li>
+					</ul>
+				</li>
+
+				<li>
+					<a href="/policy/research_policy.php" title='Publication ethics'>Publication ethics</a>
+					<ul>
+						<li><a href="/policy/ethics.php" >Research & publication ethics</a></li>
+<li><a href="/policy/review.php" >Peer review policy</a></li>
+<li><a href="/policy/access.php" >Copyright & OA policy</a></li>
+<li><a href="/policy/article_sharing.php" >Article sharing policy</a></li>
+<li><a href="/policy/data_archiving.php" >Archiving policy</a></li>
+<li><a href="/policy/data_sharing.php" >Data sharing policy</a></li>
+<li><a href="/policy/preprint.php" >Preprint policy</a></li>
+<li><a href="/policy/advertising.php" >Advertising policy</a></li>
+					</ul>
+				</li>
+				
+				<li><a href="/authors/authors.php" title="For contributors">For contributors&#160;</a>
+					<ul>
+						<li><a href="/authors/authors.php" title="<font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For authors</font>"><font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For authors</font></a></li>
+<li><a href="/authors/authors.php" title="Instructions for authors">Instructions for authors</a></li>
+<li><a href="/authors/checklist.php" title="Author checklist">Author checklist</a></li>
+<li><a href="/authors/copyright_transfer_agreement.php" title="Copyright transfer agreement">Copyright transfer agreement</a></li>
+<li><a href="/authors/conflict_of_interest.php" title="Conflict of interest statement">Conflict of interest statement</a></li>
+<li><a href="/authors/processing_charge.php" title="Article processing charge">Article processing charge</a></li>
+<li><a href="https://submit.e-rvs.org" title="e-Submission">e-Submission</a></li>
+<li><a href="/authors/reviewer.php" title="<font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For reviewers</font>"><font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For reviewers</font></a></li>
+<li><a href="/authors/reviewer.php" title="Instructions for reviewers">Instructions for reviewers</a></li>
+<li><a href="/authors/for_reviewers.php" title="How to become a reviewer">How to become a reviewer</a></li>
+<li><a href="/authors/readership.php" title="<font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For readers</font>"><font style='font-size:1.05em;font-weight:bold;line-height:150%;'>For readers</font></a></li>
+<li><a href="/authors/readership.php" title="Readership">Readership</a></li>
+<li><a href="/authors/subscription.php" title="Subscription">Subscription</a></li>
+<li><a href="/authors/TOCAlerts.php" title="TOC alerts">TOC alerts</a></li>
+					</ul>
+				</li>
+
+			
+			</ul>
+		</dd>
+		<dd class="qrcode"><img src="/image/qrcode.png" alt=""></dd>
+	</dl>
+
+	
+	<div class="footer">&copy; <a href="https://www.vertigo.or.kr/html/?pmode=English"  style="color:#a2a2a2;text-decoration:none;" target="_blank" rel="noopener">Korean Balance Society</a>.
+	
+	<dd class="footer_logo"><a href='https://www.m2-pi.com' target='_blank'><img src="/image/footer_m2pi.png" alt="M2PI"></a></dd>
+	</div>
+	
+	
+</div>
+<!-- //footerWrap -->
+
+</div>
+</body>
+
+<a href="javascript:;" class="top_btn">TOP</a>
+
+</html>
+
